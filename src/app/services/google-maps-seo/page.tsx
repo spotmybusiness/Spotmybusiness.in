@@ -348,8 +348,14 @@ export default function GoogleMapsSeoPage() {
             </p>
             <div className="mt-4 flex flex-wrap gap-3">
               <Link
-                href="/blog/google-maps-seo-service-area-businesses"
+                href="/blog/kolkata-local-seo-checklist-clinics-coaching-movers"
                 className="rounded-full border border-bronze/50 bg-primary-bg px-5 py-2 text-xs md:text-sm font-semibold text-light-bronze hover:border-bronze"
+              >
+                Kolkata Local SEO Checklist: Clinics, Coaching &amp; Movers →
+              </Link>
+              <Link
+                href="/blog/google-maps-seo-service-area-businesses"
+                className="rounded-full border border-border-color bg-primary-bg px-5 py-2 text-xs md:text-sm text-gray-text hover:text-light-bronze"
               >
                 Google Maps SEO: Storefront vs. Service-Area Businesses →
               </Link>

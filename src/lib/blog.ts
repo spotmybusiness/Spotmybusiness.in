@@ -28,6 +28,51 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "kolkata-local-seo-checklist-clinics-coaching-movers",
+    title:
+      "Google Maps & Local SEO Checklist for Clinics, Coaching Centers & Movers in Kolkata",
+    metaTitle: "Kolkata Local SEO Checklist: Clinics, Coaching & Movers",
+    metaDescription:
+      "Actionable Google Maps & Local SEO checklist for Kolkata clinics, coaching institutes, and packers & movers. Align categories, NAP, reviews & locality pages.",
+    category: "Google Maps & Local SEO",
+    targetPillar: "Local SEO & Google Maps SEO",
+    targetServiceUrl: "/services/local-seo",
+    publishDate: "2026-11-30",
+    modifiedDate: "2026-11-30",
+    readTime: "13 min read",
+    status: "published",
+    keywords: [
+      "local seo checklist kolkata",
+      "google maps seo for clinics kolkata",
+      "coaching center local seo kolkata",
+      "packers and movers seo kolkata",
+      "kolkata near me search optimization",
+    ],
+    relatedSlugs: [
+      "fix-suspended-google-business-profile-india",
+      "local-seo-strategy-kolkata-indian-businesses",
+      "google-maps-seo-service-area-businesses",
+    ],
+    author: {
+      name: "Swapnonil Nath",
+      role: "Co-Founder & Local Visibility Lead",
+      qualification: "IIT Kharagpur",
+      linkedin: "https://www.linkedin.com/in/swapnonil-nath-gmb-expert/",
+    },
+    excerpt:
+      "Why generic city-wide SEO fails in Kolkata's dense neighborhoods—and how clinics, academic coaching centers, and packers & movers configure GBP categories, Storefront vs. SAB rules, anti-doorway corridor pages, and ≥3.5★ reviews to win local calls.",
+    heroImage: "/images/blog/kolkata-local-seo-3-verticals-2026.webp",
+    heroImageAlt:
+      "Google Maps and Local SEO Checklist comparing Clinics, Coaching Centers, and Packers and Movers in Kolkata",
+    secondaryImages: ["/images/blog/kolkata-micro-market-nap-playbook.webp"],
+    featured: true,
+    keyHighlights: [
+      "6-point universal Kolkata Local SEO foundation & Indian directory NAP rules",
+      "3-vertical matrix for Kolkata Clinics, Coaching Centers & Packers & Movers",
+      "5 high-intent Kolkata corridor playbooks + Science Squad & Bharat Relocators proof",
+    ],
+  },
+  {
     slug: "fix-suspended-google-business-profile-india",
     title:
       "How to Fix a Suspended Google Business Profile in India: Video Verification & Reinstatement Checklist",

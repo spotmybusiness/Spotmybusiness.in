@@ -1621,6 +1621,223 @@ const gbpVideoVerificationSvg = `
 </svg>
 `;
 
+// 15. Post 7 Hero: Kolkata Local SEO Checklist for Clinics, Coaching Centers & Movers (2026)
+const kolkataThreeVerticalsSvg = `
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0B0B0B"/>
+  <rect x="20" y="20" width="1160" height="635" rx="16" fill="#141414" stroke="#242424" stroke-width="2"/>
+
+  <!-- Subtle Glows -->
+  <circle cx="240" cy="300" r="220" fill="#8B5E3C" fill-opacity="0.09"/>
+  <circle cx="960" cy="340" r="240" fill="#7B8E77" fill-opacity="0.1"/>
+
+  <!-- Header -->
+  <text x="60" y="62" fill="#D4A373" font-size="12" font-weight="700" letter-spacing="3">SPOT MY BUSINESS • KOLKATA HYPERLOCAL &amp; MAPS PLAYBOOK (2026)</text>
+  <text x="60" y="96" fill="#F8F8F8" font-size="24.5" font-weight="700">Google Maps &amp; Local SEO Checklist: Clinics, Coaching &amp; Movers in Kolkata</text>
+  <text x="60" y="122" fill="#CFCFCF" font-size="13.5">Why each Kolkata service vertical requires distinct GBP categories, pin vs. SAB boundaries, and anti-doorway locality pages</text>
+
+  <!-- 3 Vertical Columns (y=152) -->
+  <g transform="translate(60, 152)">
+    <!-- Col 1: Clinics & Healthcare -->
+    <g transform="translate(0, 0)">
+      <rect width="340" height="388" rx="12" fill="#1A1A1A" stroke="#2D2D2D" stroke-width="1.5"/>
+      <rect width="340" height="46" rx="12" fill="#222222"/>
+      <text x="22" y="29" fill="#E7D3B0" font-size="12" font-weight="700">01 • CLINICS &amp; DIAGNOSTICS</text>
+
+      <g transform="translate(20, 64)">
+        <rect width="300" height="62" rx="8" fill="#141414" stroke="#2B2B2B"/>
+        <text x="14" y="21" fill="#D4A373" font-size="10" font-weight="700">MAPS CONFIGURATION</text>
+        <text x="14" y="40" fill="#F8F8F8" font-size="12" font-weight="600">Physical Storefront + Rooftop Pin</text>
+        <text x="14" y="55" fill="#9CA3AF" font-size="10.5">Facility GBP + individual doctor profiles</text>
+      </g>
+
+      <g transform="translate(20, 138)">
+        <rect width="300" height="78" rx="8" fill="#141414" stroke="#2B2B2B"/>
+        <text x="14" y="21" fill="#D4A373" font-size="10" font-weight="700">KEY LOCAL SIGNALS</text>
+        <text x="14" y="40" fill="#E5E7EB" font-size="11.5">• Specialty primary category (Dental/ENT)</text>
+        <text x="14" y="56" fill="#E5E7EB" font-size="11.5">• Doctor degrees &amp; OPD slot timings</text>
+        <text x="14" y="72" fill="#E5E7EB" font-size="11.5">• Practo / Lybrate 1:1 NAP symmetry</text>
+      </g>
+
+      <g transform="translate(20, 228)">
+        <rect width="300" height="72" rx="8" fill="#141414" stroke="#2B2B2B"/>
+        <text x="14" y="21" fill="#D4A373" font-size="10" font-weight="700">PRIMARY BUYER ACTION</text>
+        <text x="14" y="40" fill="#CFCFCF" font-size="11.5">Tap "Call Clinic" or "Get Directions"</text>
+        <text x="14" y="56" fill="#CFCFCF" font-size="11">within 1–3 km neighborhood radius</text>
+      </g>
+
+      <rect x="20" y="316" width="300" height="50" rx="8" fill="#1F1B17" stroke="#8B5E3C"/>
+      <text x="170" y="346" fill="#E7D3B0" font-size="11" font-weight="700" text-anchor="middle">TRUST GATE: Verified Reviews ≥ 3.5★</text>
+    </g>
+
+    <!-- Col 2: Academic Coaching Centers -->
+    <g transform="translate(370, 0)">
+      <rect width="340" height="388" rx="12" fill="#1A1A1A" stroke="#8B5E3C" stroke-width="1.6"/>
+      <rect width="340" height="46" rx="12" fill="#241D16"/>
+      <text x="22" y="29" fill="#D4A373" font-size="12" font-weight="700">02 • COACHING INSTITUTES</text>
+
+      <g transform="translate(20, 64)">
+        <rect width="300" height="62" rx="8" fill="#141414" stroke="#2B2B2B"/>
+        <text x="14" y="21" fill="#D4A373" font-size="10" font-weight="700">MAPS CONFIGURATION</text>
+        <text x="14" y="40" fill="#F8F8F8" font-size="12" font-weight="600">Physical Classroom Storefront Pin</text>
+        <text x="14" y="55" fill="#9CA3AF" font-size="10.5">Exact lane/landmark for parents &amp; students</text>
+      </g>
+
+      <g transform="translate(20, 138)">
+        <rect width="300" height="78" rx="8" fill="#141414" stroke="#2B2B2B"/>
+        <text x="14" y="21" fill="#D4A373" font-size="10" font-weight="700">KEY LOCAL SIGNALS</text>
+        <text x="14" y="40" fill="#E5E7EB" font-size="11.5">• Dedicated CBSE/ICSE/JEE/NEET pages</text>
+        <text x="14" y="56" fill="#E5E7EB" font-size="11.5">• Real classroom &amp; faculty photos</text>
+        <text x="14" y="72" fill="#E5E7EB" font-size="11.5">• Synced batch hours on GBP &amp; site</text>
+      </g>
+
+      <g transform="translate(20, 228)">
+        <rect width="300" height="72" rx="8" fill="#141414" stroke="#7B8E77"/>
+        <text x="14" y="21" fill="#A3C49D" font-size="10" font-weight="700">VERIFIED SMB SNAPSHOT</text>
+        <text x="14" y="40" fill="#F8F8F8" font-size="11.5" font-weight="600">Science Squad (Dankuni)</text>
+        <text x="14" y="56" fill="#A3C49D" font-size="11">5.0★ (30+ Reviews) • #1 Google Maps</text>
+      </g>
+
+      <rect x="20" y="316" width="300" height="50" rx="8" fill="#182319" stroke="#7B8E77"/>
+      <text x="170" y="346" fill="#A3C49D" font-size="11" font-weight="700" text-anchor="middle">ACTION: Admission Call &amp; Walk-In Visit</text>
+    </g>
+
+    <!-- Col 3: Packers & Movers -->
+    <g transform="translate(740, 0)">
+      <rect width="340" height="388" rx="12" fill="#1A1A1A" stroke="#7B8E77" stroke-width="1.6"/>
+      <rect width="340" height="46" rx="12" fill="#182319"/>
+      <text x="22" y="29" fill="#A3C49D" font-size="12" font-weight="700">03 • PACKERS &amp; MOVERS</text>
+
+      <g transform="translate(20, 64)">
+        <rect width="300" height="62" rx="8" fill="#141414" stroke="#2B2B2B"/>
+        <text x="14" y="21" fill="#A3C49D" font-size="10" font-weight="700">MAPS CONFIGURATION</text>
+        <text x="14" y="40" fill="#F8F8F8" font-size="12" font-weight="600">Service-Area Business (SAB) / Hybrid</text>
+        <text x="14" y="55" fill="#9CA3AF" font-size="10.5">Hide home address • 2-hr corridor radius</text>
+      </g>
+
+      <g transform="translate(20, 138)">
+        <rect width="300" height="78" rx="8" fill="#141414" stroke="#2B2B2B"/>
+        <text x="14" y="21" fill="#A3C49D" font-size="10" font-weight="700">KEY LOCAL SIGNALS</text>
+        <text x="14" y="40" fill="#E5E7EB" font-size="11.5">• Route pages (Kolkata → WB / India)</text>
+        <text x="14" y="56" fill="#E5E7EB" font-size="11.5">• GST &amp; fleet video verification ready</text>
+        <text x="14" y="72" fill="#E5E7EB" font-size="11.5">• Anti-doorway neighborhood pages</text>
+      </g>
+
+      <g transform="translate(20, 228)">
+        <rect width="300" height="72" rx="8" fill="#141414" stroke="#7B8E77"/>
+        <text x="14" y="21" fill="#A3C49D" font-size="10" font-weight="700">VERIFIED SMB SNAPSHOTS</text>
+        <text x="14" y="40" fill="#F8F8F8" font-size="11.5" font-weight="600">Bharat Relocators: 4.9★ (300+)</text>
+        <text x="14" y="56" fill="#A3C49D" font-size="11">Republic Packers: 4.7★ (600+)</text>
+      </g>
+
+      <rect x="20" y="316" width="300" height="50" rx="8" fill="#182319" stroke="#7B8E77"/>
+      <text x="170" y="346" fill="#A3C49D" font-size="11" font-weight="700" text-anchor="middle">ACTION: Instant Call / WhatsApp Quote</text>
+    </g>
+  </g>
+
+  <!-- Bottom Bar -->
+  <rect x="60" y="560" width="1080" height="62" rx="10" fill="#181818" stroke="#2B2B2B"/>
+  <text x="84" y="586" fill="#D4A373" font-size="11.5" font-weight="700">KOLKATA MICRO-MARKETS:</text>
+  <text x="268" y="586" fill="#F8F8F8" font-size="11.5">Santoshpur • Jadavpur • Behala • Haltu • Kasba • Salt Lake • New Town • Howrah • Dankuni</text>
+  <text x="84" y="606" fill="#9CA3AF" font-size="10.5">Spot My Business (/services/local-seo &amp; /locations/kolkata) • Recorded Portfolio Snapshots • Anti-Doorway Local SEO Standard</text>
+</svg>
+`;
+
+// 16. Post 7 Visual 1: Kolkata Micro-Market Corridor & NAP Synchronization Architecture
+const kolkataMicroMarketPlaybookSvg = `
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0B0B0B"/>
+  <rect x="20" y="20" width="1160" height="635" rx="16" fill="#141414" stroke="#242424" stroke-width="2"/>
+
+  <!-- Glows -->
+  <circle cx="300" cy="340" r="230" fill="#8B5E3C" fill-opacity="0.08"/>
+  <circle cx="900" cy="340" r="240" fill="#7B8E77" fill-opacity="0.09"/>
+
+  <!-- Header -->
+  <text x="60" y="62" fill="#D4A373" font-size="12" font-weight="700" letter-spacing="3">KOLKATA MICRO-MARKET ARCHITECTURE • AVOIDING DOORWAY SPAM</text>
+  <text x="60" y="96" fill="#F8F8F8" font-size="24.5" font-weight="700">Connecting Kolkata Neighborhood Searches to Website &amp; Google Maps</text>
+  <text x="60" y="122" fill="#CFCFCF" font-size="13.5">How 1:1 NAP symmetry, neighborhood landing pages, and ≥3.5★ reviews compound visibility across dense Kolkata PIN codes</text>
+
+  <!-- Left Panel: 5 High-Intent Kolkata Corridors -->
+  <g transform="translate(60, 150)">
+    <rect width="535" height="432" rx="12" fill="#1A1A1A" stroke="#8B5E3C" stroke-width="1.6"/>
+    <rect width="535" height="46" rx="12" fill="#231D16"/>
+    <text x="24" y="29" fill="#E7D3B0" font-size="12" font-weight="700">REAL KOLKATA SEARCH CORRIDORS (BY BUYER PROXIMITY)</text>
+
+    <g transform="translate(22, 64)">
+      <rect width="491" height="58" rx="8" fill="#141414" stroke="#2B2B2B"/>
+      <text x="16" y="22" fill="#D4A373" font-size="11" font-weight="700">1. SOUTH KOLKATA (Santoshpur • Jadavpur • Gariahat • Ballygunge)</text>
+      <text x="16" y="42" fill="#CFCFCF" font-size="11">High density of dental/specialty clinics, coaching institutes &amp; apartment relocations.</text>
+    </g>
+
+    <g transform="translate(22, 134)">
+      <rect width="491" height="58" rx="8" fill="#141414" stroke="#2B2B2B"/>
+      <text x="16" y="22" fill="#D4A373" font-size="11" font-weight="700">2. BEHALA &amp; TARATALA CORRIDOR (PIN 700034 / 700060)</text>
+      <text x="16" y="42" fill="#CFCFCF" font-size="11">Strong hyperlocal "in Behala" intent for clinics, tutors, caterers &amp; local movers.</text>
+    </g>
+
+    <g transform="translate(22, 204)">
+      <rect width="491" height="58" rx="8" fill="#141414" stroke="#2B2B2B"/>
+      <text x="16" y="22" fill="#D4A373" font-size="11" font-weight="700">3. HALTU • KASBA • EM BYPASS BELT (PIN 700078 / 700107)</text>
+      <text x="16" y="42" fill="#CFCFCF" font-size="11">Major hub for inter-city relocation logistics, diagnostic labs &amp; residential services.</text>
+    </g>
+
+    <g transform="translate(22, 274)">
+      <rect width="491" height="58" rx="8" fill="#141414" stroke="#2B2B2B"/>
+      <text x="16" y="22" fill="#D4A373" font-size="11" font-weight="700">4. SALT LAKE (BIDHANNAGAR) &amp; NEW TOWN RAJARHAT</text>
+      <text x="16" y="42" fill="#CFCFCF" font-size="11">IT-corridor professionals searching on mobile for fast clinic bookings &amp; home shifting.</text>
+    </g>
+
+    <g transform="translate(22, 344)">
+      <rect width="491" height="58" rx="8" fill="#141414" stroke="#7B8E77"/>
+      <text x="16" y="22" fill="#A3C49D" font-size="11" font-weight="700">5. HOWRAH &amp; DANKUNI SUBURBAN BELT</text>
+      <text x="16" y="42" fill="#CFCFCF" font-size="11">High-intent board exam coaching &amp; NH-19 freight/relocation corridors.</text>
+    </g>
+  </g>
+
+  <!-- Right Panel: 4-Surface NAP & Signal Sync -->
+  <g transform="translate(615, 150)">
+    <rect width="525" height="432" rx="12" fill="#1A1A1A" stroke="#7B8E77" stroke-width="1.6"/>
+    <rect width="525" height="46" rx="12" fill="#182319"/>
+    <text x="24" y="29" fill="#A3C49D" font-size="12" font-weight="700">THE 4-SURFACE KOLKATA LOCAL TRUST STACK</text>
+
+    <g transform="translate(22, 66)">
+      <rect width="481" height="72" rx="8" fill="#141414" stroke="#2B2B2B"/>
+      <text x="16" y="24" fill="#F8F8F8" font-size="12" font-weight="700">Surface 1: Google Business Profile (Exact Primary Category)</text>
+      <text x="16" y="44" fill="#CFCFCF" font-size="11">Exact signage name, accurate OPD/batch hours, real photos, and</text>
+      <text x="16" y="60" fill="#CFCFCF" font-size="11">UTM-tagged website URL linking to a fast mobile landing page.</text>
+    </g>
+
+    <g transform="translate(22, 150)">
+      <rect width="481" height="72" rx="8" fill="#141414" stroke="#2B2B2B"/>
+      <text x="16" y="24" fill="#F8F8F8" font-size="12" font-weight="700">Surface 2: Dedicated Website Service &amp; Corridor Pages</text>
+      <text x="16" y="44" fill="#CFCFCF" font-size="11">One focused page per core service/corridor with real Kolkata</text>
+      <text x="16" y="60" fill="#CFCFCF" font-size="11">landmarks, LocalBusiness JSON-LD schema &amp; click-to-call bar.</text>
+    </g>
+
+    <g transform="translate(22, 234)">
+      <rect width="481" height="72" rx="8" fill="#141414" stroke="#2B2B2B"/>
+      <text x="16" y="24" fill="#F8F8F8" font-size="12" font-weight="700">Surface 3: Clean Indian Citations (29% Gemini Local Wt)</text>
+      <text x="16" y="44" fill="#CFCFCF" font-size="11">1:1 phone &amp; address match on Sulekha, Justdial, Practo (clinics),</text>
+      <text x="16" y="60" fill="#CFCFCF" font-size="11">and IndiaMART — zero automated spam directory blasts.</text>
+    </g>
+
+    <g transform="translate(22, 318)">
+      <rect width="481" height="90" rx="8" fill="#182319" stroke="#7B8E77"/>
+      <text x="16" y="24" fill="#A3C49D" font-size="11.5" font-weight="700">Surface 4: Continuous Review Velocity (38% Gemini Local Wt)</text>
+      <text x="16" y="45" fill="#F8F8F8" font-size="11.5">Ask happy patients, parents &amp; relocation clients via WhatsApp QR</text>
+      <text x="16" y="62" fill="#CFCFCF" font-size="11">right after service completion and reply calmly within 48 hours.</text>
+      <text x="16" y="79" fill="#A3C49D" font-size="10.5" font-weight="700">Maintains ≥3.5★ eligibility across Google Maps &amp; AI Overviews.</text>
+    </g>
+  </g>
+
+  <!-- Footer -->
+  <text x="600" y="618" fill="#9CA3AF" font-size="11" text-anchor="middle">Spot My Business • Santoshpur, Kolkata HQ • Local SEO &amp; Google Maps Architecture</text>
+</svg>
+`;
+
 async function generate() {
   const file1 = path.join(outputDir, 'gbp-website-alignment-kolkata.webp');
   const file2 = path.join(outputDir, 'google-maps-call-growth-kolkata.webp');
@@ -1636,6 +1853,8 @@ async function generate() {
   const file12 = path.join(outputDir, 'shopify-gst-hidden-costs-india-2026.webp');
   const file13 = path.join(outputDir, 'gbp-suspension-reinstatement-roadmap-india-2026.webp');
   const file14 = path.join(outputDir, 'gbp-video-verification-3-pillars-india.webp');
+  const file15 = path.join(outputDir, 'kolkata-local-seo-3-verticals-2026.webp');
+  const file16 = path.join(outputDir, 'kolkata-micro-market-nap-playbook.webp');
 
   console.log('Rendering gbp-website-alignment-kolkata.webp...');
   await sharp(Buffer.from(gbpSvg))
@@ -1720,6 +1939,18 @@ async function generate() {
     .webp({ quality: 50, effort: 6 })
     .toFile(file14);
   console.log('Saved:', file14);
+
+  console.log('Rendering kolkata-local-seo-3-verticals-2026.webp...');
+  await sharp(Buffer.from(kolkataThreeVerticalsSvg))
+    .webp({ quality: 54, effort: 6 })
+    .toFile(file15);
+  console.log('Saved:', file15);
+
+  console.log('Rendering kolkata-micro-market-nap-playbook.webp...');
+  await sharp(Buffer.from(kolkataMicroMarketPlaybookSvg))
+    .webp({ quality: 54, effort: 6 })
+    .toFile(file16);
+  console.log('Saved:', file16);
 }
 
 generate().catch(err => {
