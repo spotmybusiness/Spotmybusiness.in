@@ -133,6 +133,38 @@ const gbpClients: PortfolioItem[] = [
       "Local Presence Alignment",
     ],
   },
+  {
+    id: "gbp-jadavpur-vidyapith",
+    name: "Jadavpur Vidyapith",
+    initials: "JV",
+    logo: "/images/portfolio/logos/jadavpur-vidyapith-logo.webp",
+    sector: "Educational Institution",
+    destination: "https://share.google/cAT8jgf3Sby0I7FGm",
+    linkText: "Google Profile",
+    linkAriaLabel: "View Jadavpur Vidyapith Google Business Profile",
+    desc: "Google Business Profile management for one of South Kolkata's historic higher secondary schools (est. 1957), keeping campus location pins, institutional details, and parent-student discovery accurate.",
+    highlights: [
+      "Campus Pin & Location Accuracy",
+      "Institutional Category Alignment",
+      "Verified Information & Discovery",
+    ],
+  },
+  {
+    id: "gbp-haiwaan-music",
+    name: "Haiwaan Music",
+    initials: "HM",
+    logo: "/images/portfolio/logos/haiwaan-music-logo.webp",
+    sector: "Music Studio & Audio Production",
+    destination: "https://www.google.com/search?q=haiwaan+music",
+    linkText: "Google Profile",
+    linkAriaLabel: "View Haiwaan Music Google Business Profile",
+    desc: "Google Business Profile setup and local search optimization for an independent music studio and audio production brand, aligning studio discovery, service visibility, and artist booking pathways.",
+    highlights: [
+      "Music Studio Category Setup",
+      "Brand & Visual Profile Alignment",
+      "Direct Artist Inquiry Pathways",
+    ],
+  },
 ];
 
 const webDesignClients: PortfolioItem[] = [
