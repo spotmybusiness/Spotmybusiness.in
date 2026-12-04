@@ -155,7 +155,7 @@ const gbpClients: PortfolioItem[] = [
     initials: "HM",
     logo: "/images/portfolio/logos/haiwaan-music-logo.webp",
     sector: "Music Studio & Audio Production",
-    destination: "https://share.google/FtvF7gwXtZ8VuG0Bx",
+    destination: "https://share.google/CN9Ltfxk1MyobgPxU",
     linkText: "Google Profile",
     linkAriaLabel: "View Haiwaan Music Google Business Profile",
     desc: "Google Business Profile setup and local search optimization for an independent music studio and audio production brand, aligning studio discovery, service visibility, and artist booking pathways.",
