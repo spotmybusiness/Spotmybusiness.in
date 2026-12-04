@@ -31,11 +31,41 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/faq",
   ];
 
+  const staticRouteImages: Record<string, string[]> = {
+    "": [
+      `${baseUrl}/images/og-default.webp`,
+      `${baseUrl}/assets/logo.png`,
+    ],
+    "/about": [
+      `${baseUrl}/images/team/smb-founders.webp`,
+      `${baseUrl}/images/team/swapnonil.webp`,
+      `${baseUrl}/images/team/srijan.webp`,
+      `${baseUrl}/images/team/sagnik.webp`,
+    ],
+    "/case-studies": [
+      `${baseUrl}/images/portfolio/smb-preview.webp`,
+      `${baseUrl}/images/portfolio/bharat-relocators-preview.webp`,
+      `${baseUrl}/images/portfolio/science-squad-preview.webp`,
+      `${baseUrl}/images/portfolio/the-linguist-preview.webp`,
+      `${baseUrl}/images/portfolio/wanna-math-preview.webp`,
+      `${baseUrl}/images/portfolio/logos/smb-logo.webp`,
+      `${baseUrl}/images/portfolio/logos/science-squad-logo.webp`,
+      `${baseUrl}/images/portfolio/logos/bharat-relocators-logo.webp`,
+      `${baseUrl}/images/portfolio/logos/nayak-caterer-logo.webp`,
+      `${baseUrl}/images/portfolio/logos/the-linguist-logo.webp`,
+      `${baseUrl}/images/portfolio/logos/royal-home-spa-logo.webp`,
+      `${baseUrl}/images/portfolio/logos/jadavpur-vidyapith-logo.webp`,
+      `${baseUrl}/images/portfolio/logos/haiwaan-music-logo.webp`,
+      `${baseUrl}/images/portfolio/logos/wanna-math-logo.webp`,
+    ],
+  };
+
   const staticEntries: MetadataRoute.Sitemap = staticRoutes.map((route) => ({
     url: route === "" ? `${baseUrl}/` : `${baseUrl}${route}`,
     lastModified: SITE_RELEASE_DATE,
     changeFrequency: route === "" || route === "/blog" ? "weekly" : "monthly",
     priority: route === "" ? 1.0 : route.startsWith("/services") ? 0.8 : 0.7,
+    ...(staticRouteImages[route] ? { images: staticRouteImages[route] } : {}),
   }));
 
   const locationEntries: MetadataRoute.Sitemap = getAllLocationSlugs().map((slug) => ({
@@ -45,12 +75,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  const blogEntries: MetadataRoute.Sitemap = getAllBlogPosts().map((post) => ({
-    url: `${baseUrl}/blog/${post.slug}`,
-    lastModified: post.modifiedDate,
-    changeFrequency: "monthly",
-    priority: 0.8,
-  }));
+  const blogEntries: MetadataRoute.Sitemap = getAllBlogPosts().map((post) => {
+    const postImages = [
+      post.heroImage,
+      ...post.secondaryImages.filter((img) => img.startsWith("/images/blog/")),
+    ].map((img) => `${baseUrl}${img}`);
+
+    return {
+      url: `${baseUrl}/blog/${post.slug}`,
+      lastModified: post.modifiedDate,
+      changeFrequency: "monthly",
+      priority: 0.8,
+      images: Array.from(new Set(postImages)),
+    };
+  });
 
   return [...staticEntries, ...locationEntries, ...blogEntries];
 }

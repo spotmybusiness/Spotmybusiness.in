@@ -11,7 +11,11 @@ import {
 
 import About from "@/components/About";
 import TeamShowcase from "@/components/TeamShowcase";
-import { businessInfo, getProviderReference } from "@/lib/business";
+import {
+  businessInfo,
+  getFounderSchemasWithImages,
+  getProviderReference,
+} from "@/lib/business";
 
 export const metadata: Metadata = {
   title: "About Spot My Business | Digital Presence for Local Businesses",
@@ -62,6 +66,7 @@ export default function AboutPage() {
           url: "https://www.spotmybusiness.in/images/team/smb-founders.webp",
         },
       },
+      ...getFounderSchemasWithImages(),
     ],
   };
 

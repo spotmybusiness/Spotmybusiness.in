@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { ExternalLink, Activity } from "lucide-react";
 
 interface ClientData {
@@ -74,16 +73,12 @@ function ClientCard({ client }: { client: ClientData }) {
         <div className="flex justify-between items-start">
           {/* Verified Client Logo or Initials Avatar */}
           {client.logo ? (
-            <div className="w-12 h-12 rounded-full overflow-hidden border border-border-color bg-white shadow-md group-hover:border-bronze/50 transition-colors shrink-0">
-              <Image
-                src={client.logo}
-                alt={`${client.name} logo`}
-                width={48}
-                height={48}
-                loading="lazy"
-                className="h-full w-full object-cover"
-              />
-            </div>
+            <div
+              role="img"
+              aria-label={`${client.name} logo`}
+              style={{ backgroundImage: `url(${client.logo})` }}
+              className="w-12 h-12 rounded-full overflow-hidden border border-border-color bg-white bg-cover bg-center shadow-md group-hover:border-bronze/50 transition-colors shrink-0"
+            />
           ) : (
             <div className="w-12 h-12 rounded-2xl bg-secondary-bg border border-border-color flex items-center justify-center font-heading font-bold text-light-bronze text-lg shadow-md group-hover:border-bronze/50 transition-colors">
               {client.initials}

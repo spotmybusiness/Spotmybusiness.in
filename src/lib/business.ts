@@ -104,12 +104,20 @@ export const businessInfo = {
   hoursDescription: "Monday to Sunday: Open 24 hours",
 };
 
-function getFounderSchemas() {
+function getFounderSchemas(includeImages = false) {
   return foundersData.map((f) => ({
     "@type": "Person",
     name: f.name,
     jobTitle: f.jobTitle,
-    image: f.image,
+    ...(includeImages
+      ? {
+          image: {
+            "@type": "ImageObject",
+            url: f.image,
+            caption: `${f.name} — ${f.jobTitle} at Spot My Business`,
+          },
+        }
+      : {}),
     url: `${businessInfo.url}/about#team`,
     alumniOf: {
       "@type": "CollegeOrUniversity",
@@ -120,6 +128,10 @@ function getFounderSchemas() {
     },
     sameAs: [f.sameAs],
   }));
+}
+
+export function getFounderSchemasWithImages() {
+  return getFounderSchemas(true);
 }
 
 export function getProviderReference() {

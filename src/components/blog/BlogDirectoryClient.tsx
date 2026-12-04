@@ -2,7 +2,6 @@
 
 import { useState, useMemo } from "react";
 import Link from "next/link";
-import Image from "next/image";
 import {
   ArrowUpRight,
   Clock,
@@ -160,22 +159,22 @@ export default function BlogDirectoryClient({
 
           <article className="group overflow-hidden rounded-2xl border border-border-color bg-secondary-bg transition-all duration-300 hover:border-bronze/60 shadow-sm">
             <div className="grid grid-cols-1 lg:grid-cols-12">
-              <div className="relative aspect-video w-full overflow-hidden bg-primary-bg lg:col-span-6 lg:aspect-auto">
-                <Image
-                  src={featuredPost.heroImage}
-                  alt={featuredPost.heroImageAlt}
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 50vw"
-                  className="object-cover transition-transform duration-500 group-hover:scale-105"
-                  priority
-                  fetchPriority="high"
+              <Link
+                href={`/blog/${featuredPost.slug}`}
+                aria-label={featuredPost.title}
+                className="relative block aspect-video w-full overflow-hidden bg-primary-bg lg:col-span-6 lg:aspect-auto"
+              >
+                <div
+                  aria-hidden="true"
+                  style={{ backgroundImage: `url(${featuredPost.heroImage})` }}
+                  className="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
                 />
                 <div className="absolute top-4 left-4 flex flex-wrap items-center gap-2">
                   <span className="rounded-full bg-primary-bg/90 backdrop-blur-md px-3.5 py-1 border border-border-color/80 text-[11px] font-semibold uppercase tracking-wider text-light-bronze">
                     {featuredPost.category}
                   </span>
                 </div>
-              </div>
+              </Link>
 
               <div className="flex flex-col justify-between p-6 md:p-8 lg:col-span-6">
                 <div>
@@ -263,21 +262,22 @@ export default function BlogDirectoryClient({
                 className="group flex flex-col justify-between overflow-hidden rounded-2xl border border-border-color bg-secondary-bg transition-all duration-300 hover:border-bronze/60"
               >
                 <div>
-                  <div className="relative aspect-video w-full overflow-hidden bg-primary-bg">
-                    <Image
-                      src={post.heroImage}
-                      alt={post.heroImageAlt}
-                      fill
-                      loading="lazy"
-                      sizes="(max-width: 768px) 100vw, 50vw"
-                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  <Link
+                    href={`/blog/${post.slug}`}
+                    aria-label={post.title}
+                    className="relative block aspect-video w-full overflow-hidden bg-primary-bg"
+                  >
+                    <div
+                      aria-hidden="true"
+                      style={{ backgroundImage: `url(${post.heroImage})` }}
+                      className="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
                     />
                     <div className="absolute top-3 left-3">
                       <span className="rounded-full bg-primary-bg/90 backdrop-blur-md px-3 py-1 border border-border-color/80 text-[10px] font-semibold uppercase tracking-wider text-light-bronze">
                         {post.category}
                       </span>
                     </div>
-                  </div>
+                  </Link>
 
                   <div className="p-6">
                     <div className="flex items-center gap-3 text-xs text-gray-text mb-3">

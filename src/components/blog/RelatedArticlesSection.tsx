@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Image from "next/image";
 import { ArrowUpRight, Clock } from "lucide-react";
 import type { BlogPost } from "@/lib/blog";
 
@@ -45,16 +44,17 @@ export default function RelatedArticlesSection({
               className="group flex flex-col justify-between overflow-hidden rounded-2xl border border-border-color bg-secondary-bg transition-all duration-300 hover:border-bronze/60"
             >
               <div>
-                <div className="relative aspect-video w-full overflow-hidden bg-primary-bg">
-                  <Image
-                    src={post.heroImage}
-                    alt={post.heroImageAlt}
-                    fill
-                    loading="lazy"
-                    sizes="(max-width: 768px) 100vw, 33vw"
-                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                <Link
+                  href={`/blog/${post.slug}`}
+                  aria-label={post.title}
+                  className="relative block aspect-video w-full overflow-hidden bg-primary-bg"
+                >
+                  <div
+                    aria-hidden="true"
+                    style={{ backgroundImage: `url(${post.heroImage})` }}
+                    className="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
                   />
-                </div>
+                </Link>
                 <div className="p-5">
                   <div className="flex items-center justify-between gap-2 text-[11px] text-gray-text">
                     <span className="font-semibold uppercase tracking-wider text-light-bronze">
