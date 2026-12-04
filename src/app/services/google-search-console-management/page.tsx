@@ -353,8 +353,14 @@ export default function GoogleSearchConsoleManagementPage() {
             </p>
             <div className="mt-4 flex flex-wrap gap-3">
               <Link
-                href="/blog/why-your-google-business-profile-isnt-getting-calls-in-kolkata"
+                href="/blog/core-web-vitals-lcp-inp-cls-business-guide"
                 className="rounded-full border border-bronze/50 bg-primary-bg px-5 py-2 text-xs md:text-sm font-semibold text-light-bronze hover:border-bronze"
+              >
+                Core Web Vitals &amp; Search Console CrUX Field Data Guide →
+              </Link>
+              <Link
+                href="/blog/why-your-google-business-profile-isnt-getting-calls-in-kolkata"
+                className="rounded-full border border-border-color bg-primary-bg px-5 py-2 text-xs md:text-sm text-gray-text hover:text-light-bronze"
               >
                 Using Search Console &amp; GBP Alignment to Fix Zero-Call Profiles →
               </Link>

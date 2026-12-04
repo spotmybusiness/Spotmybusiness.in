@@ -1838,6 +1838,203 @@ const kolkataMicroMarketPlaybookSvg = `
 </svg>
 `;
 
+// 17. Post 8 Hero: 2026 Core Web Vitals Thresholds Diagram (LCP, INP, CLS & TTFB)
+const coreWebVitalsThresholdsSvg = `
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0B0B0B"/>
+  <rect x="20" y="20" width="1160" height="635" rx="16" fill="#141414" stroke="#242424" stroke-width="2"/>
+
+  <!-- Subtle Glows -->
+  <circle cx="240" cy="300" r="220" fill="#8B5E3C" fill-opacity="0.09"/>
+  <circle cx="960" cy="340" r="240" fill="#7B8E77" fill-opacity="0.1"/>
+
+  <!-- Header -->
+  <text x="60" y="62" fill="#D4A373" font-size="12" font-weight="700" letter-spacing="3">SPOT MY BUSINESS • WEB ENGINEERING &amp; CORE WEB VITALS (2026)</text>
+  <text x="60" y="96" fill="#F8F8F8" font-size="25" font-weight="700">Core Web Vitals Thresholds Explained: LCP, INP &amp; CLS (75th Percentile)</text>
+  <text x="60" y="122" fill="#CFCFCF" font-size="13.5">Evaluated from 28 days of real Chrome user visits (CrUX) separately on mobile and desktop — not synthetic lab scores</text>
+
+  <!-- 3 Core Web Vital Cards (y=152) -->
+  <g transform="translate(60, 152)">
+    <!-- LCP Card -->
+    <g transform="translate(0, 0)">
+      <rect width="340" height="360" rx="12" fill="#1A1A1A" stroke="#8B5E3C" stroke-width="1.6"/>
+      <rect width="340" height="46" rx="12" fill="#231D16"/>
+      <text x="22" y="29" fill="#E7D3B0" font-size="12" font-weight="700">01 • LCP (LOADING PERFORMANCE)</text>
+      <text x="22" y="76" fill="#F8F8F8" font-size="17" font-weight="700">Largest Contentful Paint</text>
+      <text x="22" y="98" fill="#CFCFCF" font-size="11.5">"Did the main content show up fast?"</text>
+
+      <!-- Threshold Bar -->
+      <rect x="22" y="122" width="110" height="28" rx="6" fill="#182319" stroke="#7B8E77"/>
+      <text x="77" y="140" fill="#A3C49D" font-size="11" font-weight="700" text-anchor="middle">GOOD ≤ 2.5s</text>
+      <rect x="138" y="122" width="96" height="28" rx="6" fill="#2A2115" stroke="#D4A373"/>
+      <text x="186" y="140" fill="#E7D3B0" font-size="10.5" font-weight="700" text-anchor="middle">2.5s – 4.0s</text>
+      <rect x="240" y="122" width="78" height="28" rx="6" fill="#261919" stroke="#EF4444"/>
+      <text x="279" y="140" fill="#FCA5A5" font-size="10.5" font-weight="700" text-anchor="middle">&gt; 4.0s</text>
+
+      <line x1="22" y1="168" x2="318" y2="168" stroke="#2B2B2B"/>
+      <text x="22" y="192" fill="#D4A373" font-size="10" font-weight="700">WHAT FIXES SLOW MOBILE LCP</text>
+      <text x="22" y="214" fill="#E5E7EB" font-size="11.5">• Compress hero visuals (&lt;45 KB WebP)</text>
+      <text x="22" y="234" fill="#E5E7EB" font-size="11.5">• Add fetchpriority="high" on hero image</text>
+      <text x="22" y="254" fill="#E5E7EB" font-size="11.5">• Never lazy-load above-the-fold hero</text>
+      <text x="22" y="274" fill="#E5E7EB" font-size="11.5">• Keep server TTFB ≤ 0.8s (SSG/CDN)</text>
+
+      <rect x="22" y="298" width="296" height="44" rx="8" fill="#141414" stroke="#2B2B2B"/>
+      <text x="170" y="324" fill="#CFCFCF" font-size="11" font-weight="600" text-anchor="middle">Primary Culprit: Uncompressed 2MB Hero PNGs</text>
+    </g>
+
+    <!-- INP Card -->
+    <g transform="translate(370, 0)">
+      <rect width="340" height="360" rx="12" fill="#1A1A1A" stroke="#7B8E77" stroke-width="1.6"/>
+      <rect width="340" height="46" rx="12" fill="#182319"/>
+      <text x="22" y="29" fill="#A3C49D" font-size="12" font-weight="700">02 • INP (RESPONSIVENESS — REPLACED FID)</text>
+      <text x="22" y="76" fill="#F8F8F8" font-size="17" font-weight="700">Interaction to Next Paint</text>
+      <text x="22" y="98" fill="#CFCFCF" font-size="11.5">"Did the page react when I tapped?"</text>
+
+      <!-- Threshold Bar -->
+      <rect x="22" y="122" width="110" height="28" rx="6" fill="#182319" stroke="#7B8E77"/>
+      <text x="77" y="140" fill="#A3C49D" font-size="11" font-weight="700" text-anchor="middle">GOOD ≤ 200ms</text>
+      <rect x="138" y="122" width="96" height="28" rx="6" fill="#2A2115" stroke="#D4A373"/>
+      <text x="186" y="140" fill="#E7D3B0" font-size="10.5" font-weight="700" text-anchor="middle">200 – 500ms</text>
+      <rect x="240" y="122" width="78" height="28" rx="6" fill="#261919" stroke="#EF4444"/>
+      <text x="279" y="140" fill="#FCA5A5" font-size="10.5" font-weight="700" text-anchor="middle">&gt; 500ms</text>
+
+      <line x1="22" y1="168" x2="318" y2="168" stroke="#2B2B2B"/>
+      <text x="22" y="192" fill="#A3C49D" font-size="10" font-weight="700">WHAT FIXES SLUGGISH MOBILE INP</text>
+      <text x="22" y="214" fill="#E5E7EB" font-size="11.5">• Ship 0 KB JS on static content pages</text>
+      <text x="22" y="234" fill="#E5E7EB" font-size="11.5">• Use native &lt;details&gt; over JS accordions</text>
+      <text x="22" y="254" fill="#E5E7EB" font-size="11.5">• Remove bloated chat/tracker scripts</text>
+      <text x="22" y="274" fill="#E5E7EB" font-size="11.5">• Break up long main-thread tasks</text>
+
+      <rect x="22" y="298" width="296" height="44" rx="8" fill="#141414" stroke="#2B2B2B"/>
+      <text x="170" y="324" fill="#CFCFCF" font-size="11" font-weight="600" text-anchor="middle">Replaced FID Officially on March 12, 2024</text>
+    </g>
+
+    <!-- CLS Card -->
+    <g transform="translate(740, 0)">
+      <rect width="340" height="360" rx="12" fill="#1A1A1A" stroke="#2D2D2D" stroke-width="1.5"/>
+      <rect width="340" height="46" rx="12" fill="#222222"/>
+      <text x="22" y="29" fill="#E7D3B0" font-size="12" font-weight="700">03 • CLS (VISUAL STABILITY)</text>
+      <text x="22" y="76" fill="#F8F8F8" font-size="17" font-weight="700">Cumulative Layout Shift</text>
+      <text x="22" y="98" fill="#CFCFCF" font-size="11.5">"Did the Call button stay still on tap?"</text>
+
+      <!-- Threshold Bar -->
+      <rect x="22" y="122" width="110" height="28" rx="6" fill="#182319" stroke="#7B8E77"/>
+      <text x="77" y="140" fill="#A3C49D" font-size="11" font-weight="700" text-anchor="middle">GOOD ≤ 0.10</text>
+      <rect x="138" y="122" width="96" height="28" rx="6" fill="#2A2115" stroke="#D4A373"/>
+      <text x="186" y="140" fill="#E7D3B0" font-size="10.5" font-weight="700" text-anchor="middle">0.10 – 0.25</text>
+      <rect x="240" y="122" width="78" height="28" rx="6" fill="#261919" stroke="#EF4444"/>
+      <text x="279" y="140" fill="#FCA5A5" font-size="10.5" font-weight="700" text-anchor="middle">&gt; 0.25</text>
+
+      <line x1="22" y1="168" x2="318" y2="168" stroke="#2B2B2B"/>
+      <text x="22" y="192" fill="#D4A373" font-size="10" font-weight="700">WHAT LOCKS CLS AT 0.00</text>
+      <text x="22" y="214" fill="#E5E7EB" font-size="11.5">• Explicit width &amp; height on all images</text>
+      <text x="22" y="234" fill="#E5E7EB" font-size="11.5">• Reserve space for embeds &amp; banners</text>
+      <text x="22" y="254" fill="#E5E7EB" font-size="11.5">• Self-hosted next/font with swap</text>
+      <text x="22" y="274" fill="#E5E7EB" font-size="11.5">• Avoid late top-injected popups</text>
+
+      <rect x="22" y="298" width="296" height="44" rx="8" fill="#141414" stroke="#2B2B2B"/>
+      <text x="170" y="324" fill="#CFCFCF" font-size="11" font-weight="600" text-anchor="middle">Primary Culprit: Unsized Images &amp; Font Swap</text>
+    </g>
+  </g>
+
+  <!-- Supporting Diagnostics Bar -->
+  <rect x="60" y="534" width="1080" height="86" rx="10" fill="#181818" stroke="#2B2B2B"/>
+  <text x="84" y="562" fill="#D4A373" font-size="11.5" font-weight="700">SUPPORTING DIAGNOSTIC METRICS:</text>
+  <text x="328" y="562" fill="#F8F8F8" font-size="11.5">TTFB (Time to First Byte): Good ≤ 0.8s  •  FCP (First Contentful Paint): Good ≤ 1.8s</text>
+  <text x="84" y="586" fill="#A3C49D" font-size="11" font-weight="600">PASSING CONDITION:</text>
+  <text x="224" y="586" fill="#CFCFCF" font-size="11">At least 75% of real Chrome visits over 28 days must hit "Good" on ALL THREE Core Web Vitals simultaneously.</text>
+  <text x="84" y="608" fill="#9CA3AF" font-size="10">Grounded in Google web.dev Core Web Vitals Documentation • Spot My Business (/services/website-performance)</text>
+</svg>
+`;
+
+// 18. Post 8 Visual 1: Lighthouse Lab Data vs. CrUX 75th Percentile Failure Diagnostic
+const labVsCruxDiagnosticSvg = `
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0B0B0B"/>
+  <rect x="20" y="20" width="1160" height="635" rx="16" fill="#141414" stroke="#242424" stroke-width="2"/>
+
+  <!-- Subtle Glows -->
+  <circle cx="300" cy="340" r="230" fill="#8B5E3C" fill-opacity="0.08"/>
+  <circle cx="900" cy="340" r="240" fill="#EF4444" fill-opacity="0.06"/>
+
+  <!-- Header -->
+  <text x="60" y="62" fill="#D4A373" font-size="12" font-weight="700" letter-spacing="3">DIAGNOSTIC BREAKDOWN • WHY VANITY PAGESPEED SCORES MISLEAD</text>
+  <text x="60" y="96" fill="#F8F8F8" font-size="24.5" font-weight="700">Lighthouse Lab Data vs. 28-Day CrUX Field Data (The 75th Percentile Rule)</text>
+  <text x="60" y="122" fill="#CFCFCF" font-size="13.5">Why a website can score 96/100 in a single desktop lab test and still FAIL Core Web Vitals in Google Search Console</text>
+
+  <!-- Left Panel: Synthetic Lab Test (Lighthouse) -->
+  <g transform="translate(60, 150)">
+    <rect width="525" height="432" rx="12" fill="#1A1A1A" stroke="#8B5E3C" stroke-width="1.5"/>
+    <rect width="525" height="46" rx="12" fill="#231D16"/>
+    <text x="24" y="29" fill="#E7D3B0" font-size="12" font-weight="700">LIGHTHOUSE LAB DATA (SYNTHETIC SIMULATION)</text>
+
+    <g transform="translate(22, 66)">
+      <rect width="481" height="80" rx="8" fill="#141414" stroke="#2B2B2B"/>
+      <text x="16" y="24" fill="#D4A373" font-size="10.5" font-weight="700">HOW IT MEASURES</text>
+      <text x="16" y="45" fill="#F8F8F8" font-size="12" font-weight="600">Single simulated load on a fixed test server</text>
+      <text x="16" y="64" fill="#CFCFCF" font-size="11">Zero real users clicking, scrolling, or tapping dropdowns.</text>
+    </g>
+
+    <g transform="translate(22, 160)">
+      <rect width="481" height="126" rx="8" fill="#141414" stroke="#2B2B2B"/>
+      <text x="16" y="24" fill="#D4A373" font-size="10.5" font-weight="700">LIGHTHOUSE PERFORMANCE SCORE WEIGHTING</text>
+      <text x="16" y="48" fill="#E5E7EB" font-size="11.5">• Total Blocking Time (TBT — lab proxy for INP): 30%</text>
+      <text x="16" y="68" fill="#E5E7EB" font-size="11.5">• Largest Contentful Paint (LCP): 25%</text>
+      <text x="16" y="88" fill="#E5E7EB" font-size="11.5">• Cumulative Layout Shift (CLS): 25%</text>
+      <text x="16" y="108" fill="#9CA3AF" font-size="11">• FCP (10%) + Speed Index (10%) — cannot measure real INP!</text>
+    </g>
+
+    <rect x="22" y="304" width="481" height="106" rx="10" fill="#1F1B17" stroke="#8B5E3C"/>
+    <text x="38" y="330" fill="#D4A373" font-size="11" font-weight="700">THE AGENCY "99+ SCORE" GIMMICK:</text>
+    <text x="38" y="352" fill="#F8F8F8" font-size="11.5">A script-deferring plugin can fake a 98 desktop Lighthouse score</text>
+    <text x="38" y="370" fill="#F8F8F8" font-size="11.5">while real Indian 4G Android visitors still wait 4.2s for hero</text>
+    <text x="38" y="388" fill="#F8F8F8" font-size="11.5">images or experience 400ms lag when tapping "Call Now".</text>
+  </g>
+
+  <!-- Right Panel: 28-Day CrUX Field Assessment -->
+  <g transform="translate(615, 150)">
+    <rect width="525" height="432" rx="12" fill="#1A1A1A" stroke="#EF4444" stroke-width="1.5"/>
+    <rect width="525" height="46" rx="12" fill="#261919"/>
+    <text x="24" y="29" fill="#FCA5A5" font-size="12" font-weight="700">CRUX FIELD DATA: WHY ONE WEAK METRIC FAILS THE URL</text>
+
+    <g transform="translate(22, 66)">
+      <rect width="481" height="66" rx="8" fill="#141414" stroke="#EF4444"/>
+      <text x="16" y="23" fill="#FCA5A5" font-size="11" font-weight="700">LCP: 67.5% Good Visits (FAIL — Below 75% Threshold)</text>
+      <rect x="16" y="36" width="300" height="14" rx="4" fill="#261919"/>
+      <rect x="16" y="36" width="202" height="14" rx="4" fill="#EF4444"/>
+      <text x="330" y="48" fill="#FCA5A5" font-size="11" font-weight="700">67.5% &lt; 75%</text>
+    </g>
+
+    <g transform="translate(22, 146)">
+      <rect width="481" height="66" rx="8" fill="#141414" stroke="#7B8E77"/>
+      <text x="16" y="23" fill="#A3C49D" font-size="11" font-weight="700">INP: 95.3% Good Visits (PASS — Above 75% Threshold)</text>
+      <rect x="16" y="36" width="300" height="14" rx="4" fill="#182319"/>
+      <rect x="16" y="36" width="286" height="14" rx="4" fill="#7B8E77"/>
+      <text x="330" y="48" fill="#A3C49D" font-size="11" font-weight="700">95.3% ≥ 75%</text>
+    </g>
+
+    <g transform="translate(22, 226)">
+      <rect width="481" height="66" rx="8" fill="#141414" stroke="#7B8E77"/>
+      <text x="16" y="23" fill="#A3C49D" font-size="11" font-weight="700">CLS: 98.5% Good Visits (PASS — Above 75% Threshold)</text>
+      <rect x="16" y="36" width="300" height="14" rx="4" fill="#182319"/>
+      <rect x="16" y="36" width="295" height="14" rx="4" fill="#7B8E77"/>
+      <text x="330" y="48" fill="#A3C49D" font-size="11" font-weight="700">98.5% ≥ 75%</text>
+    </g>
+
+    <rect x="22" y="312" width="481" height="98" rx="10" fill="#261919" stroke="#EF4444" stroke-width="1.2"/>
+    <text x="38" y="338" fill="#FCA5A5" font-size="11.5" font-weight="700">OVERALL SEARCH CONSOLE RESULT: FAILED</text>
+    <text x="38" y="360" fill="#F8F8F8" font-size="11.5">Even with 95.3% INP and 98.5% CLS, falling short of 75%</text>
+    <text x="38" y="378" fill="#F8F8F8" font-size="11.5">on LCP alone fails the entire URL's mobile CWV assessment.</text>
+    <text x="38" y="396" fill="#CFCFCF" font-size="10.5">Fix the exact failing bottleneck first — never chase vanity scores.</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="600" y="618" fill="#9CA3AF" font-size="11" text-anchor="middle">Official Google Search Console CrUX Methodology (web.dev/articles/vitals) • Spot My Business Web Engineering</text>
+</svg>
+`;
+
 async function generate() {
   const file1 = path.join(outputDir, 'gbp-website-alignment-kolkata.webp');
   const file2 = path.join(outputDir, 'google-maps-call-growth-kolkata.webp');
@@ -1855,6 +2052,8 @@ async function generate() {
   const file14 = path.join(outputDir, 'gbp-video-verification-3-pillars-india.webp');
   const file15 = path.join(outputDir, 'kolkata-local-seo-3-verticals-2026.webp');
   const file16 = path.join(outputDir, 'kolkata-micro-market-nap-playbook.webp');
+  const file17 = path.join(outputDir, 'core-web-vitals-thresholds-2026.webp');
+  const file18 = path.join(outputDir, 'lab-vs-crux-75th-percentile-diagnostic.webp');
 
   console.log('Rendering gbp-website-alignment-kolkata.webp...');
   await sharp(Buffer.from(gbpSvg))
@@ -1951,6 +2150,18 @@ async function generate() {
     .webp({ quality: 54, effort: 6 })
     .toFile(file16);
   console.log('Saved:', file16);
+
+  console.log('Rendering core-web-vitals-thresholds-2026.webp...');
+  await sharp(Buffer.from(coreWebVitalsThresholdsSvg))
+    .webp({ quality: 52, effort: 6 })
+    .toFile(file17);
+  console.log('Saved:', file17);
+
+  console.log('Rendering lab-vs-crux-75th-percentile-diagnostic.webp...');
+  await sharp(Buffer.from(labVsCruxDiagnosticSvg))
+    .webp({ quality: 52, effort: 6 })
+    .toFile(file18);
+  console.log('Saved:', file18);
 }
 
 generate().catch(err => {

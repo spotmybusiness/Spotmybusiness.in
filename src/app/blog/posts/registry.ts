@@ -1,5 +1,6 @@
 import type { ComponentType } from "react";
 import type { BlogPost } from "@/lib/blog";
+import CoreWebVitalsBusinessGuidePost from "@/app/blog/posts/CoreWebVitalsBusinessGuidePost";
 import KolkataLocalSeoChecklistClinicsCoachingMoversPost from "@/app/blog/posts/KolkataLocalSeoChecklistClinicsCoachingMoversPost";
 import FixSuspendedGbpIndiaPost from "@/app/blog/posts/FixSuspendedGbpIndiaPost";
 import WebsiteDevelopmentPriceComparisonIndiaPost from "@/app/blog/posts/WebsiteDevelopmentPriceComparisonIndiaPost";
@@ -10,6 +11,7 @@ import GbpOptimizationChecklistPost from "@/app/blog/posts/GbpOptimizationCheckl
 import KolkataGbpNoCallsPost from "@/app/blog/posts/KolkataGbpNoCallsPost";
 
 export const blogPostRegistry: Record<string, ComponentType<{ post: BlogPost }>> = {
+  "core-web-vitals-lcp-inp-cls-business-guide": CoreWebVitalsBusinessGuidePost,
   "kolkata-local-seo-checklist-clinics-coaching-movers":
     KolkataLocalSeoChecklistClinicsCoachingMoversPost,
   "fix-suspended-google-business-profile-india": FixSuspendedGbpIndiaPost,

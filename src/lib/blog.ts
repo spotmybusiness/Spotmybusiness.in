@@ -28,6 +28,51 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "core-web-vitals-lcp-inp-cls-business-guide",
+    title:
+      "Core Web Vitals in Plain English: What LCP, INP, and CLS Measure—and What Actually Fixes Slow Mobile Pages",
+    metaTitle: "Core Web Vitals Explained: LCP, INP & CLS [2026 Guide]",
+    metaDescription:
+      "Understand LCP (≤2.5s), INP (≤200ms), and CLS (≤0.1). Learn why lab scores differ from CrUX field data and how to fix slow mobile pages.",
+    category: "Website Engineering & Pricing",
+    targetPillar: "Website Performance & Core Web Vitals",
+    targetServiceUrl: "/services/website-performance",
+    publishDate: "2026-12-04",
+    modifiedDate: "2026-12-04",
+    readTime: "11 min read",
+    status: "published",
+    keywords: [
+      "core web vitals lcp inp cls explained",
+      "how to fix poor inp and lcp on mobile",
+      "75th percentile rule core web vitals",
+      "lab data vs field data pagespeed insights",
+      "website performance optimization india",
+    ],
+    relatedSlugs: [
+      "website-development-price-comparison-india",
+      "ai-search-optimization-geo-vs-aeo-vs-seo",
+      "kolkata-local-seo-checklist-clinics-coaching-movers",
+    ],
+    author: {
+      name: "Sagnik Bhaskar",
+      role: "Co-Founder & Web Engineering Lead",
+      qualification: "Kalyani Government Engineering College",
+      linkedin: "https://www.linkedin.com/in/sagnik-bhaskar-2b42b93a6",
+    },
+    excerpt:
+      "Stop chasing synthetic desktop 99+ PageSpeed screenshots while real mobile visitors bounce. Learn what LCP (≤2.5s), INP (≤200ms), and CLS (≤0.1) measure at the 75th percentile, why lab data differs from Search Console CrUX field data, and the 4 engineering fixes that actually speed up mobile sites.",
+    heroImage: "/images/blog/core-web-vitals-thresholds-2026.webp",
+    heroImageAlt:
+      "2026 Core Web Vitals Thresholds Diagram for LCP, INP, and CLS at the 75th Percentile",
+    secondaryImages: ["/images/blog/lab-vs-crux-75th-percentile-diagnostic.webp"],
+    featured: true,
+    keyHighlights: [
+      "Official web.dev thresholds: LCP ≤2.5s, INP ≤200ms, CLS ≤0.1 & TTFB ≤0.8s",
+      "Why 67.5% Good LCP fails overall Search Console CrUX even with 95%+ INP & CLS",
+      "4 durable engineering fixes for Indian 4G/5G mobile networks without vanity gimmicks",
+    ],
+  },
+  {
     slug: "kolkata-local-seo-checklist-clinics-coaching-movers",
     title:
       "Google Maps & Local SEO Checklist for Clinics, Coaching Centers & Movers in Kolkata",
