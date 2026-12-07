@@ -28,6 +28,51 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "google-review-management-response-workflow",
+    title:
+      "How to Get & Respond to Google Reviews Ethically in India: Workflows for Maps & Gemini AI",
+    metaTitle: "Ethical Google Review Workflow in India: Maps & AI [2026]",
+    metaDescription:
+      "Learn how to get and reply to Google reviews ethically in India. Avoid fake-engagement bans, build Maps Place Topics & use copy-ready owner reply templates.",
+    category: "Google Business Profile",
+    targetPillar: "Reputation Management & Google Reviews",
+    targetServiceUrl: "/services/reputation-management",
+    publishDate: "2026-12-07",
+    modifiedDate: "2026-12-07",
+    readTime: "12 min read",
+    status: "published",
+    keywords: [
+      "how to get google reviews ethically india",
+      "google business profile review policy fake engagement",
+      "how to respond to negative google reviews templates",
+      "google reviews maps ranking gemini ai",
+      "reputation management workflow kolkata india",
+    ],
+    relatedSlugs: [
+      "google-business-profile-optimization-checklist",
+      "fix-suspended-google-business-profile-india",
+      "ai-search-optimization-geo-vs-aeo-vs-seo",
+    ],
+    author: {
+      name: "Swapnonil Nath",
+      role: "Co-Founder & Local Growth Lead",
+      qualification: "Indian Institute of Technology Kharagpur",
+      linkedin: "https://www.linkedin.com/in/swapnonil-nath-gmb-expert/",
+    },
+    excerpt:
+      "Discounts for 5-star ratings, review gating, and reception Wi-Fi bursts now trigger review sweeps, 30+ day locks, and public warning banners in India. Follow this policy-safe 4-step WhatsApp/QR workflow, 24–48h owner reply playbook, and copy-ready templates built for Google Maps and Gemini AI.",
+    heroImage: "/images/blog/google-review-policy-safe-workflow-india.webp",
+    heroImageAlt:
+      "Policy-Safe Google Review and Response Workflow Diagram for Indian Local Businesses in 2026",
+    secondaryImages: ["/images/blog/review-signals-maps-gemini-ai-2026.webp"],
+    featured: true,
+    keyHighlights: [
+      "Avoid Google's 6 fake-engagement traps that trigger sweeps, locks & public warning banners",
+      "4-step WhatsApp & QR post-service workflow tailored for clinics, coaching, movers & storefronts",
+      "24–48h owner response playbook with 4 adaptable templates + official spam reporting workflow",
+    ],
+  },
+  {
     slug: "core-web-vitals-lcp-inp-cls-business-guide",
     title:
       "Core Web Vitals in Plain English: What LCP, INP, and CLS Measure—and What Actually Fixes Slow Mobile Pages",

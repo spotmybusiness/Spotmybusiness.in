@@ -2035,6 +2035,205 @@ const labVsCruxDiagnosticSvg = `
 </svg>
 `;
 
+// 19. Post 9 Hero: Policy-Safe Google Review & Response Workflow (India 2026)
+const reviewPolicySafeWorkflowSvg = `
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0B0B0B"/>
+  <rect x="20" y="20" width="1160" height="635" rx="16" fill="#141414" stroke="#242424" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="60" y="60" fill="#D4A373" font-size="12" font-weight="700" letter-spacing="3">SPOT MY BUSINESS • REPUTATION GOVERNANCE FRAMEWORK</text>
+  <text x="60" y="94" fill="#F8F8F8" font-size="24" font-weight="700">Policy-Safe Google Review &amp; Response Workflow (India 2026)</text>
+  <text x="60" y="120" fill="#CFCFCF" font-size="13.5">A repeatable, Google-compliant habit that builds Maps &amp; Gemini AI trust without triggering fake-engagement penalties</text>
+
+  <!-- 4-Step Ethical Loop -->
+  <g transform="translate(60, 148)">
+    <!-- Step 1 -->
+    <rect width="248" height="156" rx="12" fill="#1A1A1A" stroke="#8B5E3C" stroke-width="1.4"/>
+    <rect x="18" y="16" width="84" height="22" rx="11" fill="#8B5E3C" fill-opacity="0.28"/>
+    <text x="60" y="31" fill="#E7D3B0" font-size="10.5" font-weight="700" text-anchor="middle">STEP 01</text>
+    <text x="18" y="62" fill="#F8F8F8" font-size="14" font-weight="700">Complete &amp; Confirm</text>
+    <text x="18" y="84" fill="#CFCFCF" font-size="11.5">Finish treatment, delivery,</text>
+    <text x="18" y="102" fill="#CFCFCF" font-size="11.5">or course milestone first.</text>
+    <text x="18" y="132" fill="#D4A373" font-size="10.5" font-weight="600">Never pressure at reception</text>
+
+    <text x="263" y="84" fill="#D4A373" font-size="18" font-weight="800" text-anchor="middle">→</text>
+
+    <!-- Step 2 -->
+    <g transform="translate(278, 0)">
+      <rect width="248" height="156" rx="12" fill="#1A1A1A" stroke="#8B5E3C" stroke-width="1.4"/>
+      <rect x="18" y="16" width="84" height="22" rx="11" fill="#8B5E3C" fill-opacity="0.28"/>
+      <text x="60" y="31" fill="#E7D3B0" font-size="10.5" font-weight="700" text-anchor="middle">STEP 02</text>
+      <text x="18" y="62" fill="#F8F8F8" font-size="14" font-weight="700">2–24h WhatsApp / QR</text>
+      <text x="18" y="84" fill="#CFCFCF" font-size="11.5">Send direct GBP short link</text>
+      <text x="18" y="102" fill="#CFCFCF" font-size="11.5">after service completion.</text>
+      <text x="18" y="132" fill="#D4A373" font-size="10.5" font-weight="600">Posted on client's own 4G/5G</text>
+    </g>
+
+    <text x="541" y="84" fill="#D4A373" font-size="18" font-weight="800" text-anchor="middle">→</text>
+
+    <!-- Step 3 -->
+    <g transform="translate(556, 0)">
+      <rect width="248" height="156" rx="12" fill="#1A1A1A" stroke="#7B8E77" stroke-width="1.4"/>
+      <rect x="18" y="16" width="84" height="22" rx="11" fill="#7B8E77" fill-opacity="0.25"/>
+      <text x="60" y="31" fill="#A3C49D" font-size="10.5" font-weight="700" text-anchor="middle">STEP 03</text>
+      <text x="18" y="62" fill="#F8F8F8" font-size="14" font-weight="700">Unfiltered &amp; Honest</text>
+      <text x="18" y="84" fill="#CFCFCF" font-size="11.5">Invite every customer equally</text>
+      <text x="18" y="102" fill="#CFCFCF" font-size="11.5">with zero gating or script.</text>
+      <text x="18" y="132" fill="#A3C49D" font-size="10.5" font-weight="600">Zero discounts or cashback</text>
+    </g>
+
+    <text x="819" y="84" fill="#7B8E77" font-size="18" font-weight="800" text-anchor="middle">→</text>
+
+    <!-- Step 4 -->
+    <g transform="translate(834, 0)">
+      <rect width="246" height="156" rx="12" fill="#182319" stroke="#7B8E77" stroke-width="1.6"/>
+      <rect x="18" y="16" width="84" height="22" rx="11" fill="#7B8E77" fill-opacity="0.28"/>
+      <text x="60" y="31" fill="#A3C49D" font-size="10.5" font-weight="700" text-anchor="middle">STEP 04</text>
+      <text x="18" y="62" fill="#F8F8F8" font-size="14" font-weight="700">24–48h Owner Reply</text>
+      <text x="18" y="84" fill="#CFCFCF" font-size="11.5">Reply to 100% of reviews—</text>
+      <text x="18" y="102" fill="#CFCFCF" font-size="11.5">positive, mixed, or critical.</text>
+      <text x="18" y="132" fill="#A3C49D" font-size="10.5" font-weight="600">Calm, specific, human tone</text>
+    </g>
+  </g>
+
+  <!-- Comparison Panels -->
+  <g transform="translate(60, 330)">
+    <!-- Left: Policy-Safe -->
+    <rect width="525" height="260" rx="12" fill="#161D17" stroke="#7B8E77" stroke-width="1.4"/>
+    <rect width="525" height="44" rx="12" fill="#1D2B1F"/>
+    <circle cx="24" cy="22" r="5.5" fill="#7B8E77"/>
+    <text x="42" y="27" fill="#A3C49D" font-size="12" font-weight="700" letter-spacing="0.5">POLICY-SAFE HABITS (BUILDS DURABLE TRUST)</text>
+
+    <text x="24" y="76" fill="#A3C49D" font-size="12" font-weight="700">✓ Steady Weekly Cadence</text>
+    <text x="24" y="95" fill="#CFCFCF" font-size="11.5">Ask 3–10 real customers per week rather than bulk 500-contact blasts</text>
+
+    <text x="24" y="128" fill="#A3C49D" font-size="12" font-weight="700">✓ Natural Open Prompting</text>
+    <text x="24" y="147" fill="#CFCFCF" font-size="11.5">"Share what service you took and how your experience was"—never scripted</text>
+
+    <text x="24" y="180" fill="#A3C49D" font-size="12" font-weight="700">✓ Separate Resolution Channel</text>
+    <text x="24" y="199" fill="#CFCFCF" font-size="11.5">Acknowledge criticism publicly; resolve billing/case details via phone/email</text>
+
+    <text x="24" y="232" fill="#A3C49D" font-size="12" font-weight="700">✓ Evidence-Based Spam Reporting</text>
+    <text x="24" y="250" fill="#CFCFCF" font-size="11.5">Flag policy-violating competitor fakes via Google's Review Management Tool</text>
+
+    <!-- Right: Policy Traps -->
+    <g transform="translate(555, 0)">
+      <rect width="525" height="260" rx="12" fill="#1E1515" stroke="#EF4444" stroke-width="1.4"/>
+      <rect width="525" height="44" rx="12" fill="#2A1919"/>
+      <circle cx="24" cy="22" r="5.5" fill="#EF4444"/>
+      <text x="42" y="27" fill="#FCA5A5" font-size="12" font-weight="700" letter-spacing="0.5">POLICY TRAPS (RISK SWEEPS, WARNINGS &amp; BANS)</text>
+
+      <text x="24" y="76" fill="#FCA5A5" font-size="12" font-weight="700">✕ Discounts, Freebies or Cashback</text>
+      <text x="24" y="95" fill="#CFCFCF" font-size="11.5">"Show a 5★ review for ₹200 off" violates Google's Fake Engagement Policy</text>
+
+      <text x="24" y="128" fill="#FCA5A5" font-size="12" font-weight="700">✕ Review Gating (Pre-Screening Funnels)</text>
+      <text x="24" y="147" fill="#CFCFCF" font-size="11.5">Routing only happy clients to Google while hiding 1–3★ complaints privately</text>
+
+      <text x="24" y="180" fill="#FCA5A5" font-size="12" font-weight="700">✕ Office Wi-Fi &amp; Reception Kiosk Bursts</text>
+      <text x="24" y="199" fill="#CFCFCF" font-size="11.5">Multiple reviews from one IP/device cluster trigger automated spam deletion</text>
+
+      <text x="24" y="232" fill="#FCA5A5" font-size="12" font-weight="700">✕ Paid Review Swaps or Employee Accounts</text>
+      <text x="24" y="250" fill="#CFCFCF" font-size="11.5">Can trigger 30+ day review locks &amp; public "Fake reviews removed" banners</text>
+    </g>
+  </g>
+
+  <!-- Footer -->
+  <text x="600" y="625" fill="#9CA3AF" font-size="11" text-anchor="middle">Aligned with Google Maps Contributed Content &amp; Fake Engagement Policy (2026) • Spot My Business Reputation Governance</text>
+</svg>
+`;
+
+// 20. Post 9 Inline Visual: How Reviews & Owner Replies Feed Google Maps & Gemini AI
+const reviewSignalsMapsGeminiSvg = `
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0B0B0B"/>
+  <rect x="20" y="20" width="1160" height="635" rx="16" fill="#141414" stroke="#242424" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="60" y="60" fill="#D4A373" font-size="12" font-weight="700" letter-spacing="3">SPOT MY BUSINESS • LOCAL MAPS &amp; AI DISCOVERY SIGNALS</text>
+  <text x="60" y="94" fill="#F8F8F8" font-size="24" font-weight="700">How Customer Reviews &amp; Owner Replies Shape Maps &amp; Gemini AI</text>
+  <text x="60" y="120" fill="#CFCFCF" font-size="13.5">Three core trust signal pillars Google evaluates across Local 3-Pack rankings, Place Topics, and AI recommendations</text>
+
+  <!-- 3 Primary Signal Columns -->
+  <g transform="translate(60, 150)">
+    <!-- Column 1 -->
+    <rect width="340" height="325" rx="12" fill="#1A1A1A" stroke="#8B5E3C" stroke-width="1.5"/>
+    <rect width="340" height="44" rx="12" fill="#231D16"/>
+    <text x="20" y="27" fill="#E7D3B0" font-size="12" font-weight="700">01 • VELOCITY &amp; RECENCY</text>
+
+    <text x="20" y="76" fill="#F8F8F8" font-size="14" font-weight="700">Consistent Fresh Proof</text>
+    <text x="20" y="99" fill="#CFCFCF" font-size="11.5">Fresh monthly reviews confirm the</text>
+    <text x="20" y="117" fill="#CFCFCF" font-size="11.5">business is active and delivering</text>
+    <text x="20" y="135" fill="#CFCFCF" font-size="11.5">today—not relying on 2022 praise.</text>
+
+    <rect x="20" y="158" width="300" height="70" rx="8" fill="#141414" stroke="#2D2D2D"/>
+    <text x="34" y="180" fill="#D4A373" font-size="10.5" font-weight="700">HEALTHY PATTERN</text>
+    <text x="34" y="200" fill="#E5E7EB" font-size="11.5">Steady weekly/monthly drip aligned</text>
+    <text x="34" y="216" fill="#E5E7EB" font-size="11.5">with real client transaction volume</text>
+
+    <rect x="20" y="240" width="300" height="66" rx="8" fill="#141414" stroke="#2D2D2D"/>
+    <text x="34" y="262" fill="#FCA5A5" font-size="10.5" font-weight="700">ANOMALY RISK</text>
+    <text x="34" y="282" fill="#CFCFCF" font-size="11.5">0 reviews for 8 months → 40 in 2 days</text>
+    <text x="34" y="298" fill="#CFCFCF" font-size="11.5">triggers automated spam holdbacks</text>
+
+    <!-- Column 2 -->
+    <g transform="translate(370, 0)">
+      <rect width="340" height="325" rx="12" fill="#1A1A1A" stroke="#7B8E77" stroke-width="1.5"/>
+      <rect width="340" height="44" rx="12" fill="#182319"/>
+      <text x="20" y="27" fill="#A3C49D" font-size="12" font-weight="700">02 • PLACE TOPICS &amp; AI TEXT</text>
+
+      <text x="20" y="76" fill="#F8F8F8" font-size="14" font-weight="700">Semantic Grounding</text>
+      <text x="20" y="99" fill="#CFCFCF" font-size="11.5">Specific customer descriptions feed</text>
+      <text x="20" y="117" fill="#CFCFCF" font-size="11.5">Google Maps "Review Justifications"</text>
+      <text x="20" y="135" fill="#CFCFCF" font-size="11.5">and Gemini local summaries.</text>
+
+      <rect x="20" y="158" width="300" height="70" rx="8" fill="#141414" stroke="#2D2D2D"/>
+      <text x="34" y="180" fill="#A3C49D" font-size="10.5" font-weight="700">HIGH-SIGNAL DETAIL</text>
+      <text x="34" y="200" fill="#E5E7EB" font-size="11.5">"Punctual packing in Haltu, zero</text>
+      <text x="34" y="216" fill="#E5E7EB" font-size="11.5">damage during Kolkata house shift"</text>
+
+      <rect x="20" y="240" width="300" height="66" rx="8" fill="#141414" stroke="#2D2D2D"/>
+      <text x="34" y="262" fill="#9CA3AF" font-size="10.5" font-weight="700">LOW-SIGNAL REVIEW</text>
+      <text x="34" y="282" fill="#CFCFCF" font-size="11.5">"Nice service" / blank 5★ star tap</text>
+      <text x="34" y="298" fill="#CFCFCF" font-size="11.5">adds zero topic context for AI search</text>
+    </g>
+
+    <!-- Column 3 -->
+    <g transform="translate(740, 0)">
+      <rect width="340" height="325" rx="12" fill="#1A1A1A" stroke="#D4A373" stroke-width="1.5"/>
+      <rect width="340" height="44" rx="12" fill="#231D16"/>
+      <text x="20" y="27" fill="#E7D3B0" font-size="12" font-weight="700">03 • REPLIES &amp; RATING FLOOR</text>
+
+      <text x="20" y="76" fill="#F8F8F8" font-size="14" font-weight="700">Active Governance &amp; Trust</text>
+      <text x="20" y="99" fill="#CFCFCF" font-size="11.5">Prompt replies prove real human</text>
+      <text x="20" y="117" fill="#CFCFCF" font-size="11.5">accountability—especially when</text>
+      <text x="20" y="135" fill="#CFCFCF" font-size="11.5">buyers read 1–3★ complaints first.</text>
+
+      <rect x="20" y="158" width="300" height="70" rx="8" fill="#141414" stroke="#2D2D2D"/>
+      <text x="34" y="180" fill="#D4A373" font-size="10.5" font-weight="700">PRACTICAL TARGETS</text>
+      <text x="34" y="200" fill="#E5E7EB" font-size="11.5">≥3.5★ baseline eligibility floor;</text>
+      <text x="34" y="216" fill="#E5E7EB" font-size="11.5">4.5★–4.9★ wins buyer trust naturally</text>
+
+      <rect x="20" y="240" width="300" height="66" rx="8" fill="#141414" stroke="#2D2D2D"/>
+      <text x="34" y="262" fill="#A3C49D" font-size="10.5" font-weight="700">RESPONSE DISCIPLINE</text>
+      <text x="34" y="282" fill="#E5E7EB" font-size="11.5">Reply within 24–48h with zero</text>
+      <text x="34" y="298" fill="#E5E7EB" font-size="11.5">copy-paste spam or defensive tone</text>
+    </g>
+  </g>
+
+  <!-- Verified Portfolio Snapshot Bar -->
+  <rect x="60" y="502" width="1080" height="92" rx="12" fill="#181818" stroke="#8B5E3C" stroke-width="1.2"/>
+  <text x="84" y="530" fill="#D4A373" font-size="11" font-weight="700" letter-spacing="1">RECORDED PORTFOLIO SNAPSHOTS (AUTHENTIC LOCAL REPUTATION IN KOLKATA &amp; WB)</text>
+  <text x="84" y="556" fill="#F8F8F8" font-size="13" font-weight="600">Science Squad: 5.0★ (30+)   •   Bharat Relocators: 4.9★ (300+)   •   Nayak Decorators: 4.8★ (50+)   •   Republic Packers: 4.7★ (600+)</text>
+  <text x="84" y="578" fill="#9CA3AF" font-size="11">All profiles maintained with honest customer feedback—zero purchased testimonials, zero review gating, zero guaranteed star scores.</text>
+
+  <!-- Footer -->
+  <text x="600" y="628" fill="#9CA3AF" font-size="11" text-anchor="middle">Spot My Business • Google Business Profile &amp; Reputation Management (/services/reputation-management)</text>
+</svg>
+`;
+
 async function generate() {
   const file1 = path.join(outputDir, 'gbp-website-alignment-kolkata.webp');
   const file2 = path.join(outputDir, 'google-maps-call-growth-kolkata.webp');
@@ -2054,6 +2253,8 @@ async function generate() {
   const file16 = path.join(outputDir, 'kolkata-micro-market-nap-playbook.webp');
   const file17 = path.join(outputDir, 'core-web-vitals-thresholds-2026.webp');
   const file18 = path.join(outputDir, 'lab-vs-crux-75th-percentile-diagnostic.webp');
+  const file19 = path.join(outputDir, 'google-review-policy-safe-workflow-india.webp');
+  const file20 = path.join(outputDir, 'review-signals-maps-gemini-ai-2026.webp');
 
   console.log('Rendering gbp-website-alignment-kolkata.webp...');
   await sharp(Buffer.from(gbpSvg))
@@ -2162,6 +2363,18 @@ async function generate() {
     .webp({ quality: 52, effort: 6 })
     .toFile(file18);
   console.log('Saved:', file18);
+
+  console.log('Rendering google-review-policy-safe-workflow-india.webp...');
+  await sharp(Buffer.from(reviewPolicySafeWorkflowSvg))
+    .webp({ quality: 52, effort: 6 })
+    .toFile(file19);
+  console.log('Saved:', file19);
+
+  console.log('Rendering review-signals-maps-gemini-ai-2026.webp...');
+  await sharp(Buffer.from(reviewSignalsMapsGeminiSvg))
+    .webp({ quality: 52, effort: 6 })
+    .toFile(file20);
+  console.log('Saved:', file20);
 }
 
 generate().catch(err => {

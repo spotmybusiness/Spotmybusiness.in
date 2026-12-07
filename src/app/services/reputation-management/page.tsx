@@ -370,8 +370,14 @@ export default function ReputationManagementPage() {
             </p>
             <div className="mt-4 flex flex-wrap gap-3">
               <Link
-                href="/blog/google-business-profile-optimization-checklist"
+                href="/blog/google-review-management-response-workflow"
                 className="rounded-full border border-bronze/50 bg-primary-bg px-5 py-2 text-xs md:text-sm font-semibold text-light-bronze hover:border-bronze"
+              >
+                Ethical Google Review &amp; Response Workflow (India 2026) →
+              </Link>
+              <Link
+                href="/blog/google-business-profile-optimization-checklist"
+                className="rounded-full border border-border-color bg-primary-bg px-5 py-2 text-xs md:text-sm text-gray-text hover:text-light-bronze"
               >
                 GBP Optimization Checklist: Review Governance &amp; Replies →
               </Link>
