@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import FloatingContactActions from "@/components/FloatingContactActions";
 import { ThemeProvider } from "@/components/ThemeProvider";
+import WinterAtmosphere from "@/components/WinterAtmosphere";
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
@@ -160,6 +161,7 @@ export default function RootLayout({
 
 
         <ThemeProvider>
+          <WinterAtmosphere />
           <Navbar />
           {children}
           <FloatingContactActions />

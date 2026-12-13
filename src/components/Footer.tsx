@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowUp } from "lucide-react";
 import { getServicesByCluster } from "@/lib/services";
 import { socialLinks } from "@/lib/business";
+import { SnowCap, MinimalPineTree } from "@/components/WinterDecorations";
 
 const webAndAIServices = [
   ...getServicesByCluster("web-engineering"),
@@ -17,6 +18,23 @@ const searchAndGovernanceServices = [
 export default function Footer() {
   return (
     <footer className="bg-primary-bg relative z-10 border-t border-border-color">
+      {/* Subtle winter snow crust & quiet minimalist pine silhouettes along footer top */}
+      <SnowCap variant="banner" className="pointer-events-none absolute top-0 left-0 right-0 h-2.5 opacity-75 z-20" />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -top-7 left-6 md:left-12 hidden sm:flex items-end gap-1 opacity-80 z-10"
+      >
+        <MinimalPineTree size={18} />
+        <MinimalPineTree size={24} withStar />
+      </div>
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -top-7 right-6 md:right-12 hidden sm:flex items-end gap-1 opacity-80 z-10"
+      >
+        <MinimalPineTree size={22} withStar />
+        <MinimalPineTree size={16} />
+      </div>
+
       {/* Premium top accent border line in bronze gradient */}
       <div className="h-[2px] w-full bg-gradient-to-r from-transparent via-bronze/60 to-transparent" />
 

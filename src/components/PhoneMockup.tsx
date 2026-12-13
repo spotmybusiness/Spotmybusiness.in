@@ -1,5 +1,7 @@
 /* ─── SVG Status Bar Icons ─── */
 
+import { SnowCap } from "@/components/WinterDecorations";
+
 function CellularIcon() {
   // 4 ascending bars, left-to-right (small → large), last bar dim = not full signal
   return (
@@ -61,6 +63,12 @@ export default function PhoneMockup() {
         >
           {/* Phone glow ring */}
           <div className="absolute -inset-3 rounded-[52px] bg-gradient-to-b from-bronze/20 via-transparent to-light-bronze/10 blur-xl pointer-events-none opacity-60" />
+
+          {/* Subtle settled snow cap on top edge of phone frame */}
+          <SnowCap
+            variant="pill"
+            className="absolute -top-2.5 left-12 right-12 z-30 h-3.5 opacity-95"
+          />
 
           {/* iPhone Frame */}
           <div

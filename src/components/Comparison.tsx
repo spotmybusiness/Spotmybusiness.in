@@ -1,4 +1,5 @@
 import { ShieldCheck, HelpCircle } from "lucide-react";
+import { SnowCap } from "@/components/WinterDecorations";
 
 interface ComparisonRow {
   feature: string;
@@ -65,7 +66,9 @@ export default function Comparison() {
         </div>
 
         {/* Comparison Table */}
-        <div className="glass-panel border border-border-color rounded-2xl overflow-hidden max-w-4xl mx-auto shadow-2xl">
+        <div className="relative max-w-4xl mx-auto">
+          <SnowCap variant="card" className="absolute -top-2.5 left-8 right-8 h-3.5 z-20 opacity-90" />
+          <div className="glass-panel border border-border-color rounded-2xl overflow-hidden shadow-2xl">
           {/* Header Row */}
           <div className="grid grid-cols-12 bg-secondary-bg border-b border-border-color py-6 px-6 md:px-8 items-center text-xs md:text-sm font-heading font-bold uppercase tracking-wider">
             <div className="col-span-5 text-gray-text">Focus</div>
@@ -104,6 +107,7 @@ export default function Comparison() {
                 </div>
               </div>
             ))}
+          </div>
           </div>
         </div>
       </div>

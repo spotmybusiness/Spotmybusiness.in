@@ -240,4 +240,95 @@ body {
   --blog-growth: #7B8E77;
 }
 
+/* ================================================
+   MINIMAL WINTER & CHRISTMAS THEME TOKENS
+   ================================================ */
+:root {
+  --winter-snow-fill: rgba(244, 249, 255, 0.94);
+  --winter-snow-shade: rgba(176, 208, 240, 0.45);
+  --winter-snow-shadow: drop-shadow(0 2px 4px rgba(170, 210, 250, 0.2));
+  --winter-frost-stroke: rgba(220, 236, 252, 0.32);
+  --winter-wire-stroke: rgba(212, 163, 115, 0.38);
+  --winter-pine-fill: #244235;
+  --winter-pine-deep: #1A3127;
+}
+
+[data-theme="light"] {
+  --winter-snow-fill: rgba(255, 255, 255, 0.98);
+  --winter-snow-shade: rgba(140, 174, 210, 0.72);
+  --winter-snow-shadow: drop-shadow(0 2px 3px rgba(112, 146, 184, 0.3));
+  --winter-frost-stroke: rgba(92, 134, 178, 0.52);
+  --winter-wire-stroke: rgba(112, 68, 33, 0.36);
+  --winter-pine-fill: #2F5A45;
+  --winter-pine-deep: #224433;
+}
+
+@keyframes winter-twinkle {
+  0%, 100% {
+    opacity: 0.42;
+    transform: scale(0.94);
+  }
+  50% {
+    opacity: 0.98;
+    transform: scale(1.08);
+  }
+}
+
+@keyframes winter-frost-breathe {
+  0%, 100% {
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 0.34;
+  }
+}
+
+.winter-bulb {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: winter-twinkle 4.8s ease-in-out infinite;
+}
+
+.winter-bulb-delay-1 {
+  animation-delay: 0.8s;
+  animation-duration: 5.2s;
+}
+
+.winter-bulb-delay-2 {
+  animation-delay: 1.9s;
+  animation-duration: 4.5s;
+}
+
+.winter-bulb-delay-3 {
+  animation-delay: 3.1s;
+  animation-duration: 5.6s;
+}
+
+.winter-corner-flake {
+  animation: winter-frost-breathe 7s ease-in-out infinite;
+}
+
+/* Delicate settled-frost highlight along the top edge of glass cards & panels */
+.glass-panel,
+.glass-card {
+  box-shadow: inset 0 1px 0 0 rgba(235, 245, 255, 0.14);
+}
+
+[data-theme="light"] .glass-panel,
+[data-theme="light"] .glass-card {
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.85);
+}
+
+/* Subtle snow-frosted cap on hero headline top edge */
+.winter-snow-heading {
+  position: relative;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .winter-bulb,
+  .winter-corner-flake {
+    animation: none !important;
+  }
+}
+
 

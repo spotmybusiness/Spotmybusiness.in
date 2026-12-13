@@ -9,6 +9,7 @@ import Comparison from "@/components/Comparison";
 import FeaturedGuides from "@/components/FeaturedGuides";
 import Contact from "@/components/Contact";
 import PhoneMockup from "@/components/PhoneMockup";
+import { SnowCap, MinimalPineTree } from "@/components/WinterDecorations";
 
 export default function Home() {
   return (
@@ -30,11 +31,13 @@ export default function Home() {
               ========================================== */}
               <div className="space-y-6 md:space-y-8 lg:col-span-6">
                 <div className="space-y-4">
-                  <span className="inline-block rounded-full border border-bronze/20 bg-bronze/5 px-3 py-1.5 text-xs font-bold uppercase tracking-[0.35em] text-light-bronze">
+                  <span className="relative inline-block rounded-full border border-bronze/20 bg-bronze/5 px-3 py-1.5 text-xs font-bold uppercase tracking-[0.35em] text-light-bronze">
+                    <SnowCap variant="pill" className="absolute -top-2.5 left-4 right-4 h-3 opacity-95" />
                     Internet Marketing &amp; Local SEO in Kolkata
                   </span>
 
-                  <h1 className="font-heading text-4xl font-extrabold uppercase leading-[1.08] tracking-tight text-heading sm:text-5xl md:text-[54px]">
+                  <h1 className="winter-snow-heading relative font-heading text-4xl font-extrabold uppercase leading-[1.08] tracking-tight text-heading sm:text-5xl md:text-[54px]">
+                    <SnowCap variant="pill" className="absolute -top-3 left-0.5 w-48 sm:w-64 h-3 opacity-90" />
                     INTERNET MARKETING
                     <span className="mt-2 block bg-gradient-to-r from-bronze via-light-bronze to-champagne bg-clip-text text-transparent drop-shadow-sm">
                       &amp; LOCAL SEO IN KOLKATA
@@ -58,8 +61,9 @@ export default function Home() {
                   {/* Call Us */}
                   <a
                     href="tel:+919007960333"
-                    className="flex items-center gap-2 rounded-full bg-gradient-to-r from-bronze to-light-bronze px-8 py-4 text-xs font-bold uppercase tracking-[0.25em] text-white transition-all duration-300 hover:shadow-lg hover:shadow-bronze/20"
+                    className="relative flex items-center gap-2 rounded-full bg-gradient-to-r from-bronze to-light-bronze px-8 py-4 text-xs font-bold uppercase tracking-[0.25em] text-white transition-all duration-300 hover:shadow-lg hover:shadow-bronze/20"
                   >
+                    <SnowCap variant="pill" className="absolute -top-2 left-5 right-5 h-2.5 opacity-90" />
                     <Phone className="h-3.5 w-3.5" />
                     Call Now
                   </a>
@@ -95,6 +99,22 @@ export default function Home() {
                   <PhoneMockup />
                 </div>
               </div>
+            </div>
+
+            {/* Quiet minimal pine silhouettes framing the hero bottom corners (kept clear of floating contact widget) */}
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute bottom-0 left-8 hidden items-end gap-1.5 opacity-75 lg:flex"
+            >
+              <MinimalPineTree size={22} />
+              <MinimalPineTree size={30} withStar />
+            </div>
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute bottom-0 right-24 xl:right-28 hidden items-end gap-1.5 opacity-75 lg:flex"
+            >
+              <MinimalPineTree size={28} withStar />
+              <MinimalPineTree size={20} />
             </div>
           </section>
 

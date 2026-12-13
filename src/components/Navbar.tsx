@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Menu, X, ChevronDown } from "lucide-react";
 import ThemeSwitcher from "@/components/ThemeSwitcher";
+import { HolidayLightsGarland } from "@/components/WinterDecorations";
 import { getNavigationClusters } from "@/lib/services";
 import { socialLinks } from "@/lib/business";
 
@@ -224,6 +225,11 @@ export default function Navbar() {
 
         {/* Premium Bronze Gradient Divider */}
         <div className="navbar-divider" />
+
+        {/* Minimal Holiday Fairy Lights Hanging From Top */}
+        <div className="relative z-0">
+          <HolidayLightsGarland />
+        </div>
       </header>
 
       {/* =======================================================
