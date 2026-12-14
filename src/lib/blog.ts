@@ -28,6 +28,51 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "google-search-console-audit-ctr-indexation",
+    title:
+      "Google Search Console Audit Guide: Fixing Indexing Gaps & Turning High Impressions Into Calls",
+    metaTitle: "Google Search Console Audit Guide: Indexing & CTR [2026]",
+    metaDescription:
+      "Fix Google Search Console indexing gaps (Discovered vs. Crawled not indexed), avoid Validate Fix traps & turn Positions 4–15 impressions into local calls.",
+    category: "Website Engineering & Pricing",
+    targetPillar: "Google Search Console Management & Technical SEO",
+    targetServiceUrl: "/services/google-search-console-management",
+    publishDate: "2026-12-15",
+    modifiedDate: "2026-12-15",
+    readTime: "13 min read",
+    status: "published",
+    keywords: [
+      "google search console audit guide india",
+      "discovered currently not indexed vs crawled currently not indexed",
+      "high impressions low ctr google search console fix",
+      "google search console page indexing report explained",
+      "image sitemap canonical ownership google images",
+    ],
+    relatedSlugs: [
+      "core-web-vitals-lcp-inp-cls-business-guide",
+      "local-seo-strategy-kolkata-indian-businesses",
+      "ai-search-optimization-geo-vs-aeo-vs-seo",
+    ],
+    author: {
+      name: "Srijan Seal",
+      role: "Co-Founder & Search Architecture Lead",
+      qualification: "Jadavpur University",
+      linkedin: "https://www.linkedin.com/in/srijan-seal-2055b43a5",
+    },
+    excerpt:
+      "Stop panicking over normal redirect and noindex exclusions in Google Search Console. Learn how to triage all 8 Page Indexing statuses, resolve 'Discovered' vs. 'Crawled – currently not indexed' bottlenecks, map canonical image ownership, and convert Positions 4–15 impressions into real phone and WhatsApp enquiries.",
+    heroImage: "/images/blog/gsc-page-indexing-diagnostic-matrix-2026.webp",
+    heroImageAlt:
+      "Google Search Console Page Indexing Diagnostic Matrix Separating Healthy Exclusions From Actionable Bottlenecks in 2026",
+    secondaryImages: ["/images/blog/gsc-high-impressions-low-ctr-funnel-2026.webp"],
+    featured: true,
+    keyHighlights: [
+      "8-status GSC Page Indexing matrix: healthy redirects/noindex vs. real blockers",
+      "Positions 4–15 striking-distance CTR playbook with 4 Indian local SERP rewrites",
+      "Sitemap hygiene, image ownership routing & a 30-minute monthly GSC routine",
+    ],
+  },
+  {
     slug: "google-review-management-response-workflow",
     title:
       "How to Get & Respond to Google Reviews Ethically in India: Workflows for Maps & Gemini AI",

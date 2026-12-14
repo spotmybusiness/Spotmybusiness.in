@@ -2234,6 +2234,215 @@ const reviewSignalsMapsGeminiSvg = `
 </svg>
 `;
 
+// 21. Post 10 Hero: Google Search Console Page Indexing Diagnostic Map (2026)
+const gscIndexingDiagnosticSvg = `
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0B0B0B"/>
+  <rect x="20" y="20" width="1160" height="635" rx="16" fill="#141414" stroke="#242424" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="60" y="60" fill="#D4A373" font-size="12" font-weight="700" letter-spacing="3">SPOT MY BUSINESS • TECHNICAL SEO DIAGNOSTICS</text>
+  <text x="60" y="94" fill="#F8F8F8" font-size="24" font-weight="700">Google Search Console Page Indexing: Healthy vs. Actionable Statuses</text>
+  <text x="60" y="120" fill="#CFCFCF" font-size="13.5">Filter by "All submitted pages" first—separate harmless exclusions from real crawl, quality &amp; canonical bottlenecks</text>
+
+  <!-- 3 Triage Columns -->
+  <g transform="translate(60, 148)">
+    <!-- Column 1: Healthy / Ignore -->
+    <rect width="340" height="430" rx="12" fill="#161D17" stroke="#7B8E77" stroke-width="1.5"/>
+    <rect width="340" height="44" rx="12" fill="#1D2B1F"/>
+    <circle cx="24" cy="22" r="5.5" fill="#7B8E77"/>
+    <text x="40" y="27" fill="#A3C49D" font-size="12" font-weight="700">01 • HEALTHY (DO NOT TOUCH)</text>
+
+    <rect x="20" y="62" width="300" height="74" rx="8" fill="#141414" stroke="#2D2D2D"/>
+    <text x="34" y="84" fill="#A3C49D" font-size="11.5" font-weight="700">Page with redirect</text>
+    <text x="34" y="103" fill="#CFCFCF" font-size="11">http → https, non-www → www, or</text>
+    <text x="34" y="119" fill="#CFCFCF" font-size="11">trailing-slash canonical cleanup</text>
+
+    <rect x="20" y="148" width="300" height="74" rx="8" fill="#141414" stroke="#2D2D2D"/>
+    <text x="34" y="170" fill="#A3C49D" font-size="11.5" font-weight="700">Excluded by 'noindex' tag</text>
+    <text x="34" y="189" fill="#CFCFCF" font-size="11">Legal pages (/privacy-policy, /terms)</text>
+    <text x="34" y="205" fill="#CFCFCF" font-size="11">or private admin/utility endpoints</text>
+
+    <rect x="20" y="234" width="300" height="74" rx="8" fill="#141414" stroke="#2D2D2D"/>
+    <text x="34" y="256" fill="#A3C49D" font-size="11.5" font-weight="700">Alternate with proper canonical</text>
+    <text x="34" y="275" fill="#CFCFCF" font-size="11">UTM/query variants cleanly pointing</text>
+    <text x="34" y="291" fill="#CFCFCF" font-size="11">to your main canonical page URL</text>
+
+    <rect x="20" y="324" width="300" height="86" rx="8" fill="#1D2B1F" stroke="#7B8E77" stroke-width="1"/>
+    <text x="34" y="348" fill="#A3C49D" font-size="10.5" font-weight="700">ENGINEERING RULE</text>
+    <text x="34" y="368" fill="#F8F8F8" font-size="11.5">Never click "Validate Fix" on healthy</text>
+    <text x="34" y="385" fill="#F8F8F8" font-size="11.5">redirects or intentional noindex URLs.</text>
+
+    <!-- Column 2: Crawl Queue / Strengthen -->
+    <g transform="translate(370, 0)">
+      <rect width="340" height="430" rx="12" fill="#1A1815" stroke="#D4A373" stroke-width="1.5"/>
+      <rect width="340" height="44" rx="12" fill="#231D16"/>
+      <circle cx="24" cy="22" r="5.5" fill="#D4A373"/>
+      <text x="40" y="27" fill="#E7D3B0" font-size="12" font-weight="700">02 • CRAWL QUEUE (STRENGTHEN)</text>
+
+      <rect x="20" y="62" width="300" height="88" rx="8" fill="#141414" stroke="#2D2D2D"/>
+      <text x="34" y="84" fill="#E7D3B0" font-size="11.5" font-weight="700">Discovered – currently not indexed</text>
+      <text x="34" y="103" fill="#CFCFCF" font-size="11">Google found the URL via sitemap or</text>
+      <text x="34" y="119" fill="#CFCFCF" font-size="11">links, but postponed crawling it to</text>
+      <text x="34" y="135" fill="#CFCFCF" font-size="11">manage crawl capacity &amp; priority.</text>
+
+      <rect x="20" y="162" width="300" height="146" rx="8" fill="#141414" stroke="#2D2D2D"/>
+      <text x="34" y="184" fill="#D4A373" font-size="10.5" font-weight="700">WHAT ACTUALLY UNSTICKS IT</text>
+      <text x="34" y="206" fill="#E5E7EB" font-size="11">• Add contextual internal links from</text>
+      <text x="34" y="222" fill="#E5E7EB" font-size="11">  already-indexed hubs &amp; blog guides</text>
+      <text x="34" y="244" fill="#E5E7EB" font-size="11">• Trim slow TTFB (&gt;0.8s) &amp; thin URLs</text>
+      <text x="34" y="266" fill="#E5E7EB" font-size="11">• Keep sitemap.xml clean (no 404s or</text>
+      <text x="34" y="282" fill="#E5E7EB" font-size="11">  redirecting URLs inside sitemap)</text>
+
+      <rect x="20" y="324" width="300" height="86" rx="8" fill="#231D16" stroke="#8B5E3C" stroke-width="1"/>
+      <text x="34" y="348" fill="#E7D3B0" font-size="10.5" font-weight="700">QUOTA DISCIPLINE</text>
+      <text x="34" y="368" fill="#F8F8F8" font-size="11.5">Request Indexing (~10–12/day) only</text>
+      <text x="34" y="385" fill="#F8F8F8" font-size="11.5">for priority new pages—never spam.</text>
+    </g>
+
+    <!-- Column 3: Action Required -->
+    <g transform="translate(740, 0)">
+      <rect width="340" height="430" rx="12" fill="#1E1515" stroke="#EF4444" stroke-width="1.5"/>
+      <rect width="340" height="44" rx="12" fill="#2A1919"/>
+      <circle cx="24" cy="22" r="5.5" fill="#EF4444"/>
+      <text x="40" y="27" fill="#FCA5A5" font-size="12" font-weight="700">03 • ACTION REQUIRED (FIX ROOT)</text>
+
+      <rect x="20" y="62" width="300" height="86" rx="8" fill="#141414" stroke="#2D2D2D"/>
+      <text x="34" y="84" fill="#FCA5A5" font-size="11.5" font-weight="700">Crawled – currently not indexed</text>
+      <text x="34" y="103" fill="#CFCFCF" font-size="11">Googlebot read the page and declined</text>
+      <text x="34" y="119" fill="#CFCFCF" font-size="11">indexing—typically thin/doorway copy,</text>
+      <text x="34" y="135" fill="#CFCFCF" font-size="11">near-duplicates, or weak unique value.</text>
+
+      <rect x="20" y="160" width="300" height="68" rx="8" fill="#141414" stroke="#2D2D2D"/>
+      <text x="34" y="182" fill="#FCA5A5" font-size="11.5" font-weight="700">Duplicate without user canonical</text>
+      <text x="34" y="201" fill="#CFCFCF" font-size="11">Missing rel="canonical" causes Google</text>
+      <text x="34" y="217" fill="#CFCFCF" font-size="11">to guess which URL version to index.</text>
+
+      <rect x="20" y="240" width="300" height="68" rx="8" fill="#141414" stroke="#2D2D2D"/>
+      <text x="34" y="262" fill="#FCA5A5" font-size="11.5" font-weight="700">Soft 404 / 5xx Server Errors</text>
+      <text x="34" y="281" fill="#CFCFCF" font-size="11">Empty shell pages returning 200 OK</text>
+      <text x="34" y="297" fill="#CFCFCF" font-size="11">or unstable shared-hosting timeouts.</text>
+
+      <rect x="20" y="324" width="300" height="86" rx="8" fill="#2A1919" stroke="#EF4444" stroke-width="1"/>
+      <text x="34" y="348" fill="#FCA5A5" font-size="10.5" font-weight="700">FIX BEFORE RE-TESTING</text>
+      <text x="34" y="368" fill="#F8F8F8" font-size="11.5">Run "Test Live URL", fix content/HTML</text>
+      <text x="34" y="385" fill="#F8F8F8" font-size="11.5">substance, then trigger one recrawl.</text>
+    </g>
+  </g>
+
+  <!-- Footer -->
+  <text x="600" y="622" fill="#9CA3AF" font-size="11" text-anchor="middle">Aligned with Google Search Central Page Indexing &amp; URL Inspection Documentation (2026) • Spot My Business</text>
+</svg>
+`;
+
+// 22. Post 10 Inline Visual: High-Impressions, Low-CTR Recovery Funnel (Positions 4-15 -> Calls)
+const gscHighImpressionsCtrFunnelSvg = `
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0B0B0B"/>
+  <rect x="20" y="20" width="1160" height="635" rx="16" fill="#141414" stroke="#242424" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="60" y="60" fill="#D4A373" font-size="12" font-weight="700" letter-spacing="3">SPOT MY BUSINESS • SEARCH CONSOLE REVENUE DIAGNOSTIC</text>
+  <text x="60" y="94" fill="#F8F8F8" font-size="24" font-weight="700">Turning High GSC Impressions Into Calls: Positions 4–15 Playbook</text>
+  <text x="60" y="120" fill="#CFCFCF" font-size="13.5">A 4-stage pipeline from Search Console Performance filters to qualified phone, WhatsApp &amp; enquiry conversions</text>
+
+  <!-- 4-Stage Pipeline -->
+  <g transform="translate(60, 152)">
+    <!-- Stage 1 -->
+    <rect width="246" height="196" rx="12" fill="#1A1A1A" stroke="#8B5E3C" stroke-width="1.5"/>
+    <rect x="18" y="16" width="90" height="22" rx="11" fill="#8B5E3C" fill-opacity="0.28"/>
+    <text x="63" y="31" fill="#E7D3B0" font-size="10.5" font-weight="700" text-anchor="middle">STAGE 01</text>
+    <text x="18" y="64" fill="#F8F8F8" font-size="14" font-weight="700">Filter Strikes (Pos 4–15)</text>
+    <text x="18" y="88" fill="#CFCFCF" font-size="11.5">• Last 28–90 days data</text>
+    <text x="18" y="108" fill="#CFCFCF" font-size="11.5">• High Impressions, Low CTR</text>
+    <text x="18" y="128" fill="#CFCFCF" font-size="11.5">• Exclude brand-name terms</text>
+    <text x="18" y="148" fill="#CFCFCF" font-size="11.5">• Isolate local buyer intent</text>
+    <text x="18" y="178" fill="#D4A373" font-size="10.5" font-weight="600">Find hidden page-1/2 demand</text>
+
+    <text x="262" y="104" fill="#D4A373" font-size="18" font-weight="800" text-anchor="middle">→</text>
+
+    <!-- Stage 2 -->
+    <g transform="translate(278, 0)">
+      <rect width="246" height="196" rx="12" fill="#1A1A1A" stroke="#8B5E3C" stroke-width="1.5"/>
+      <rect x="18" y="16" width="90" height="22" rx="11" fill="#8B5E3C" fill-opacity="0.28"/>
+      <text x="63" y="31" fill="#E7D3B0" font-size="10.5" font-weight="700" text-anchor="middle">STAGE 02</text>
+      <text x="18" y="64" fill="#F8F8F8" font-size="14" font-weight="700">Fix Title &amp; Meta Match</text>
+      <text x="18" y="88" fill="#CFCFCF" font-size="11.5">• Mirror exact service + city</text>
+      <text x="18" y="108" fill="#CFCFCF" font-size="11.5">• Clear 50–60 char &lt;title&gt;</text>
+      <text x="18" y="128" fill="#CFCFCF" font-size="11.5">• Concrete scope in meta</text>
+      <text x="18" y="148" fill="#CFCFCF" font-size="11.5">• Zero clickbait or fluff</text>
+      <text x="18" y="178" fill="#D4A373" font-size="10.5" font-weight="600">Earn the click over rivals</text>
+    </g>
+
+    <text x="540" y="104" fill="#D4A373" font-size="18" font-weight="800" text-anchor="middle">→</text>
+
+    <!-- Stage 3 -->
+    <g transform="translate(556, 0)">
+      <rect width="246" height="196" rx="12" fill="#1A1A1A" stroke="#7B8E77" stroke-width="1.5"/>
+      <rect x="18" y="16" width="90" height="22" rx="11" fill="#7B8E77" fill-opacity="0.25"/>
+      <text x="63" y="31" fill="#A3C49D" font-size="10.5" font-weight="700" text-anchor="middle">STAGE 03</text>
+      <text x="18" y="64" fill="#F8F8F8" font-size="14" font-weight="700">Deepen Page Substance</text>
+      <text x="18" y="88" fill="#CFCFCF" font-size="11.5">• Answer query in first 100w</text>
+      <text x="18" y="108" fill="#CFCFCF" font-size="11.5">• Add real local proof &amp; FAQ</text>
+      <text x="18" y="128" fill="#CFCFCF" font-size="11.5">• Point internal links from</text>
+      <text x="18" y="148" fill="#CFCFCF" font-size="11.5">  related blogs &amp; hub pages</text>
+      <text x="18" y="178" fill="#A3C49D" font-size="10.5" font-weight="600">Lift relevance into Top 5</text>
+    </g>
+
+    <text x="818" y="104" fill="#7B8E77" font-size="18" font-weight="800" text-anchor="middle">→</text>
+
+    <!-- Stage 4 -->
+    <g transform="translate(834, 0)">
+      <rect width="246" height="196" rx="12" fill="#182319" stroke="#7B8E77" stroke-width="1.6"/>
+      <rect x="18" y="16" width="90" height="22" rx="11" fill="#7B8E77" fill-opacity="0.28"/>
+      <text x="63" y="31" fill="#A3C49D" font-size="10.5" font-weight="700" text-anchor="middle">STAGE 04</text>
+      <text x="18" y="64" fill="#F8F8F8" font-size="14" font-weight="700">Remove Mobile Friction</text>
+      <text x="18" y="88" fill="#CFCFCF" font-size="11.5">• Tap-to-Call &amp; WhatsApp</text>
+      <text x="18" y="108" fill="#CFCFCF" font-size="11.5">  visible above the fold</text>
+      <text x="18" y="128" fill="#CFCFCF" font-size="11.5">• Mobile LCP ≤2.5s / INP ≤200ms</text>
+      <text x="18" y="148" fill="#CFCFCF" font-size="11.5">• Tracked /contact CTA URLs</text>
+      <text x="18" y="178" fill="#A3C49D" font-size="10.5" font-weight="600">Convert clicks to enquiries</text>
+    </g>
+  </g>
+
+  <!-- Bottom Diagnostic Pair -->
+  <g transform="translate(60, 376)">
+    <!-- Left Box -->
+    <rect width="525" height="206" rx="12" fill="#1A1815" stroke="#8B5E3C" stroke-width="1.3"/>
+    <text x="24" y="34" fill="#D4A373" font-size="11.5" font-weight="700" letter-spacing="0.5">3 REASONS HIGH IMPRESSIONS STILL PRODUCE ZERO CALLS</text>
+
+    <text x="24" y="68" fill="#F8F8F8" font-size="12" font-weight="600">1. Wrong Page Ranking (Cannibalization)</text>
+    <text x="24" y="86" fill="#CFCFCF" font-size="11">Homepage shows up for a specific service instead of its dedicated URL.</text>
+
+    <text x="24" y="114" fill="#F8F8F8" font-size="12" font-weight="600">2. Generic Title That Blends Into 9 Competitors</text>
+    <text x="24" y="132" fill="#CFCFCF" font-size="11">"Home | ABC Clinic" loses clicks to clear service + neighborhood titles.</text>
+
+    <text x="24" y="160" fill="#F8F8F8" font-size="12" font-weight="600">3. Mobile Speed &amp; Contact Friction After the Click</text>
+    <text x="24" y="178" fill="#CFCFCF" font-size="11">Slow 4G loads or hidden phone/WhatsApp links lose impatient buyers.</text>
+
+    <!-- Right Box -->
+    <g transform="translate(555, 0)">
+      <rect width="525" height="206" rx="12" fill="#161D17" stroke="#7B8E77" stroke-width="1.3"/>
+      <text x="24" y="34" fill="#A3C49D" font-size="11.5" font-weight="700" letter-spacing="0.5">HOW TO MEASURE REAL PROGRESS (30 / 60 / 90 DAYS)</text>
+
+      <text x="24" y="68" fill="#F8F8F8" font-size="12" font-weight="600">• Compare Same-Page CTR &amp; Position Cohorts</text>
+      <text x="24" y="86" fill="#CFCFCF" font-size="11">Use GSC Date Comparison (Last 28d vs. Previous 28d) per target URL.</text>
+
+      <text x="24" y="114" fill="#F8F8F8" font-size="12" font-weight="600">• Pair GSC Data With Real Enquiry Attribution</text>
+      <text x="24" y="132" fill="#CFCFCF" font-size="11">Track which landing pages &amp; guides actually generate calls or forms.</text>
+
+      <text x="24" y="160" fill="#F8F8F8" font-size="12" font-weight="600">• Verify Image &amp; Sitemap Alignment Monthly</text>
+      <text x="24" y="178" fill="#CFCFCF" font-size="11">Ensure new posts &amp; service visuals map cleanly to their target pages.</text>
+    </g>
+  </g>
+
+  <!-- Footer -->
+  <text x="600" y="622" fill="#9CA3AF" font-size="11" text-anchor="middle">Spot My Business • Google Search Console Management (/services/google-search-console-management)</text>
+</svg>
+`;
+
 async function generate() {
   const file1 = path.join(outputDir, 'gbp-website-alignment-kolkata.webp');
   const file2 = path.join(outputDir, 'google-maps-call-growth-kolkata.webp');
@@ -2255,6 +2464,8 @@ async function generate() {
   const file18 = path.join(outputDir, 'lab-vs-crux-75th-percentile-diagnostic.webp');
   const file19 = path.join(outputDir, 'google-review-policy-safe-workflow-india.webp');
   const file20 = path.join(outputDir, 'review-signals-maps-gemini-ai-2026.webp');
+  const file21 = path.join(outputDir, 'gsc-page-indexing-diagnostic-matrix-2026.webp');
+  const file22 = path.join(outputDir, 'gsc-high-impressions-low-ctr-funnel-2026.webp');
 
   console.log('Rendering gbp-website-alignment-kolkata.webp...');
   await sharp(Buffer.from(gbpSvg))
@@ -2375,6 +2586,18 @@ async function generate() {
     .webp({ quality: 52, effort: 6 })
     .toFile(file20);
   console.log('Saved:', file20);
+
+  console.log('Rendering gsc-page-indexing-diagnostic-matrix-2026.webp...');
+  await sharp(Buffer.from(gscIndexingDiagnosticSvg))
+    .webp({ quality: 52, effort: 6 })
+    .toFile(file21);
+  console.log('Saved:', file21);
+
+  console.log('Rendering gsc-high-impressions-low-ctr-funnel-2026.webp...');
+  await sharp(Buffer.from(gscHighImpressionsCtrFunnelSvg))
+    .webp({ quality: 52, effort: 6 })
+    .toFile(file22);
+  console.log('Saved:', file22);
 }
 
 generate().catch(err => {

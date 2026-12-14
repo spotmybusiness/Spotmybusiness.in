@@ -36,6 +36,7 @@ Spot My Business helps businesses establish, strengthen, and manage their digita
 - [Industries Served](https://www.spotmybusiness.in/industries)
 - [Case Studies](https://www.spotmybusiness.in/case-studies)
 - [Local SEO & GEO Blog](https://www.spotmybusiness.in/blog)
+- [Google Search Console Audit Guide: Fixing Indexing Gaps & Turning High Impressions Into Calls](https://www.spotmybusiness.in/blog/google-search-console-audit-ctr-indexation)
 - [How to Get & Respond to Google Reviews Ethically in India: Workflows for Maps & Gemini AI](https://www.spotmybusiness.in/blog/google-review-management-response-workflow)
 - [Core Web Vitals in Plain English: What LCP, INP, and CLS Measure—and What Actually Fixes Slow Mobile Pages](https://www.spotmybusiness.in/blog/core-web-vitals-lcp-inp-cls-business-guide)
 - [Google Maps & Local SEO Checklist for Clinics, Coaching Centers & Movers in Kolkata](https://www.spotmybusiness.in/blog/kolkata-local-seo-checklist-clinics-coaching-movers)

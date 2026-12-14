@@ -353,8 +353,14 @@ export default function GoogleSearchConsoleManagementPage() {
             </p>
             <div className="mt-4 flex flex-wrap gap-3">
               <Link
-                href="/blog/core-web-vitals-lcp-inp-cls-business-guide"
+                href="/blog/google-search-console-audit-ctr-indexation"
                 className="rounded-full border border-bronze/50 bg-primary-bg px-5 py-2 text-xs md:text-sm font-semibold text-light-bronze hover:border-bronze"
+              >
+                Google Search Console Audit Guide: Indexing &amp; CTR (2026) →
+              </Link>
+              <Link
+                href="/blog/core-web-vitals-lcp-inp-cls-business-guide"
+                className="rounded-full border border-border-color bg-primary-bg px-5 py-2 text-xs md:text-sm text-gray-text hover:text-light-bronze"
               >
                 Core Web Vitals &amp; Search Console CrUX Field Data Guide →
               </Link>
