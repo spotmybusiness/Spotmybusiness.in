@@ -6,16 +6,24 @@ import { ArrowUpRight } from "lucide-react";
 export const metadata: Metadata = {
   title: "Client Portfolio & Case Studies | Spot My Business",
   description:
-    "Explore Spot My Business's portfolio across Google Business Profile optimization, website design and development, and Google Search Console performance monitoring.",
+    "Explore Spot My Business's portfolio across Google Business Profile optimization, custom website development, and Google Search Console monitoring.",
   alternates: {
     canonical: "https://www.spotmybusiness.in/case-studies",
   },
   openGraph: {
     title: "Client Portfolio & Case Studies | Spot My Business",
     description:
-      "Explore Spot My Business's portfolio across Google Business Profile optimization, website design and development, and Google Search Console performance monitoring.",
+      "Explore Spot My Business's portfolio across Google Business Profile optimization, custom website development, and Google Search Console monitoring.",
     url: "https://www.spotmybusiness.in/case-studies",
     siteName: "Spot My Business",
+    images: [
+      {
+        url: "/images/og-default.webp",
+        width: 1200,
+        height: 630,
+        alt: "Client Portfolio & Case Studies — Spot My Business",
+      },
+    ],
     type: "website",
   },
 };

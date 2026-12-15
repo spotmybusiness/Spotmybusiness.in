@@ -5,18 +5,26 @@ import Contact from "@/components/Contact";
 import { businessHours, getProviderReference } from "@/lib/business";
 
 export const metadata: Metadata = {
-  title: "Contact Spot My Business | Phone, WhatsApp, Email & Enquiry Form",
+  title: "Contact Spot My Business | Kolkata SEO & Web Enquiry",
   description:
     "Contact Spot My Business by phone, WhatsApp, email, or the enquiry form to discuss your website, Google Business Profile, local search, or reputation work.",
   alternates: {
     canonical: "https://www.spotmybusiness.in/contact",
   },
   openGraph: {
-    title: "Contact Spot My Business | Phone, WhatsApp, Email & Enquiry Form",
+    title: "Contact Spot My Business | Kolkata SEO & Web Enquiry",
     description:
       "Contact Spot My Business by phone, WhatsApp, email, or the enquiry form to discuss your website, Google Business Profile, local search, or reputation work.",
     url: "https://www.spotmybusiness.in/contact",
     siteName: "Spot My Business",
+    images: [
+      {
+        url: "/images/og-default.webp",
+        width: 1200,
+        height: 630,
+        alt: "Contact Spot My Business in Kolkata",
+      },
+    ],
     type: "website",
   },
 };

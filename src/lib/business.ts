@@ -149,7 +149,7 @@ export function getLocalBusinessSchema() {
     alternateName: businessInfo.alternateName,
     legalName: businessInfo.legalName,
     description: businessInfo.description,
-    url: businessInfo.url,
+    url: `${businessInfo.url}/`,
     logo: businessInfo.logo,
     image: businessInfo.image,
     hasMap: businessInfo.hasMap,

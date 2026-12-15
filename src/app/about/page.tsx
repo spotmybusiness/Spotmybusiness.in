@@ -18,18 +18,26 @@ import {
 } from "@/lib/business";
 
 export const metadata: Metadata = {
-  title: "About Spot My Business | Digital Presence for Local Businesses",
+  title: "About Spot My Business | Kolkata Local SEO & Web Team",
   description:
-    "Spot My Business helps local businesses become easier to find and understand online across their website, Google Search, Google Maps, and customer-facing reputation.",
+    "Meet Spot My Business—a Kolkata digital presence team helping local businesses improve clarity across websites, Google Search, Google Maps, and reviews.",
   alternates: {
     canonical: "https://www.spotmybusiness.in/about",
   },
   openGraph: {
-    title: "About Spot My Business | Digital Presence for Local Businesses",
+    title: "About Spot My Business | Kolkata Local SEO & Web Team",
     description:
-      "Spot My Business helps local businesses become easier to find and understand online across their website, Google Search, Google Maps, and customer-facing reputation.",
+      "Meet Spot My Business—a Kolkata digital presence team helping local businesses improve clarity across websites, Google Search, Google Maps, and reviews.",
     url: "https://www.spotmybusiness.in/about",
     siteName: "Spot My Business",
+    images: [
+      {
+        url: "/images/team/smb-founders.webp",
+        width: 1200,
+        height: 630,
+        alt: "Spot My Business Founding Team in Kolkata",
+      },
+    ],
     type: "website",
   },
 };

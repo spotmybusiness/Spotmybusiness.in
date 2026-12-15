@@ -3,18 +3,26 @@ import Link from "next/link";
 import { getProviderReference } from "@/lib/business";
 
 export const metadata: Metadata = {
-  title: "Website Management & Maintenance Services | Spot My Business",
+  title: "Website Management & Maintenance | Spot My Business",
   description:
     "Keep your live business website current, accurate, and dependable with routine content updates, link and form checks, and business-info synchronization.",
   alternates: {
     canonical: "https://www.spotmybusiness.in/services/website-management",
   },
   openGraph: {
-    title: "Website Management & Maintenance Services | Spot My Business",
+    title: "Website Management & Maintenance | Spot My Business",
     description:
       "Keep your live business website current, accurate, and dependable with routine content updates, link and form checks, and business-info synchronization.",
     url: "https://www.spotmybusiness.in/services/website-management",
     siteName: "Spot My Business",
+    images: [
+      {
+        url: "/images/og-default.webp",
+        width: 1200,
+        height: 630,
+        alt: "Website Management & Maintenance — Spot My Business",
+      },
+    ],
     type: "website",
   },
 };

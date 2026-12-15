@@ -17,6 +17,14 @@ export const metadata: Metadata = {
       "Audit, calibrate, and maintain your Google Business Profile—primary categories, service catalogs, attributes, photos, and UTM tracking for Search and Maps.",
     url: "https://www.spotmybusiness.in/services/google-business-profile-optimization",
     siteName: "Spot My Business",
+    images: [
+      {
+        url: "/images/og-default.webp",
+        width: 1200,
+        height: 630,
+        alt: "Google Business Profile Optimization — Spot My Business",
+      },
+    ],
     type: "website",
   },
 };

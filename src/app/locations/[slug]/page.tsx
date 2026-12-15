@@ -41,6 +41,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: location.metaDescription,
       url: `https://www.spotmybusiness.in/locations/${location.slug}`,
       siteName: "Spot My Business",
+      images: [
+        {
+          url: "/images/og-default.webp",
+          width: 1200,
+          height: 630,
+          alt: `${location.name} Local SEO & Web Services — Spot My Business`,
+        },
+      ],
       type: "website",
     },
   };

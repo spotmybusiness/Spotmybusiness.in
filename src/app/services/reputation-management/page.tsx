@@ -3,18 +3,26 @@ import Link from "next/link";
 import { getProviderReference } from "@/lib/business";
 
 export const metadata: Metadata = {
-  title: "Reputation Management for Local Businesses | Spot My Business",
+  title: "Reputation Management in Kolkata | Spot My Business",
   description:
     "Monitor customer feedback, build ethical review workflows, and respond thoughtfully on Google Maps and public platforms—without fake reviews or gating.",
   alternates: {
     canonical: "https://www.spotmybusiness.in/services/reputation-management",
   },
   openGraph: {
-    title: "Reputation Management for Local Businesses | Spot My Business",
+    title: "Reputation Management in Kolkata | Spot My Business",
     description:
       "Monitor customer feedback, build ethical review workflows, and respond thoughtfully on Google Maps and public platforms—without fake reviews or gating.",
     url: "https://www.spotmybusiness.in/services/reputation-management",
     siteName: "Spot My Business",
+    images: [
+      {
+        url: "/images/og-default.webp",
+        width: 1200,
+        height: 630,
+        alt: "Reputation Management in Kolkata — Spot My Business",
+      },
+    ],
     type: "website",
   },
 };

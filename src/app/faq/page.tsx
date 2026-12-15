@@ -6,16 +6,24 @@ import { faqCategories } from "@/lib/faq";
 export const metadata: Metadata = {
   title: "Frequently Asked Questions | Spot My Business",
   description:
-    "Straightforward answers to common questions about Spot My Business services, our remote collaboration model, web engineering, Local SEO, AI search visibility, and Search Console management.",
+    "Clear answers on Spot My Business services, remote delivery from Kolkata, website engineering, Local SEO, Google Business Profile, and AI search readiness.",
   alternates: {
     canonical: "https://www.spotmybusiness.in/faq",
   },
   openGraph: {
     title: "Frequently Asked Questions | Spot My Business",
     description:
-      "Straightforward answers to common questions about Spot My Business services, our remote collaboration model, web engineering, Local SEO, AI search visibility, and Search Console management.",
+      "Clear answers on Spot My Business services, remote delivery from Kolkata, website engineering, Local SEO, Google Business Profile, and AI search readiness.",
     url: "https://www.spotmybusiness.in/faq",
     siteName: "Spot My Business",
+    images: [
+      {
+        url: "/images/og-default.webp",
+        width: 1200,
+        height: 630,
+        alt: "Frequently Asked Questions — Spot My Business",
+      },
+    ],
     type: "website",
   },
 };

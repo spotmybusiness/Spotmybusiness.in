@@ -4,18 +4,26 @@ import Link from "next/link";
 import { getLocationBySlug } from "@/lib/locations";
 
 export const metadata: Metadata = {
-  title: "Location-Aware Local Presence & Market Reach | Spot My Business",
+  title: "Service Locations & Local SEO Markets | Spot My Business",
   description:
     "Learn how Spot My Business helps local businesses build geographic visibility across Google Search, Google Maps, and their website from our base in Kolkata.",
   alternates: {
     canonical: "https://www.spotmybusiness.in/locations",
   },
   openGraph: {
-    title: "Location-Aware Local Presence & Market Reach | Spot My Business",
+    title: "Service Locations & Local SEO Markets | Spot My Business",
     description:
       "Learn how Spot My Business helps local businesses build geographic visibility across Google Search, Google Maps, and their website from our base in Kolkata.",
     url: "https://www.spotmybusiness.in/locations",
     siteName: "Spot My Business",
+    images: [
+      {
+        url: "/images/og-default.webp",
+        width: 1200,
+        height: 630,
+        alt: "Service Locations & Local SEO Markets — Spot My Business",
+      },
+    ],
     type: "website",
   },
 };

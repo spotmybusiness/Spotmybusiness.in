@@ -3,18 +3,26 @@ import Link from "next/link";
 import { getProviderReference } from "@/lib/business";
 
 export const metadata: Metadata = {
-  title: "Centralized Digital Presence & SEO Management in Kolkata | Spot My Business",
+  title: "Digital Presence Management Kolkata | Spot My Business",
   description:
-    "Unify custom web engineering, Local SEO, Google Business Profile optimization, Google Maps visibility, and Search Console telemetry under one coordinated strategy in Kolkata.",
+    "Unify web engineering, Local SEO, Google Business Profile, Maps, and Search Console under one digital presence strategy in Kolkata with Spot My Business.",
   alternates: {
     canonical: "https://www.spotmybusiness.in/services/internet-marketing",
   },
   openGraph: {
-    title: "Centralized Digital Presence & SEO Management in Kolkata | Spot My Business",
+    title: "Digital Presence Management Kolkata | Spot My Business",
     description:
-      "Unify custom web engineering, Local SEO, Google Business Profile optimization, Google Maps visibility, and Search Console telemetry under one coordinated strategy in Kolkata.",
+      "Unify web engineering, Local SEO, Google Business Profile, Maps, and Search Console under one digital presence strategy in Kolkata with Spot My Business.",
     url: "https://www.spotmybusiness.in/services/internet-marketing",
     siteName: "Spot My Business",
+    images: [
+      {
+        url: "/images/og-default.webp",
+        width: 1200,
+        height: 630,
+        alt: "Digital Presence Management in Kolkata — Spot My Business",
+      },
+    ],
     type: "website",
   },
 };

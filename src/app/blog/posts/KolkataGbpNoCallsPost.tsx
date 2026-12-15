@@ -731,6 +731,16 @@ export default function KolkataGbpNoCallsPost({ post }: PostProps) {
                     Entity citations for AI Overviews and ChatGPT.
                   </p>
                 </Link>
+
+                <Link
+                  href="/services/internet-marketing"
+                  className="block rounded-lg p-2.5 hover:bg-primary-bg transition-colors border border-transparent hover:border-border-color"
+                >
+                  <p className="font-semibold text-heading">Digital Presence Management</p>
+                  <p className="text-[11px] text-gray-text mt-0.5">
+                    Unified website, GBP, and Search Console governance in Kolkata.
+                  </p>
+                </Link>
               </div>
             </div>
 

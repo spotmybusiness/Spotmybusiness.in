@@ -6,16 +6,24 @@ import { getServicesHubClusters } from "@/lib/services";
 export const metadata: Metadata = {
   title: "Website, SEO, Local & AI Search Services | Spot My Business",
   description:
-    "Explore Spot My Business services organized across four core disciplines: Web Engineering, Search Visibility & Local Discovery, AI Search Optimization, and Analytics & Governance.",
+    "Explore Spot My Business services across Web Engineering, Local SEO, Google Business Profile, Google Maps, AI Search Optimization, and Search Console.",
   alternates: {
     canonical: "https://www.spotmybusiness.in/services",
   },
   openGraph: {
     title: "Website, SEO, Local & AI Search Services | Spot My Business",
     description:
-      "Explore Spot My Business services organized across four core disciplines: Web Engineering, Search Visibility & Local Discovery, AI Search Optimization, and Analytics & Governance.",
+      "Explore Spot My Business services across Web Engineering, Local SEO, Google Business Profile, Google Maps, AI Search Optimization, and Search Console.",
     url: "https://www.spotmybusiness.in/services",
     siteName: "Spot My Business",
+    images: [
+      {
+        url: "/images/og-default.webp",
+        width: 1200,
+        height: 630,
+        alt: "Spot My Business Services Directory",
+      },
+    ],
     type: "website",
   },
 };

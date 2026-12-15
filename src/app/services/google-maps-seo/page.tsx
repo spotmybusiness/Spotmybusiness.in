@@ -4,18 +4,26 @@ import Link from "next/link";
 import { getProviderReference } from "@/lib/business";
 
 export const metadata: Metadata = {
-  title: "Google Maps SEO Services for Local Businesses | Spot My Business",
+  title: "Google Maps SEO Services in Kolkata | Spot My Business",
   description:
-    "Sharpen Google Maps visibility with rooftop pin accuracy, compliant service-area boundaries, category relevance, and supporting website location signals.",
+    "Improve Google Maps visibility in Kolkata with accurate storefront pins, compliant service-area boundaries, category alignment, and local website signals.",
   alternates: {
     canonical: "https://www.spotmybusiness.in/services/google-maps-seo",
   },
   openGraph: {
-    title: "Google Maps SEO Services for Local Businesses | Spot My Business",
+    title: "Google Maps SEO Services in Kolkata | Spot My Business",
     description:
-      "Sharpen Google Maps visibility with rooftop pin accuracy, compliant service-area boundaries, category relevance, and supporting website location signals.",
+      "Improve Google Maps visibility in Kolkata with accurate storefront pins, compliant service-area boundaries, category alignment, and local website signals.",
     url: "https://www.spotmybusiness.in/services/google-maps-seo",
     siteName: "Spot My Business",
+    images: [
+      {
+        url: "/images/og-default.webp",
+        width: 1200,
+        height: 630,
+        alt: "Google Maps SEO Services in Kolkata — Spot My Business",
+      },
+    ],
     type: "website",
   },
 };
@@ -50,13 +58,42 @@ export default function GoogleMapsSeoPage() {
       {
         "@type": "Service",
         name: "Google Maps SEO",
+        serviceType: "Google Maps SEO",
         description:
-          "Google Maps visibility alignment covering storefront pin calibration, service-area boundary rules, category signals, and website-to-Maps consistency.",
+          "Google Maps visibility alignment in Kolkata and across India covering storefront pin calibration, service-area boundary rules, category signals, and website-to-Maps consistency.",
         url: "https://www.spotmybusiness.in/services/google-maps-seo",
+        areaServed: [
+          { "@type": "City", name: "Kolkata" },
+          { "@type": "State", name: "West Bengal" },
+          { "@type": "Country", name: "India" },
+        ],
         provider: getProviderReference(),
       },
     ],
   };
+
+  const faqs = [
+    {
+      question: "How does Google Maps SEO differ from Google Business Profile optimization?",
+      answer:
+        "Google Business Profile optimization focuses on completing and maintaining fields inside your profile—such as primary and secondary categories, services, hours, photos, and UTM links. Google Maps SEO connects that listing to external geographic signals: rooftop pin precision, compliant service-area boundaries, directory NAP consistency, and website landing pages that reinforce local relevance.",
+    },
+    {
+      question: "Should we display a street address or use a Service-Area Business (SAB) setup on Maps?",
+      answer:
+        "It depends on how customers meet you. Walk-in facilities such as clinics, coaching centers, and retail stores should show a verified address with an exact rooftop pin. Mobile or dispatched trades—such as packers and movers or home technicians without staffed walk-in offices—should hide their home address and define realistic service areas within Google's 2-hour drive guideline.",
+    },
+    {
+      question: "What factors influence local map pack visibility in Kolkata and other Indian cities?",
+      answer:
+        "Google Maps evaluates three core factors: relevance (category accuracy and corroborating website service pages), distance (how close your verified pin or centroid sits to the searcher), and prominence (authentic customer reviews, owner replies, consistent local citations, and overall website authority).",
+    },
+    {
+      question: "Can Spot My Business guarantee a #1 or Local 3-Pack position on Google Maps?",
+      answer:
+        "No. Map pack positions shift dynamically based on the searcher's exact location, device, category competition, and Google algorithm updates. We focus on guideline-safe pin calibration, accurate local data, and strong website-to-Maps alignment without making ranking guarantees.",
+    },
+  ];
 
   const capabilities = [
     {
@@ -181,13 +218,13 @@ export default function GoogleMapsSeoPage() {
 
         <section className="max-w-3xl py-16 md:py-24">
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-light-bronze">
-            Google Maps SEO
+            Google Maps SEO • Kolkata &amp; India
           </p>
           <h1 className="mt-4 text-4xl font-heading font-bold leading-tight md:text-6xl">
-            Google Maps SEO built on accurate pins, boundaries, and local signals
+            Google Maps SEO services built on accurate pins, boundaries, and local signals
           </h1>
           <p className="mt-6 text-lg leading-relaxed text-gray-text">
-            For nearby services, Google Maps is where customers compare ratings, inspect photos, and tap to call or navigate. Spot My Business calibrates your storefront pin or service-area boundaries and aligns your linked website so local discovery translates into real enquiries.
+            For nearby searches in Kolkata and across India, Google Maps is where customers compare ratings, inspect photos, and tap to call or navigate. Spot My Business calibrates your storefront pin or service-area boundaries and aligns your linked website so local map pack discovery translates into real enquiries.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <Link
@@ -253,7 +290,7 @@ export default function GoogleMapsSeoPage() {
                 key={item.title}
                 className="rounded-xl border border-border-color bg-secondary-bg p-5"
               >
-                <p className="font-semibold text-heading">{item.title}</p>
+                <h3 className="font-semibold text-heading">{item.title}</h3>
                 <p className="mt-2 text-sm text-gray-text leading-relaxed">{item.detail}</p>
               </li>
             ))}
@@ -274,7 +311,7 @@ export default function GoogleMapsSeoPage() {
                 <span className="text-sm font-semibold text-light-bronze">
                   0{index + 1}
                 </span>
-                <p className="mt-3 font-semibold text-heading">{item.title}</p>
+                <h3 className="mt-3 font-semibold text-heading">{item.title}</h3>
                 <p className="mt-2 text-xs text-gray-text leading-relaxed">{item.detail}</p>
               </li>
             ))}
@@ -294,11 +331,26 @@ export default function GoogleMapsSeoPage() {
                 key={item.title}
                 className="rounded-xl border border-border-color bg-secondary-bg p-5"
               >
-                <p className="font-semibold text-heading">{item.title}</p>
+                <h3 className="font-semibold text-heading">{item.title}</h3>
                 <p className="mt-2 text-sm text-gray-text leading-relaxed">{item.detail}</p>
               </li>
             ))}
           </ul>
+        </section>
+
+        <section className="border-t border-border-color py-12">
+          <h2 className="text-3xl font-heading font-bold">Frequently asked questions</h2>
+          <div className="mt-8 space-y-4 max-w-4xl">
+            {faqs.map((faq) => (
+              <div
+                key={faq.question}
+                className="rounded-xl border border-border-color bg-secondary-bg p-6"
+              >
+                <h3 className="text-base font-bold text-heading">{faq.question}</h3>
+                <p className="mt-2 text-sm text-gray-text leading-relaxed">{faq.answer}</p>
+              </div>
+            ))}
+          </div>
         </section>
 
         <section className="border-t border-border-color py-12">
@@ -336,6 +388,12 @@ export default function GoogleMapsSeoPage() {
               className="rounded-full border border-border-color px-5 py-2 text-sm text-gray-text hover:text-light-bronze"
             >
               Reputation management
+            </Link>
+            <Link
+              href="/locations/kolkata"
+              className="rounded-full border border-border-color px-5 py-2 text-sm text-gray-text hover:text-light-bronze"
+            >
+              Kolkata local market profile
             </Link>
           </div>
 

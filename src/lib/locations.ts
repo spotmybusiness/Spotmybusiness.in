@@ -61,9 +61,9 @@ export const locationsData: LocationMarketDetail[] = [
     state: "West Bengal",
     country: "India",
     locationType: "city",
-    metaTitle: "Local SEO & Web Presence in Kolkata | Spot My Business",
+    metaTitle: "Local SEO & Web Design in Kolkata | Spot My Business",
     metaDescription:
-      "Spot My Business works from Santoshpur, Kolkata to help local businesses align Google Business Profile, Google Maps, and custom websites with neighborhood search intent.",
+      "Spot My Business works from Santoshpur, Kolkata to align Google Business Profile, Google Maps, and custom websites with neighborhood local search intent.",
     heroSubtitle: "Home Base • Santoshpur, Kolkata",
     heroHeading: "Helping Kolkata businesses get found in the neighborhoods they actually serve",
     heroDescription:
@@ -180,9 +180,9 @@ export const locationsData: LocationMarketDetail[] = [
     state: "West Bengal",
     country: "India",
     locationType: "subregion",
-    metaTitle: "Local SEO & Web Presence in Bidhannagar (Salt Lake) | Spot My Business",
+    metaTitle: "Local SEO & Web Design Bidhannagar | Spot My Business",
     metaDescription:
-      "Website development, Google Business Profile optimization, and Local SEO for B2B firms, clinics, and service providers across Bidhannagar, Salt Lake, and Sector V.",
+      "Website development, Google Business Profile optimization, and Local SEO for B2B firms, clinics, and service providers across Bidhannagar and Salt Lake.",
     heroSubtitle: "Salt Lake & Sector V • West Bengal",
     heroHeading: "Clearer search visibility for offices and clinics across Salt Lake and Sector V",
     heroDescription:
@@ -268,9 +268,9 @@ export const locationsData: LocationMarketDetail[] = [
     state: "West Bengal",
     country: "India",
     locationType: "city",
-    metaTitle: "Local SEO & Websites for Howrah Businesses | Spot My Business",
+    metaTitle: "Local SEO & Web Design in Howrah | Spot My Business",
     metaDescription:
-      "Remote website development, Google Maps pin accuracy, and SEO for industrial suppliers, logistics operators, and retailers across Howrah.",
+      "Remote website development, Google Maps pin accuracy, and Local SEO from Kolkata for industrial suppliers, logistics teams, and retailers in Howrah.",
     heroSubtitle: "Industrial & Retail Corridor • West Bengal",
     heroHeading: "Practical web and Google Maps visibility for Howrah manufacturers and local trades",
     heroDescription:
@@ -356,7 +356,7 @@ export const locationsData: LocationMarketDetail[] = [
     state: "West Bengal",
     country: "India",
     locationType: "state",
-    metaTitle: "Regional Local SEO & Web Solutions in West Bengal | Spot My Business",
+    metaTitle: "Local SEO & Web Design West Bengal | Spot My Business",
     metaDescription:
       "Remote Local SEO, Google Business Profile optimization, and website engineering for businesses across Dankuni, Durgapur, Asansol, Siliguri, and West Bengal.",
     heroSubtitle: "State-Wide Service Reach • West Bengal",
@@ -462,7 +462,7 @@ export const locationsData: LocationMarketDetail[] = [
     state: "Odisha",
     country: "India",
     locationType: "city",
-    metaTitle: "Remote Local SEO & Web Design for Bhubaneswar | Spot My Business",
+    metaTitle: "Local SEO & Web Design Bhubaneswar | Spot My Business",
     metaDescription:
       "Remote website engineering, Google Business Profile optimization, and Local SEO from Kolkata for coaching, healthcare, and tech businesses in Bhubaneswar.",
     heroSubtitle: "Remote Support • Bhubaneswar, Odisha",
@@ -550,7 +550,7 @@ export const locationsData: LocationMarketDetail[] = [
     state: "Delhi",
     country: "India",
     locationType: "city",
-    metaTitle: "Remote Local SEO & Web Engineering for Delhi | Spot My Business",
+    metaTitle: "Local SEO & Web Design in Delhi | Spot My Business",
     metaDescription:
       "Remote technical SEO, Google Business Profile audits, and fast websites from Kolkata for Delhi clinics, consultancies, and local service businesses.",
     heroSubtitle: "Remote Support • New Delhi & NCR",
@@ -638,7 +638,7 @@ export const locationsData: LocationMarketDetail[] = [
     state: "Uttar Pradesh",
     country: "India",
     locationType: "city",
-    metaTitle: "Remote Local SEO & Web Development for Noida | Spot My Business",
+    metaTitle: "Local SEO & Web Design in Noida | Spot My Business",
     metaDescription:
       "Remote web engineering, Google Business Profile optimization, and AI search structuring from Kolkata for Noida and Greater Noida businesses.",
     heroSubtitle: "Remote Support • Noida & Greater Noida",
@@ -726,7 +726,7 @@ export const locationsData: LocationMarketDetail[] = [
     state: "Haryana",
     country: "India",
     locationType: "city",
-    metaTitle: "Remote Local SEO & Web Engineering for Gurugram | Spot My Business",
+    metaTitle: "Local SEO & Web Design in Gurugram | Spot My Business",
     metaDescription:
       "Remote custom websites, Core Web Vitals optimization, and Google Maps alignment from Kolkata for corporate, healthcare, and luxury services in Gurugram.",
     heroSubtitle: "Remote Support • Gurugram (Gurgaon)",
@@ -814,7 +814,7 @@ export const locationsData: LocationMarketDetail[] = [
     state: "Maharashtra",
     country: "India",
     locationType: "city",
-    metaTitle: "Remote Local SEO & Web Solutions for Mumbai | Spot My Business",
+    metaTitle: "Local SEO & Web Design in Mumbai | Spot My Business",
     metaDescription:
       "Remote Local SEO, Search Console management, and responsive website engineering from Kolkata for businesses across South Mumbai, BKC, and suburbs.",
     heroSubtitle: "Remote Support • Mumbai Metropolitan Region",
@@ -902,7 +902,7 @@ export const locationsData: LocationMarketDetail[] = [
     state: "Maharashtra",
     country: "India",
     locationType: "city",
-    metaTitle: "Remote Local SEO & Web Design for Pune | Spot My Business",
+    metaTitle: "Local SEO & Web Design in Pune | Spot My Business",
     metaDescription:
       "Remote website development, Google Maps SEO, and AI search optimization from Kolkata for businesses in Hinjawadi, Baner, Kothrud, and Viman Nagar, Pune.",
     heroSubtitle: "Remote Support • Pune, Maharashtra",
@@ -990,7 +990,7 @@ export const locationsData: LocationMarketDetail[] = [
     state: "Maharashtra",
     country: "India",
     locationType: "city",
-    metaTitle: "Remote Local SEO & Web Development for Nagpur | Spot My Business",
+    metaTitle: "Local SEO & Web Design in Nagpur | Spot My Business",
     metaDescription:
       "Remote website engineering, Google Business Profile cleanup, and Search Console management from Kolkata for Nagpur logistics, trade, and healthcare businesses.",
     heroSubtitle: "Remote Support • Nagpur, Maharashtra",
@@ -1078,9 +1078,9 @@ export const locationsData: LocationMarketDetail[] = [
     state: "Karnataka",
     country: "India",
     locationType: "city",
-    metaTitle: "Remote Local SEO & Web Performance for Bengaluru | Spot My Business",
+    metaTitle: "Local SEO & Web Design Bengaluru | Spot My Business",
     metaDescription:
-      "Remote Next.js web engineering, Core Web Vitals optimization, AI search schema, and Local SEO from Kolkata for Bengaluru businesses.",
+      "Remote Next.js web engineering, Core Web Vitals optimization, AI search schema, and Local SEO from Kolkata for growing Bengaluru local businesses.",
     heroSubtitle: "Remote Support • Bengaluru, Karnataka",
     heroHeading: "High-speed web foundations and hyperlocal discovery for Bengaluru teams",
     heroDescription:
@@ -1166,9 +1166,9 @@ export const locationsData: LocationMarketDetail[] = [
     state: "Telangana",
     country: "India",
     locationType: "city",
-    metaTitle: "Remote Local SEO & Web Engineering for Hyderabad | Spot My Business",
+    metaTitle: "Local SEO & Web Design Hyderabad | Spot My Business",
     metaDescription:
-      "Remote Local SEO, Google Business Profile optimization, and AI search visibility from Kolkata for Hyderabad and Secunderabad businesses.",
+      "Remote Local SEO, Google Business Profile optimization, and AI search visibility from Kolkata for clinics, firms, and local businesses in Hyderabad.",
     heroSubtitle: "Remote Support • Hyderabad & Secunderabad",
     heroHeading: "Search and web visibility across Hyderabad's tech and commercial hubs",
     heroDescription:
@@ -1254,7 +1254,7 @@ export const locationsData: LocationMarketDetail[] = [
     state: "Tamil Nadu",
     country: "India",
     locationType: "city",
-    metaTitle: "Remote Local SEO & Web Development for Chennai | Spot My Business",
+    metaTitle: "Local SEO & Web Design in Chennai | Spot My Business",
     metaDescription:
       "Remote Local SEO, Search Console management, and custom websites from Kolkata for healthcare, manufacturing, and service businesses in Chennai.",
     heroSubtitle: "Remote Support • Chennai, Tamil Nadu",
@@ -1342,7 +1342,7 @@ export const locationsData: LocationMarketDetail[] = [
     state: "Kerala",
     country: "India",
     locationType: "city",
-    metaTitle: "Remote Local SEO & Maps Visibility for Kochi | Spot My Business",
+    metaTitle: "Local SEO & Web Design in Kochi | Spot My Business",
     metaDescription:
       "Remote website development, Google Maps SEO, and reputation management from Kolkata for tourism, maritime, IT, and local businesses in Kochi.",
     heroSubtitle: "Remote Support • Kochi (Cochin), Kerala",
@@ -1430,7 +1430,7 @@ export const locationsData: LocationMarketDetail[] = [
     state: "Gujarat",
     country: "India",
     locationType: "city",
-    metaTitle: "Remote Local SEO & Web Development for Ahmedabad | Spot My Business",
+    metaTitle: "Local SEO & Web Design Ahmedabad | Spot My Business",
     metaDescription:
       "Remote custom websites, Google Search Console management, and Local SEO from Kolkata for manufacturing, B2B, and service businesses in Ahmedabad.",
     heroSubtitle: "Remote Support • Ahmedabad, Gujarat",
@@ -1518,7 +1518,7 @@ export const locationsData: LocationMarketDetail[] = [
     state: "Rajasthan",
     country: "India",
     locationType: "city",
-    metaTitle: "Remote Local SEO & Web Solutions for Jaipur | Spot My Business",
+    metaTitle: "Local SEO & Web Design in Jaipur | Spot My Business",
     metaDescription:
       "Remote website engineering, Google Maps SEO, and Local SEO from Kolkata for hospitality, wedding services, coaching, and retail businesses in Jaipur.",
     heroSubtitle: "Remote Support • Jaipur, Rajasthan",
@@ -1606,7 +1606,7 @@ export const locationsData: LocationMarketDetail[] = [
     state: "Uttar Pradesh",
     country: "India",
     locationType: "city",
-    metaTitle: "Remote Local SEO & Web Presence for Lucknow | Spot My Business",
+    metaTitle: "Local SEO & Web Design in Lucknow | Spot My Business",
     metaDescription:
       "Remote Local SEO, Google Business Profile optimization, and website engineering from Kolkata for clinics, coaching centers, and trades in Lucknow.",
     heroSubtitle: "Remote Support • Lucknow, Uttar Pradesh",
@@ -1694,7 +1694,7 @@ export const locationsData: LocationMarketDetail[] = [
     state: "Andhra Pradesh",
     country: "India",
     locationType: "city",
-    metaTitle: "Remote Local SEO & Web Development for Visakhapatnam | Spot My Business",
+    metaTitle: "Local SEO & Websites Visakhapatnam | Spot My Business",
     metaDescription:
       "Remote Local SEO, Search Console management, and custom websites from Kolkata for maritime, industrial, and commercial businesses in Visakhapatnam (Vizag).",
     heroSubtitle: "Remote Support • Visakhapatnam (Vizag), AP",
@@ -1782,7 +1782,7 @@ export const locationsData: LocationMarketDetail[] = [
     state: "Goa",
     country: "India",
     locationType: "state",
-    metaTitle: "Remote Local SEO & Web Presence for Goa | Spot My Business",
+    metaTitle: "Local SEO & Web Design in Goa | Spot My Business",
     metaDescription:
       "Remote Local SEO, Google Maps visibility, and website engineering from Kolkata for hospitality, wedding services, wellness, and local businesses across Goa.",
     heroSubtitle: "Remote Support • North & South Goa",

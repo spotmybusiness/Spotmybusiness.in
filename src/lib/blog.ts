@@ -123,7 +123,7 @@ export const blogPosts: BlogPost[] = [
       "Core Web Vitals in Plain English: What LCP, INP, and CLS Measure—and What Actually Fixes Slow Mobile Pages",
     metaTitle: "Core Web Vitals Explained: LCP, INP & CLS [2026 Guide]",
     metaDescription:
-      "Understand LCP (≤2.5s), INP (≤200ms), and CLS (≤0.1). Learn why lab scores differ from CrUX field data and how to fix slow mobile pages.",
+      "Understand LCP (≤2.5s), INP (≤200ms), and CLS (≤0.1). Learn why PageSpeed lab scores differ from CrUX field data and how to fix slow mobile pages.",
     category: "Website Engineering & Pricing",
     targetPillar: "Website Performance & Core Web Vitals",
     targetServiceUrl: "/services/website-performance",
@@ -348,7 +348,7 @@ export const blogPosts: BlogPost[] = [
       'Local & Hyperlocal SEO Strategy in Kolkata and India: Connecting Your Website to "Near Me" Searches',
     metaTitle: "Local SEO Strategy for Indian Businesses [5-Step Guide]",
     metaDescription:
-      "Build durable local search visibility without doorway spam. Follow our 5-step Local SEO framework for Kolkata and Indian markets in 2026.",
+      "Build durable local search visibility without doorway spam. Follow our 5-step Local SEO framework for Kolkata and Indian local markets in 2026.",
     category: "Google Maps & Local SEO",
     targetPillar: "Local SEO",
     targetServiceUrl: "/services/local-seo",
@@ -395,7 +395,7 @@ export const blogPosts: BlogPost[] = [
       "Google Maps SEO for Storefront and Service-Area Businesses: Pin Accuracy, Boundaries, and Local Pack Signals",
     metaTitle: "Google Maps SEO: Storefront vs Service-Area [2026 Guide]",
     metaDescription:
-      "Learn how Google Maps SEO works for storefronts vs. service-area businesses. Align map pins, service boundaries, and local pack signals.",
+      "Learn how Google Maps SEO works for storefronts vs. service-area businesses. Align map pins, service boundaries, and local pack ranking signals.",
     category: "Google Maps & Local SEO",
     targetPillar: "Google Maps SEO",
     targetServiceUrl: "/services/google-maps-seo",
@@ -442,7 +442,7 @@ export const blogPosts: BlogPost[] = [
       "Google Business Profile Optimization Checklist: 9 Practical Steps for Accurate Local Discovery",
     metaTitle: "Google Business Profile Optimization [2026 Checklist]",
     metaDescription:
-      "Audit and optimize your Google Business Profile with our 9-step checklist. Align categories, services, NAP accuracy, and reviews in 2026.",
+      "Audit and optimize your Google Business Profile with our 9-step checklist. Align categories, service menus, NAP accuracy, and reviews in 2026.",
     category: "Google Business Profile",
     targetPillar: "Google Business Profile Optimization",
     targetServiceUrl: "/services/google-business-profile-optimization",

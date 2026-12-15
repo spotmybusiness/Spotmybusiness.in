@@ -28,28 +28,10 @@ import { getLocalBusinessSchema } from "@/lib/business";
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.spotmybusiness.in"),
 
-  alternates: {
-    canonical: "https://www.spotmybusiness.in/",
-  },
-
   title: "Spot My Business | Internet Marketing Service in Kolkata",
 
   description:
     "Spot My Business is an internet marketing service in Kolkata helping businesses grow with Google Business Profile, Google Maps, Local SEO and website solutions.",
-
-  keywords: [
-    "Internet Marketing Service",
-    "Internet Marketing Service in Kolkata",
-    "Spot My Business",
-    "Local SEO Kolkata",
-    "Google Business Profile Optimization",
-    "Google Maps SEO",
-    "Reputation Management",
-    "Website Development Kolkata",
-    "Website Management",
-    "Website SEO",
-    "Website Performance",
-  ],
 
   authors: [
     {
@@ -70,15 +52,7 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: "Spot My Business | Internet Marketing Service in Kolkata",
-
-    description:
-      "Spot My Business is an internet marketing service in Kolkata helping businesses grow with Google Business Profile, Google Maps, Local SEO and website solutions.",
-
-    url: "https://www.spotmybusiness.in",
-
     siteName: "Spot My Business",
-
     images: [
       {
         url: "/images/og-default.webp",
@@ -87,7 +61,6 @@ export const metadata: Metadata = {
         alt: "Spot My Business — Web Engineering, Local SEO, Google Maps & AI Search in Kolkata",
       },
     ],
-
     type: "website",
   },
 
@@ -95,12 +68,6 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@spotmybusinesss",
     creator: "@spotmybusinesss",
-
-    title: "Spot My Business | Internet Marketing Service in Kolkata",
-
-    description:
-      "Spot My Business is an internet marketing service in Kolkata helping businesses grow with Google Business Profile, Google Maps, Local SEO and website solutions.",
-
     images: ["/images/og-default.webp"],
   },
 };

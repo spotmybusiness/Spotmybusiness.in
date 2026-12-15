@@ -4,18 +4,26 @@ import Link from "next/link";
 import { getProviderReference } from "@/lib/business";
 
 export const metadata: Metadata = {
-  title: "Website Development Services for Local Businesses | Spot My Business",
+  title: "Website Development Services Kolkata | Spot My Business",
   description:
     "Custom, fast Next.js and React website development built for mobile usability, clear WhatsApp and phone enquiry paths, and clean technical SEO foundations.",
   alternates: {
     canonical: "https://www.spotmybusiness.in/services/website-development",
   },
   openGraph: {
-    title: "Website Development Services for Local Businesses | Spot My Business",
+    title: "Website Development Services Kolkata | Spot My Business",
     description:
       "Custom, fast Next.js and React website development built for mobile usability, clear WhatsApp and phone enquiry paths, and clean technical SEO foundations.",
     url: "https://www.spotmybusiness.in/services/website-development",
     siteName: "Spot My Business",
+    images: [
+      {
+        url: "/images/og-default.webp",
+        width: 1200,
+        height: 630,
+        alt: "Website Development Services Kolkata — Spot My Business",
+      },
+    ],
     type: "website",
   },
 };

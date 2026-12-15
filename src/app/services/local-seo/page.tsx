@@ -4,18 +4,26 @@ import Link from "next/link";
 import { getProviderReference } from "@/lib/business";
 
 export const metadata: Metadata = {
-  title: "Local SEO Services for Local Businesses | Spot My Business",
+  title: "Local SEO Services in Kolkata & India | Spot My Business",
   description:
     "Connect your website service pages, schema markup, and Google Business Profile with neighborhood and 'near me' searches across Kolkata and India.",
   alternates: {
     canonical: "https://www.spotmybusiness.in/services/local-seo",
   },
   openGraph: {
-    title: "Local SEO Services for Local Businesses | Spot My Business",
+    title: "Local SEO Services in Kolkata & India | Spot My Business",
     description:
       "Connect your website service pages, schema markup, and Google Business Profile with neighborhood and 'near me' searches across Kolkata and India.",
     url: "https://www.spotmybusiness.in/services/local-seo",
     siteName: "Spot My Business",
+    images: [
+      {
+        url: "/images/og-default.webp",
+        width: 1200,
+        height: 630,
+        alt: "Local SEO Services in Kolkata & India — Spot My Business",
+      },
+    ],
     type: "website",
   },
 };
@@ -334,6 +342,12 @@ export default function LocalSeoPage() {
               className="rounded-full border border-border-color px-5 py-2 text-sm text-gray-text hover:text-light-bronze"
             >
               Reputation management
+            </Link>
+            <Link
+              href="/locations/kolkata"
+              className="rounded-full border border-border-color px-5 py-2 text-sm text-gray-text hover:text-light-bronze"
+            >
+              Kolkata local market profile
             </Link>
           </div>
           <div className="mt-6 rounded-2xl border border-border-color bg-secondary-bg p-6">

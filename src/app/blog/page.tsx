@@ -16,6 +16,14 @@ export const metadata: Metadata = {
       "Practical local SEO guides, Google Business Profile audits, Indian website pricing benchmarks, and GEO frameworks for businesses in Kolkata and across India.",
     url: "https://www.spotmybusiness.in/blog",
     siteName: "Spot My Business",
+    images: [
+      {
+        url: "/images/og-default.webp",
+        width: 1200,
+        height: 630,
+        alt: "Spot My Business Blog — Local SEO, Web Engineering & GEO Insights",
+      },
+    ],
     type: "website",
   },
 };

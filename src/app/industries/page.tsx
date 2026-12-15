@@ -2,18 +2,26 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Industries & Local Business Models We Support | Spot My Business",
+  title: "Industries & Local Businesses Served | Spot My Business",
   description:
     "How Spot My Business adapts website development, Google Business Profile optimization, and local SEO to different local business models and industry needs.",
   alternates: {
     canonical: "https://www.spotmybusiness.in/industries",
   },
   openGraph: {
-    title: "Industries & Local Business Models We Support | Spot My Business",
+    title: "Industries & Local Businesses Served | Spot My Business",
     description:
       "How Spot My Business adapts website development, Google Business Profile optimization, and local SEO to different local business models and industry needs.",
     url: "https://www.spotmybusiness.in/industries",
     siteName: "Spot My Business",
+    images: [
+      {
+        url: "/images/og-default.webp",
+        width: 1200,
+        height: 630,
+        alt: "Industries & Local Businesses Served — Spot My Business",
+      },
+    ],
     type: "website",
   },
 };

@@ -949,12 +949,32 @@ export default function LocalSeoStrategyIndiaPost({ post }: PostProps) {
                 </Link>
 
                 <Link
+                  href="/services/google-maps-seo"
+                  className="block rounded-lg p-2.5 hover:bg-primary-bg transition-colors border border-transparent hover:border-border-color"
+                >
+                  <p className="font-semibold text-heading">Google Maps SEO Services</p>
+                  <p className="text-[11px] text-gray-text mt-0.5">
+                    Pin accuracy, service-area boundaries, and Local 3-Pack alignment.
+                  </p>
+                </Link>
+
+                <Link
                   href="/services/google-business-profile-optimization"
                   className="block rounded-lg p-2.5 hover:bg-primary-bg transition-colors border border-transparent hover:border-border-color"
                 >
                   <p className="font-semibold text-heading">Google Business Profile Optimization</p>
                   <p className="text-[11px] text-gray-text mt-0.5">
                     Category calibration, service catalogs, and profile maintenance.
+                  </p>
+                </Link>
+
+                <Link
+                  href="/services/internet-marketing"
+                  className="block rounded-lg p-2.5 hover:bg-primary-bg transition-colors border border-transparent hover:border-border-color"
+                >
+                  <p className="font-semibold text-heading">Centralized Digital Presence Management</p>
+                  <p className="text-[11px] text-gray-text mt-0.5">
+                    Coordinating website engineering, Local SEO, GBP, and Search Console.
                   </p>
                 </Link>
 

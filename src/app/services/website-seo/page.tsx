@@ -3,18 +3,26 @@ import Link from "next/link";
 import { getProviderReference } from "@/lib/business";
 
 export const metadata: Metadata = {
-  title: "Website SEO Services for Local Businesses | Spot My Business",
+  title: "Website SEO Services in Kolkata | Spot My Business",
   description:
     "Strengthen on-page SEO, semantic HTML hierarchy, Schema.org structured data, internal linking, and crawlability so search engines index your key pages cleanly.",
   alternates: {
     canonical: "https://www.spotmybusiness.in/services/website-seo",
   },
   openGraph: {
-    title: "Website SEO Services for Local Businesses | Spot My Business",
+    title: "Website SEO Services in Kolkata | Spot My Business",
     description:
       "Strengthen on-page SEO, semantic HTML hierarchy, Schema.org structured data, internal linking, and crawlability so search engines index your key pages cleanly.",
     url: "https://www.spotmybusiness.in/services/website-seo",
     siteName: "Spot My Business",
+    images: [
+      {
+        url: "/images/og-default.webp",
+        width: 1200,
+        height: 630,
+        alt: "Website SEO Services in Kolkata — Spot My Business",
+      },
+    ],
     type: "website",
   },
 };

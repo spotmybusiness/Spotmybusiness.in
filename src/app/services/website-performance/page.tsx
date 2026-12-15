@@ -3,18 +3,26 @@ import Link from "next/link";
 import { getProviderReference } from "@/lib/business";
 
 export const metadata: Metadata = {
-  title: "Website Performance & Core Web Vitals Optimization | Spot My Business",
+  title: "Website Performance & Core Web Vitals | Spot My Business",
   description:
     "Improve LCP, INP, and CLS on your live site by trimming heavy JavaScript bundles, compressing images to WebP/AVIF, and optimizing mobile loading.",
   alternates: {
     canonical: "https://www.spotmybusiness.in/services/website-performance",
   },
   openGraph: {
-    title: "Website Performance & Core Web Vitals Optimization | Spot My Business",
+    title: "Website Performance & Core Web Vitals | Spot My Business",
     description:
       "Improve LCP, INP, and CLS on your live site by trimming heavy JavaScript bundles, compressing images to WebP/AVIF, and optimizing mobile loading.",
     url: "https://www.spotmybusiness.in/services/website-performance",
     siteName: "Spot My Business",
+    images: [
+      {
+        url: "/images/og-default.webp",
+        width: 1200,
+        height: 630,
+        alt: "Website Performance & Core Web Vitals — Spot My Business",
+      },
+    ],
     type: "website",
   },
 };

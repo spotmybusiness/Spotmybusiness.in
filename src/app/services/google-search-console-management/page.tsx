@@ -4,7 +4,7 @@ import Link from "next/link";
 import { getProviderReference } from "@/lib/business";
 
 export const metadata: Metadata = {
-  title: "Google Search Console Management Services | Spot My Business",
+  title: "Google Search Console Management | Spot My Business",
   description:
     "Verify domain properties, diagnose crawl and indexing errors, submit XML sitemaps, and analyze real Google search queries, impressions, and CTR.",
   alternates: {
@@ -12,11 +12,19 @@ export const metadata: Metadata = {
       "https://www.spotmybusiness.in/services/google-search-console-management",
   },
   openGraph: {
-    title: "Google Search Console Management Services | Spot My Business",
+    title: "Google Search Console Management | Spot My Business",
     description:
       "Verify domain properties, diagnose crawl and indexing errors, submit XML sitemaps, and analyze real Google search queries, impressions, and CTR.",
     url: "https://www.spotmybusiness.in/services/google-search-console-management",
     siteName: "Spot My Business",
+    images: [
+      {
+        url: "/images/og-default.webp",
+        width: 1200,
+        height: 630,
+        alt: "Google Search Console Management — Spot My Business",
+      },
+    ],
     type: "website",
   },
 };

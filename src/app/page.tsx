@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { Phone } from "lucide-react";
 
 import TrustMarquee from "@/components/TrustMarquee";
@@ -10,13 +11,86 @@ import FeaturedGuides from "@/components/FeaturedGuides";
 import Contact from "@/components/Contact";
 import PhoneMockup from "@/components/PhoneMockup";
 import { SnowCap, MinimalPineTree } from "@/components/WinterDecorations";
+import { businessInfo, getProviderReference } from "@/lib/business";
+
+export const metadata: Metadata = {
+  title: "Spot My Business | Internet Marketing Service in Kolkata",
+  description:
+    "Spot My Business is an internet marketing service in Kolkata helping businesses grow with Google Business Profile, Google Maps, Local SEO and website solutions.",
+  alternates: {
+    canonical: "https://www.spotmybusiness.in/",
+  },
+  openGraph: {
+    title: "Spot My Business | Internet Marketing Service in Kolkata",
+    description:
+      "Spot My Business is an internet marketing service in Kolkata helping businesses grow with Google Business Profile, Google Maps, Local SEO and website solutions.",
+    url: "https://www.spotmybusiness.in/",
+    siteName: "Spot My Business",
+    images: [
+      {
+        url: "/images/og-default.webp",
+        width: 1200,
+        height: 630,
+        alt: "Spot My Business — Web Engineering, Local SEO, Google Maps & AI Search in Kolkata",
+      },
+    ],
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    site: "@spotmybusinesss",
+    creator: "@spotmybusinesss",
+    title: "Spot My Business | Internet Marketing Service in Kolkata",
+    description:
+      "Spot My Business is an internet marketing service in Kolkata helping businesses grow with Google Business Profile, Google Maps, Local SEO and website solutions.",
+    images: ["/images/og-default.webp"],
+  },
+};
 
 export default function Home() {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://www.spotmybusiness.in/#website",
+        url: "https://www.spotmybusiness.in/",
+        name: businessInfo.name,
+        alternateName: businessInfo.alternateName,
+        description: businessInfo.description,
+        publisher: getProviderReference(),
+        inLanguage: "en-IN",
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.spotmybusiness.in/#webpage",
+        url: "https://www.spotmybusiness.in/",
+        name: "Spot My Business | Internet Marketing Service in Kolkata",
+        description: businessInfo.description,
+        isPartOf: {
+          "@id": "https://www.spotmybusiness.in/#website",
+        },
+        about: getProviderReference(),
+        primaryImageOfPage: {
+          "@type": "ImageObject",
+          url: businessInfo.image,
+        },
+        inLanguage: "en-IN",
+      },
+    ],
+  };
+
   return (
     <>
       {/* Primary Web Layout */}
       <div className="relative flex min-h-screen flex-col">
         <main id="main-content">
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify(jsonLd),
+            }}
+          />
           {/* ==========================================
               HERO SECTION
           ========================================== */}

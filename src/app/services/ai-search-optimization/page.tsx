@@ -5,18 +5,26 @@ import Link from "next/link";
 import { getProviderReference } from "@/lib/business";
 
 export const metadata: Metadata = {
-  title: "AI Search Optimization (GEO & AEO) Services | Spot My Business",
+  title: "AI Search Optimization (GEO & AEO) | Spot My Business",
   description:
-    "Optimize brand entities, structured schemas, conversational answers, and multi-source citations for discoverability across AI search engines and generative answers.",
+    "Optimize brand entities, schema markup, and direct answers for AI search visibility across Google AI Overviews, ChatGPT, and Perplexity with GEO & AEO.",
   alternates: {
     canonical: "https://www.spotmybusiness.in/services/ai-search-optimization",
   },
   openGraph: {
-    title: "AI Search Optimization (GEO & AEO) Services | Spot My Business",
+    title: "AI Search Optimization (GEO & AEO) | Spot My Business",
     description:
-      "Optimize brand entities, structured schemas, conversational answers, and multi-source citations for discoverability across AI search engines and generative answers.",
+      "Optimize brand entities, schema markup, and direct answers for AI search visibility across Google AI Overviews, ChatGPT, and Perplexity with GEO & AEO.",
     url: "https://www.spotmybusiness.in/services/ai-search-optimization",
     siteName: "Spot My Business",
+    images: [
+      {
+        url: "/images/og-default.webp",
+        width: 1200,
+        height: 630,
+        alt: "AI Search Optimization (GEO & AEO) — Spot My Business",
+      },
+    ],
     type: "website",
   },
 };
