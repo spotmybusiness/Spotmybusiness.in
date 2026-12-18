@@ -359,10 +359,10 @@ function FlagshipPortfolioCard({ item }: { item: PortfolioItem }) {
             <div className="overflow-hidden rounded-2xl border border-bronze/40 bg-primary-bg shadow-2xl shadow-black/25 transition-all duration-300 group-hover:border-light-bronze/70">
               {/* Browser Header Bar */}
               <div className="flex items-center justify-between border-b border-border-color/70 bg-secondary-bg px-4 py-2.5">
-                <div className="flex items-center gap-1.5" aria-hidden="true">
-                  <span className="h-2.5 w-2.5 rounded-full bg-bronze/50" />
-                  <span className="h-2.5 w-2.5 rounded-full bg-light-bronze/50" />
-                  <span className="h-2.5 w-2.5 rounded-full bg-emerald-500/60" />
+                <div className="flex items-center gap-2" aria-hidden="true">
+                  <span className="h-2.5 w-2.5 rounded-full bg-[#FF5F56] ring-1 ring-[#E0443E]/60" />
+                  <span className="h-2.5 w-2.5 rounded-full bg-[#FFBD2E] ring-1 ring-[#DEA123]/60" />
+                  <span className="h-2.5 w-2.5 rounded-full bg-[#27C93F] ring-1 ring-[#1AAB29]/60" />
                 </div>
                 <div className="flex items-center gap-2 rounded-full border border-border-color/70 bg-primary-bg px-3 py-1 text-[11px] font-mono text-gray-text">
                   <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true" />
@@ -620,10 +620,10 @@ function PortfolioCard({ item }: { item: PortfolioItem }) {
           <div className="mt-5 overflow-hidden rounded-xl border border-border-color bg-primary-bg/90 shadow-md transition-all duration-300 group-hover:border-bronze/40 group-hover:shadow-lg group-hover:shadow-bronze/10">
             {/* Browser Header Bar */}
             <div className="flex items-center justify-between border-b border-border-color/60 bg-secondary-bg/90 px-3 py-2">
-              <div className="flex items-center gap-1.5">
-                <span className="h-2 w-2 rounded-full bg-border-color/80" />
-                <span className="h-2 w-2 rounded-full bg-border-color/80" />
-                <span className="h-2 w-2 rounded-full bg-border-color/80" />
+              <div className="flex items-center gap-1.5" aria-hidden="true">
+                <span className="h-2.5 w-2.5 rounded-full bg-[#FF5F56] ring-1 ring-[#E0443E]/60" />
+                <span className="h-2.5 w-2.5 rounded-full bg-[#FFBD2E] ring-1 ring-[#DEA123]/60" />
+                <span className="h-2.5 w-2.5 rounded-full bg-[#27C93F] ring-1 ring-[#1AAB29]/60" />
               </div>
               <div className="flex items-center gap-1.5 rounded-md bg-primary-bg/80 px-2 py-0.5 text-[10px] font-mono text-gray-text/75">
                 <span className="h-1.5 w-1.5 rounded-full bg-emerald-500/80" />

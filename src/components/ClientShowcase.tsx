@@ -4,6 +4,7 @@ interface ClientData {
   id: string;
   name: string;
   website: string;
+  linkLabel: string;
   businessType: string;
   market: string;
   reviews: string;
@@ -16,20 +17,22 @@ interface ClientData {
 const staticClients: ClientData[] = [
   {
     id: "1",
-    name: "Science Squad Dankuni",
-    website: "https://sciencesquadkolkata.in/",
-    businessType: "Academic Coaching",
-    market: "Dankuni",
-    reviews: "5.0 Star Rating (30+)",
-    visibility: "#1 Google Maps Position",
-    initials: "SS",
-    logo: "/images/portfolio/logos/science-squad-logo.webp",
-    desc: "Science Squad Dankuni provides expert coaching for students seeking academic excellence in Dankuni.",
+    name: "Jadavpur Vidyapith",
+    website: "https://jadavpur-vidyapith-web-smb-1gie.vercel.app/",
+    linkLabel: "Website",
+    businessType: "Educational Institution",
+    market: "Jadavpur, Kolkata",
+    reviews: "Govt.-Sponsored Heritage (1957)",
+    visibility: "Bilingual Official Portal",
+    initials: "JV",
+    logo: "/images/portfolio/logos/jadavpur-vidyapith-logo.webp",
+    desc: "Official bilingual (EN & বাংলা) institutional website and digital portal for Kolkata's historic higher secondary school (estd. 1957).",
   },
   {
     id: "2",
     name: "Bharat Relocators",
     website: "https://bharatrelocators.com/",
+    linkLabel: "Website",
     businessType: "Moving & Relocation",
     market: "Haltu, Kolkata",
     reviews: "4.9 Star Rating (300+)",
@@ -40,26 +43,29 @@ const staticClients: ClientData[] = [
   },
   {
     id: "3",
-    name: "Nayak Decorators and Caterer",
-    website: "https://nayakcaterer.com/kolkata/caterers-in-behala",
-    businessType: "Catering & Event Decoration",
-    market: "Behala, South Kolkata",
-    reviews: "4.8 Star Rating (50+)",
-    visibility: "#1 Near Me Searches",
-    initials: "NDC",
-    logo: "/images/portfolio/logos/nayak-caterer-logo.webp",
-    desc: "Nayak Decorators and Caterer provides catering and event decoration services across Behala and South Kolkata.",
+    name: "Royal Home Spa & Massage",
+    website: "https://share.google/v5MEm5e4gtQanOJg0",
+    linkLabel: "Google Profile",
+    businessType: "Wellness & Home Spa",
+    market: "Kolkata, West Bengal",
+    reviews: "Verified Local Profile",
+    visibility: "Top 2 Home Spa Services in Kolkata",
+    initials: "RHS",
+    logo: "/images/portfolio/logos/royal-home-spa-logo.webp",
+    desc: "Home wellness and spa service in Kolkata with structured Google Business Profile optimization and direct local booking pathways.",
   },
   {
     id: "4",
-    name: "Republic Packers and Movers",
-    website: "https://republicpackers.com/kolkata-packers-movers-west-bengal",
-    businessType: "Packers & Movers",
-    market: "Kolkata, West Bengal",
-    reviews: "4.7 Star Rating (600+)",
-    visibility: "Top 10 Movers in Kolkata",
-    initials: "RPM",
-    desc: "Republic Packers and Movers provides local and domestic moving and relocation assistance in Kolkata.",
+    name: "Haiwaan Music",
+    website: "https://share.google/CN9Ltfxk1MyobgPxU",
+    linkLabel: "Google Profile",
+    businessType: "Music Studio & Audio",
+    market: "Mominpore, Kolkata",
+    reviews: "Verified Studio Profile",
+    visibility: "Local Maps Discovery Setup",
+    initials: "HM",
+    logo: "/images/portfolio/logos/haiwaan-music-logo.webp",
+    desc: "Independent music recording and audio production studio in Kolkata with verified Google Business Profile and artist inquiry routing.",
   },
 ];
 
@@ -89,18 +95,18 @@ function ClientCard({ client }: { client: ClientData }) {
             href={client.website}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-border-color bg-secondary-bg text-xs text-gray-text hover:text-white hover:border-bronze/50 transition-colors"
-            aria-label={`Visit ${client.name} live website (opens in new tab)`}
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-border-color bg-secondary-bg text-xs text-gray-text hover:text-heading hover:border-bronze/50 transition-colors"
+            aria-label={`View ${client.name} ${client.linkLabel.toLowerCase()} (opens in new tab)`}
           >
-            <span>Website</span>
+            <span>{client.linkLabel}</span>
             <ExternalLink size={13} aria-hidden="true" />
           </a>
         </div>
 
-        <h3 className="text-xl md:text-2xl font-heading font-bold text-heading mt-5">
+        <h3 className="text-xl md:text-2xl font-heading font-bold text-heading mt-5 line-clamp-1">
           {client.name}
         </h3>
-        <p className="text-gray-text text-xs md:text-sm mt-2 leading-relaxed">
+        <p className="text-gray-text text-xs md:text-sm mt-2 leading-relaxed line-clamp-3">
           {client.desc}
         </p>
       </div>
