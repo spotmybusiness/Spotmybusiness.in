@@ -20,13 +20,13 @@ const staticClients: ClientData[] = [
     name: "Jadavpur Vidyapith",
     website: "https://jadavpur-vidyapith-web-smb-1gie.vercel.app/",
     linkLabel: "Website",
-    businessType: "Educational Institution",
+    businessType: "Secondary School",
     market: "Jadavpur, Kolkata",
-    reviews: "Govt.-Sponsored Heritage (1957)",
-    visibility: "Bilingual Official Portal",
+    reviews: "4.4★ Web Rating (350+)",
+    visibility: "#1 Branded Search & Knowledge Panel",
     initials: "JV",
     logo: "/images/portfolio/logos/jadavpur-vidyapith-logo.webp",
-    desc: "Official bilingual (EN & বাংলা) institutional website and digital portal for Kolkata's historic higher secondary school (estd. 1957).",
+    desc: "Jadavpur Vidyapith is a historic Govt.-sponsored higher secondary school in South Kolkata.",
   },
   {
     id: "2",
@@ -46,37 +46,37 @@ const staticClients: ClientData[] = [
     name: "Royal Home Spa & Massage",
     website: "https://share.google/v5MEm5e4gtQanOJg0",
     linkLabel: "Google Profile",
-    businessType: "Wellness & Home Spa",
+    businessType: "Home Spa & Massage",
     market: "Kolkata, West Bengal",
-    reviews: "Verified Local Profile",
+    reviews: "5.0 Star Rating (24)",
     visibility: "Top 2 Home Spa Services in Kolkata",
     initials: "RHS",
     logo: "/images/portfolio/logos/royal-home-spa-logo.webp",
-    desc: "Home wellness and spa service in Kolkata with structured Google Business Profile optimization and direct local booking pathways.",
+    desc: "Royal Home Spa & Massage delivers 24-hour doorstep spa and wellness services across Kolkata.",
   },
   {
     id: "4",
     name: "Haiwaan Music",
     website: "https://share.google/CN9Ltfxk1MyobgPxU",
     linkLabel: "Google Profile",
-    businessType: "Music Studio & Audio",
+    businessType: "Recording Studio",
     market: "Mominpore, Kolkata",
-    reviews: "Verified Studio Profile",
-    visibility: "Local Maps Discovery Setup",
+    reviews: "5.0 Star Rating (13)",
+    visibility: "AI Overview & Top Local Studio",
     initials: "HM",
     logo: "/images/portfolio/logos/haiwaan-music-logo.webp",
-    desc: "Independent music recording and audio production studio in Kolkata with verified Google Business Profile and artist inquiry routing.",
+    desc: "Haiwaan Music is an independent audio production and recording studio in Mominpore, Kolkata.",
   },
 ];
 
 function ClientCard({ client }: { client: ClientData }) {
   return (
-    <div className="w-[320px] md:w-[420px] shrink-0 glass-panel border border-border-color rounded-2xl p-6 md:p-8 flex flex-col justify-between h-[390px] md:h-[430px] relative group hover:border-bronze/40 transition-colors duration-300">
+    <div className="w-[330px] md:w-[420px] shrink-0 glass-panel border border-border-color rounded-2xl p-6 md:p-7 flex flex-col justify-between h-[452px] md:h-[472px] relative group hover:border-bronze/40 transition-colors duration-300">
       {/* Accent glow on hover */}
       <div className="absolute top-0 right-0 w-32 h-32 rounded-full bg-bronze/5 blur-[40px] pointer-events-none group-hover:bg-bronze/10 transition-all duration-300" />
 
-      <div>
-        <div className="flex justify-between items-start">
+      <div className="min-h-[146px] md:min-h-[156px]">
+        <div className="flex justify-between items-start gap-3">
           {/* Verified Client Logo or Initials Avatar */}
           {client.logo ? (
             <div
@@ -95,7 +95,7 @@ function ClientCard({ client }: { client: ClientData }) {
             href={client.website}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-border-color bg-secondary-bg text-xs text-gray-text hover:text-heading hover:border-bronze/50 transition-colors"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-border-color bg-secondary-bg text-xs text-gray-text hover:text-heading hover:border-bronze/50 transition-colors shrink-0"
             aria-label={`View ${client.name} ${client.linkLabel.toLowerCase()} (opens in new tab)`}
           >
             <span>{client.linkLabel}</span>
@@ -103,16 +103,16 @@ function ClientCard({ client }: { client: ClientData }) {
           </a>
         </div>
 
-        <h3 className="text-xl md:text-2xl font-heading font-bold text-heading mt-5 line-clamp-1">
+        <h3 className="text-xl md:text-2xl font-heading font-bold text-heading mt-5 truncate">
           {client.name}
         </h3>
-        <p className="text-gray-text text-xs md:text-sm mt-2 leading-relaxed line-clamp-3">
+        <p className="text-gray-text text-xs md:text-sm mt-2 leading-relaxed line-clamp-2">
           {client.desc}
         </p>
       </div>
 
       {/* Reported project metrics */}
-      <div className="border-t border-border-color/60 pt-5 mt-5">
+      <div className="border-t border-border-color/60 pt-5 mt-4">
         <div className="flex items-center justify-between mb-3">
           <span className="text-[10px] uppercase tracking-wider text-light-bronze font-semibold">
             Project Snapshot Data
@@ -123,35 +123,35 @@ function ClientCard({ client }: { client: ClientData }) {
         </div>
 
         <div className="grid grid-cols-2 gap-3">
-          <div className="rounded-lg bg-secondary-bg/50 p-2.5 border border-border-color/40">
+          <div className="rounded-lg bg-secondary-bg/50 p-3 border border-border-color/40 min-h-[64px] flex flex-col justify-center">
             <span className="text-[9px] uppercase tracking-wider text-gray-text/60 block">
               Business Type
             </span>
-            <p className="text-xs md:text-sm font-semibold text-light-bronze mt-0.5">
+            <p className="text-xs md:text-[13px] font-semibold text-light-bronze mt-1 leading-snug truncate">
               {client.businessType}
             </p>
           </div>
-          <div className="rounded-lg bg-secondary-bg/50 p-2.5 border border-border-color/40">
+          <div className="rounded-lg bg-secondary-bg/50 p-3 border border-border-color/40 min-h-[64px] flex flex-col justify-center">
             <span className="text-[9px] uppercase tracking-wider text-gray-text/60 block">
               Market
             </span>
-            <p className="text-xs md:text-sm font-semibold text-champagne mt-0.5">
+            <p className="text-xs md:text-[13px] font-semibold text-champagne mt-1 leading-snug truncate">
               {client.market}
             </p>
           </div>
-          <div className="rounded-lg bg-secondary-bg/50 p-2.5 border border-border-color/40">
+          <div className="rounded-lg bg-secondary-bg/50 p-3 border border-border-color/40 min-h-[88px] flex flex-col justify-start">
             <span className="text-[9px] uppercase tracking-wider text-gray-text/60 block">
               Reputation
             </span>
-            <p className="text-xs md:text-sm font-semibold text-heading mt-0.5">
+            <p className="text-xs md:text-[13px] font-semibold text-heading mt-1 leading-snug">
               {client.reviews}
             </p>
           </div>
-          <div className="rounded-lg bg-secondary-bg/50 p-2.5 border border-border-color/40">
+          <div className="rounded-lg bg-secondary-bg/50 p-3 border border-border-color/40 min-h-[88px] flex flex-col justify-start">
             <span className="text-[9px] uppercase tracking-wider text-gray-text/60 block">
               Search Position
             </span>
-            <p className="text-xs md:text-sm font-semibold text-bronze mt-0.5">
+            <p className="text-xs md:text-[13px] font-semibold text-light-bronze mt-1 leading-snug">
               {client.visibility}
             </p>
           </div>
