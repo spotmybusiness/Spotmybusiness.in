@@ -325,8 +325,9 @@ Phone 2: +91 8597913452
 Email: smb.spot.my.business@gmail.com
 WhatsApp: https://wa.me/919007960333
 LinkedIn: https://www.linkedin.com/company/spot-my-business/
-Instagram: https://www.instagram.com/spotmybusiness.in/
+Instagram: https://www.instagram.com/spotmybusiness.in
 X: https://x.com/spotmybusinesss
+Pinterest: https://www.pinterest.com/smbspotmybusiness/
 Geo: 22.49583535142233, 88.3806285747356
 Hours: Mo–Su 08:00–23:00 (8:00 AM – 11:00 PM; Online operating hours: Open 24 hours)
 Domain: https://www.spotmybusiness.in

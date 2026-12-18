@@ -222,14 +222,16 @@ export default function ContactPage() {
                 href="https://www.linkedin.com/company/spot-my-business/"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="Spot My Business on LinkedIn"
                 className="block text-sm font-semibold text-heading hover:text-light-bronze transition-colors duration-200"
               >
                 LinkedIn
               </a>
               <a
-                href="https://www.instagram.com/spotmybusiness.in/"
+                href="https://www.instagram.com/spotmybusiness.in"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="Spot My Business on Instagram"
                 className="block text-sm font-semibold text-heading hover:text-light-bronze transition-colors duration-200"
               >
                 Instagram
@@ -238,9 +240,19 @@ export default function ContactPage() {
                 href="https://x.com/spotmybusinesss"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="Spot My Business on X"
                 className="block text-sm font-semibold text-heading hover:text-light-bronze transition-colors duration-200"
               >
                 X (formerly Twitter)
+              </a>
+              <a
+                href="https://www.pinterest.com/smbspotmybusiness/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Spot My Business on Pinterest"
+                className="block text-sm font-semibold text-heading hover:text-light-bronze transition-colors duration-200"
+              >
+                Pinterest
               </a>
             </div>
           </div>

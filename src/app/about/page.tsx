@@ -273,7 +273,7 @@ export default function AboutPage() {
             {/* Profile Action Links */}
             <div className="pt-5 border-t border-border-color/60 flex flex-col sm:flex-row gap-3">
               <a
-                href="https://maps.google.com/?cid=16138760074697356404"
+                href={businessInfo.hasMap}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-gradient-to-r from-bronze to-light-bronze text-xs font-heading font-bold uppercase tracking-[0.15em] text-heading hover:shadow-lg hover:shadow-bronze/20 transition-all duration-300"

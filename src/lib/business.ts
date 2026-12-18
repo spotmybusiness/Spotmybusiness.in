@@ -17,9 +17,10 @@ export const businessHours: BusinessHoursEntry[] = [
 ];
 
 export const socialLinks = {
-  instagram: "https://www.instagram.com/spotmybusiness.in/",
+  instagram: "https://www.instagram.com/spotmybusiness.in",
   linkedin: "https://www.linkedin.com/company/spot-my-business/",
   x: "https://x.com/spotmybusinesss",
+  pinterest: "https://www.pinterest.com/smbspotmybusiness/",
 };
 
 export interface FounderEntity {
@@ -72,7 +73,7 @@ export const businessInfo = {
   url: "https://www.spotmybusiness.in",
   logo: "https://www.spotmybusiness.in/assets/logo.png",
   image: "https://www.spotmybusiness.in/images/og-default.webp",
-  hasMap: "https://maps.google.com/?cid=16138760074697356404",
+  hasMap: "https://maps.google.com/maps?cid=16138712735336019060",
   telephones: ["+91 9007960333", "+91 8597913452"],
   primaryPhone: "+91 9007960333",
   secondaryPhone: "+91 8597913452",
@@ -96,9 +97,10 @@ export const businessInfo = {
     { name: "India", type: "Country" },
   ],
   sameAs: [
-    "https://www.instagram.com/spotmybusiness.in/",
+    "https://www.instagram.com/spotmybusiness.in",
     "https://www.linkedin.com/company/spot-my-business/",
     "https://x.com/spotmybusinesss",
+    "https://www.pinterest.com/smbspotmybusiness/",
   ],
   priceRange: "$$",
   hoursDescription: "Monday to Sunday: 8:00 AM – 11:00 PM (Online operating hours: Open 24 hours)",
@@ -171,12 +173,14 @@ export function getLocalBusinessSchema() {
       latitude: businessInfo.geo.latitude,
       longitude: businessInfo.geo.longitude,
     },
-    openingHoursSpecification: businessHours.map((h) => ({
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: h.schemaDay,
-      opens: h.opens,
-      closes: h.closes,
-    })),
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: businessHours.map((h) => h.schemaDay),
+        opens: businessHours[0].opens,
+        closes: businessHours[0].closes,
+      },
+    ],
     areaServed: businessInfo.areaServed.map((area) => ({
       "@type": area.type,
       name: area.name,
