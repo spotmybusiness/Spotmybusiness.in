@@ -139,7 +139,7 @@ export default function ContactPage() {
               </a>
             </div>
             <p className="text-xs text-gray-text/60 leading-relaxed">
-              Available 24/7 – Everyday
+              Mon – Sun: 8:00 AM – 11:00 PM (Online 24/7)
             </p>
           </div>
 
@@ -208,7 +208,7 @@ export default function ContactPage() {
               ))}
             </div>
             <p className="text-[11px] text-gray-text/60 pt-1 leading-relaxed">
-              Available 24 hours every day across all communication channels.
+              Primary hours: 8:00 AM – 11:00 PM daily. Online operating hours &amp; enquiries open 24/7.
             </p>
           </div>
 

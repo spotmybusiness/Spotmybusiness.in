@@ -288,7 +288,10 @@ export default function Contact({
                       Business Hours
                     </span>
                     <p className="text-sm font-semibold text-heading mt-0.5">
-                      Monday – Sunday: Open 24 Hours
+                      Monday – Sunday: 8:00 AM – 11:00 PM
+                    </p>
+                    <p className="text-xs text-gray-text/70 mt-0.5">
+                      Online operating hours: Open 24 hours (24/7)
                     </p>
                   </div>
                 </div>

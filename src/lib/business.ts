@@ -7,13 +7,13 @@ export interface BusinessHoursEntry {
 }
 
 export const businessHours: BusinessHoursEntry[] = [
-  { day: "Monday", schemaDay: "Monday", hours: "Open 24 hours", opens: "00:00", closes: "23:59" },
-  { day: "Tuesday", schemaDay: "Tuesday", hours: "Open 24 hours", opens: "00:00", closes: "23:59" },
-  { day: "Wednesday", schemaDay: "Wednesday", hours: "Open 24 hours", opens: "00:00", closes: "23:59" },
-  { day: "Thursday", schemaDay: "Thursday", hours: "Open 24 hours", opens: "00:00", closes: "23:59" },
-  { day: "Friday", schemaDay: "Friday", hours: "Open 24 hours", opens: "00:00", closes: "23:59" },
-  { day: "Saturday", schemaDay: "Saturday", hours: "Open 24 hours", opens: "00:00", closes: "23:59" },
-  { day: "Sunday", schemaDay: "Sunday", hours: "Open 24 hours", opens: "00:00", closes: "23:59" },
+  { day: "Monday", schemaDay: "Monday", hours: "8:00 AM – 11:00 PM", opens: "08:00", closes: "23:00" },
+  { day: "Tuesday", schemaDay: "Tuesday", hours: "8:00 AM – 11:00 PM", opens: "08:00", closes: "23:00" },
+  { day: "Wednesday", schemaDay: "Wednesday", hours: "8:00 AM – 11:00 PM", opens: "08:00", closes: "23:00" },
+  { day: "Thursday", schemaDay: "Thursday", hours: "8:00 AM – 11:00 PM", opens: "08:00", closes: "23:00" },
+  { day: "Friday", schemaDay: "Friday", hours: "8:00 AM – 11:00 PM", opens: "08:00", closes: "23:00" },
+  { day: "Saturday", schemaDay: "Saturday", hours: "8:00 AM – 11:00 PM", opens: "08:00", closes: "23:00" },
+  { day: "Sunday", schemaDay: "Sunday", hours: "8:00 AM – 11:00 PM", opens: "08:00", closes: "23:00" },
 ];
 
 export const socialLinks = {
@@ -101,7 +101,8 @@ export const businessInfo = {
     "https://x.com/spotmybusinesss",
   ],
   priceRange: "$$",
-  hoursDescription: "Monday to Sunday: Open 24 hours",
+  hoursDescription: "Monday to Sunday: 8:00 AM – 11:00 PM (Online operating hours: Open 24 hours)",
+  onlineHoursDescription: "Online operating hours: Open 24 hours (Monday – Sunday)",
 };
 
 function getFounderSchemas(includeImages = false) {

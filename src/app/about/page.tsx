@@ -241,7 +241,10 @@ export default function AboutPage() {
                   <div>
                     <span className="text-gray-text/60 text-[11px] block">Business Hours</span>
                     <p className="font-medium text-heading">
-                      Mon – Sun: Open 24 Hours
+                      Mon – Sun: 8:00 AM – 11:00 PM
+                    </p>
+                    <p className="text-[11px] text-gray-text/75 mt-0.5">
+                      Online operating hours: Open 24 hours (24/7)
                     </p>
                   </div>
                 </div>

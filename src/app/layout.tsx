@@ -113,6 +113,9 @@ export default function RootLayout({
         {/* LLMs.txt AI Discovery Link */}
         <link rel="describedby" href="/llms.txt" />
 
+        {/* Pinterest Domain Verification */}
+        <meta name="p:domain_verify" content="a4bf8e9b760e77d6bc604e2f55814e80" />
+
         {/* Local Business Structured Data */}
         <script
           type="application/ld+json"

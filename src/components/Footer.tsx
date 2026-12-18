@@ -174,7 +174,7 @@ export default function Footer() {
               <p>Middle Rd, Sen Para, Santoshpur, Kolkata, West Bengal 700075</p>
               <p>Phone: <a href="tel:+919007960333" className="hover:text-light-bronze transition-colors">+91 9007960333</a> / <a href="tel:+918597913452" className="hover:text-light-bronze transition-colors">+91 8597913452</a></p>
               <p>Email: <a href="mailto:smb.spot.my.business@gmail.com" className="hover:text-light-bronze transition-colors">smb.spot.my.business@gmail.com</a></p>
-              <p>Hours: <span className="text-heading font-medium">Mon – Sun: Open 24 Hours</span></p>
+              <p>Hours: <span className="text-heading font-medium">Mon – Sun: 8:00 AM – 11:00 PM</span> <span className="text-gray-text/75">(Online 24/7)</span></p>
               <p><a href="https://wa.me/919007960333" target="_blank" rel="noopener noreferrer" className="hover:text-light-bronze transition-colors">WhatsApp</a></p>
             </div>
           </div>
