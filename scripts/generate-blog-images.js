@@ -2443,6 +2443,200 @@ const gscHighImpressionsCtrFunnelSvg = `
 </svg>
 `;
 
+// 23. Post 11 Hero: Recovering a Suspended Google Account & Linked Business Profile (2026)
+const recoverGoogleAccountGbpSvg = `
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0B0B0B"/>
+  <rect x="20" y="20" width="1160" height="635" rx="16" fill="#141414" stroke="#242424" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="60" y="60" fill="#D4A373" font-size="12" font-weight="700" letter-spacing="3">SPOT MY BUSINESS • ACCOUNT &amp; ASSET RECOVERY PLAYBOOK</text>
+  <text x="60" y="94" fill="#F8F8F8" font-size="24" font-weight="700">Recovering a Suspended Google Account &amp; Linked Business Profile</text>
+  <text x="60" y="120" fill="#CFCFCF" font-size="13.5">Three official 2026 recovery tracks for disabled Gmail/Workspace logins, cascade GBP locks, and lost primary owners</text>
+
+  <!-- 3 Recovery Tracks -->
+  <g transform="translate(60, 148)">
+    <!-- Track 1: Disabled Account -->
+    <rect width="340" height="430" rx="12" fill="#1A1815" stroke="#D4A373" stroke-width="1.5"/>
+    <rect width="340" height="44" rx="12" fill="#231D16"/>
+    <circle cx="24" cy="22" r="5.5" fill="#D4A373"/>
+    <text x="40" y="27" fill="#E7D3B0" font-size="12" font-weight="700">TRACK 01 • DISABLED LOGIN</text>
+
+    <rect x="20" y="62" width="300" height="86" rx="8" fill="#141414" stroke="#2D2D2D"/>
+    <text x="34" y="84" fill="#E7D3B0" font-size="11.5" font-weight="700">Consumer Gmail Account</text>
+    <text x="34" y="103" fill="#CFCFCF" font-size="11">Sign in → read restriction notice →</text>
+    <text x="34" y="119" fill="#CFCFCF" font-size="11">click "Start Appeal" with a working</text>
+    <text x="34" y="135" fill="#CFCFCF" font-size="11">contact email (max 2 official appeals).</text>
+
+    <rect x="20" y="160" width="300" height="68" rx="8" fill="#141414" stroke="#2D2D2D"/>
+    <text x="34" y="182" fill="#E7D3B0" font-size="11.5" font-weight="700">Google Workspace Account</text>
+    <text x="34" y="201" fill="#CFCFCF" font-size="11">Skip consumer forms—domain admin</text>
+    <text x="34" y="217" fill="#CFCFCF" font-size="11">restores user via Google Admin Console.</text>
+
+    <rect x="20" y="240" width="300" height="68" rx="8" fill="#141414" stroke="#2D2D2D"/>
+    <text x="34" y="262" fill="#E7D3B0" font-size="11.5" font-weight="700">Check Service-Level Flags</text>
+    <text x="34" y="281" fill="#CFCFCF" font-size="11">Audit myaccount.google.com/restrictions</text>
+    <text x="34" y="297" fill="#CFCFCF" font-size="11">to spot hidden GBP/Maps bans early.</text>
+
+    <rect x="20" y="324" width="300" height="86" rx="8" fill="#231D16" stroke="#8B5E3C" stroke-width="1"/>
+    <text x="34" y="348" fill="#E7D3B0" font-size="10.5" font-weight="700">SECURITY WARNING</text>
+    <text x="34" y="368" fill="#F8F8F8" font-size="11.5">Never pay 3rd-party "unlock" agents—</text>
+    <text x="34" y="385" fill="#F8F8F8" font-size="11.5">only official Google appeals work.</text>
+
+    <!-- Track 2: Cascade GBP Suspension -->
+    <g transform="translate(370, 0)">
+      <rect width="340" height="430" rx="12" fill="#1E1515" stroke="#EF4444" stroke-width="1.5"/>
+      <rect width="340" height="44" rx="12" fill="#2A1919"/>
+      <circle cx="24" cy="22" r="5.5" fill="#EF4444"/>
+      <text x="40" y="27" fill="#FCA5A5" font-size="12" font-weight="700">TRACK 02 • CASCADE GBP LOCK</text>
+
+      <rect x="20" y="62" width="300" height="74" rx="8" fill="#141414" stroke="#2D2D2D"/>
+      <text x="34" y="84" fill="#FCA5A5" font-size="11.5" font-weight="700">1. Identify the Flagged User</text>
+      <text x="34" y="103" fill="#CFCFCF" font-size="11">One penalized owner or agency email</text>
+      <text x="34" y="119" fill="#CFCFCF" font-size="11">can suspend every linked GBP profile.</text>
+
+      <rect x="20" y="148" width="300" height="74" rx="8" fill="#141414" stroke="#2D2D2D"/>
+      <text x="34" y="170" fill="#FCA5A5" font-size="11.5" font-weight="700">2. Migrate + Wait 7 Days</text>
+      <text x="34" y="189" fill="#CFCFCF" font-size="11">Add a clean Gmail as Primary Owner;</text>
+      <text x="34" y="205" fill="#CFCFCF" font-size="11">wait mandatory 7-day security window.</text>
+
+      <rect x="20" y="234" width="300" height="74" rx="8" fill="#141414" stroke="#2D2D2D"/>
+      <text x="34" y="256" fill="#FCA5A5" font-size="11.5" font-weight="700">3. Detach User, Then Appeal</text>
+      <text x="34" y="275" fill="#CFCFCF" font-size="11">Remove restricted email from People</text>
+      <text x="34" y="291" fill="#CFCFCF" font-size="11">&amp; access before filing GBP appeal.</text>
+
+      <rect x="20" y="324" width="300" height="86" rx="8" fill="#2A1919" stroke="#EF4444" stroke-width="1"/>
+      <text x="34" y="348" fill="#FCA5A5" font-size="10.5" font-weight="700">CRITICAL SEQUENCE</text>
+      <text x="34" y="368" fill="#F8F8F8" font-size="11.5">Appealing while a flagged user stays</text>
+      <text x="34" y="385" fill="#F8F8F8" font-size="11.5">attached causes instant rejections.</text>
+    </g>
+
+    <!-- Track 3: Unrecoverable Owner -->
+    <g transform="translate(740, 0)">
+      <rect width="340" height="430" rx="12" fill="#161D17" stroke="#7B8E77" stroke-width="1.5"/>
+      <rect width="340" height="44" rx="12" fill="#1D2B1F"/>
+      <circle cx="24" cy="22" r="5.5" fill="#7B8E77"/>
+      <text x="40" y="27" fill="#A3C49D" font-size="12" font-weight="700">TRACK 03 • LOST OWNER CLAIM</text>
+
+      <rect x="20" y="62" width="300" height="74" rx="8" fill="#141414" stroke="#2D2D2D"/>
+      <text x="34" y="84" fill="#A3C49D" font-size="11.5" font-weight="700">1. Request Official Access</text>
+      <text x="34" y="103" fill="#CFCFCF" font-size="11">Submit via business.google.com/add</text>
+      <text x="34" y="119" fill="#CFCFCF" font-size="11">(SABs use GBP Support transfer form).</text>
+
+      <rect x="20" y="148" width="300" height="74" rx="8" fill="#141414" stroke="#2D2D2D"/>
+      <text x="34" y="170" fill="#A3C49D" font-size="11.5" font-weight="700">2. Wait 3-Day Owner Window</text>
+      <text x="34" y="189" fill="#CFCFCF" font-size="11">Current owner has 3 days to reply;</text>
+      <text x="34" y="205" fill="#CFCFCF" font-size="11">no reply unlocks verification option.</text>
+
+      <rect x="20" y="234" width="300" height="74" rx="8" fill="#141414" stroke="#2D2D2D"/>
+      <text x="34" y="256" fill="#A3C49D" font-size="11.5" font-weight="700">3. Verify &amp; Respect 7-Day Lock</text>
+      <text x="34" y="275" fill="#CFCFCF" font-size="11">Save confirmation email; new owners</text>
+      <text x="34" y="291" fill="#CFCFCF" font-size="11">gain full admin rights after 7 days.</text>
+
+      <rect x="20" y="324" width="300" height="86" rx="8" fill="#1D2B1F" stroke="#7B8E77" stroke-width="1"/>
+      <text x="34" y="348" fill="#A3C49D" font-size="10.5" font-weight="700">NEVER DO THIS</text>
+      <text x="34" y="368" fill="#F8F8F8" font-size="11.5">Never create a duplicate GBP listing—</text>
+      <text x="34" y="385" fill="#F8F8F8" font-size="11.5">duplicates trigger hard suspensions.</text>
+    </g>
+  </g>
+
+  <!-- Footer -->
+  <text x="600" y="622" fill="#9CA3AF" font-size="11" text-anchor="middle">Aligned with Google Account Recovery &amp; Business Profile Ownership Policies (2026) • Spot My Business</text>
+</svg>
+`;
+
+// 24. Post 11 Inline Visual: 6-Layer Prevention Fortress Against Google Account & GBP Suspensions
+const preventAccountGbpSuspensionSvg = `
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#0B0B0B"/>
+  <rect x="20" y="20" width="1160" height="635" rx="16" fill="#141414" stroke="#242424" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="60" y="60" fill="#D4A373" font-size="12" font-weight="700" letter-spacing="3">SPOT MY BUSINESS • ZERO-DOWNTIME ACCOUNT GOVERNANCE</text>
+  <text x="60" y="94" fill="#F8F8F8" font-size="24" font-weight="700">How to Prevent Google Account &amp; GBP Suspensions (6-Layer Shield)</text>
+  <text x="60" y="120" fill="#CFCFCF" font-size="13.5">Proactive ownership architecture and security hygiene that protect GBP, Search Console, Analytics &amp; Ads</text>
+
+  <!-- Row 1 (Cards 1-3) -->
+  <g transform="translate(60, 152)">
+    <!-- Card 1 -->
+    <rect width="340" height="196" rx="12" fill="#1A1A1A" stroke="#8B5E3C" stroke-width="1.5"/>
+    <rect x="20" y="18" width="96" height="22" rx="11" fill="#8B5E3C" fill-opacity="0.28"/>
+    <text x="68" y="33" fill="#E7D3B0" font-size="10.5" font-weight="700" text-anchor="middle">LAYER 01</text>
+    <text x="20" y="66" fill="#F8F8F8" font-size="15" font-weight="700">Dual-Owner Redundancy</text>
+    <text x="20" y="92" fill="#CFCFCF" font-size="11.5">Keep 1 Primary Owner + 1 Backup Owner</text>
+    <text x="20" y="110" fill="#CFCFCF" font-size="11.5">on a separate clean Google Account for</text>
+    <text x="20" y="128" fill="#CFCFCF" font-size="11.5">GBP and DNS-verified Search Console.</text>
+    <text x="20" y="168" fill="#D4A373" font-size="11" font-weight="600">✓ Eliminates single-Gmail lockouts</text>
+
+    <!-- Card 2 -->
+    <g transform="translate(370, 0)">
+      <rect width="340" height="196" rx="12" fill="#1A1A1A" stroke="#8B5E3C" stroke-width="1.5"/>
+      <rect x="20" y="18" width="96" height="22" rx="11" fill="#8B5E3C" fill-opacity="0.28"/>
+      <text x="68" y="33" fill="#E7D3B0" font-size="10.5" font-weight="700" text-anchor="middle">LAYER 02</text>
+      <text x="20" y="66" fill="#F8F8F8" font-size="15" font-weight="700">Strict Role Separation</text>
+      <text x="20" y="92" fill="#CFCFCF" font-size="11.5">Business owner stays Primary Owner.</text>
+      <text x="20" y="110" fill="#CFCFCF" font-size="11.5">Marketing agencies, freelancers, and</text>
+      <text x="20" y="128" fill="#CFCFCF" font-size="11.5">staff strictly receive Manager access.</text>
+      <text x="20" y="168" fill="#D4A373" font-size="11" font-weight="600">✓ Stops hostile agency lockouts</text>
+    </g>
+
+    <!-- Card 3 -->
+    <g transform="translate(740, 0)">
+      <rect width="340" height="196" rx="12" fill="#1A1A1A" stroke="#8B5E3C" stroke-width="1.5"/>
+      <rect x="20" y="18" width="96" height="22" rx="11" fill="#8B5E3C" fill-opacity="0.28"/>
+      <text x="68" y="33" fill="#E7D3B0" font-size="10.5" font-weight="700" text-anchor="middle">LAYER 03</text>
+      <text x="20" y="66" fill="#F8F8F8" font-size="15" font-weight="700">Isolate Business Gmail</text>
+      <text x="20" y="92" fill="#CFCFCF" font-size="11.5">Never use your GBP Owner Gmail for</text>
+      <text x="20" y="110" fill="#CFCFCF" font-size="11.5">Local Guide reviews, YouTube debates,</text>
+      <text x="20" y="128" fill="#CFCFCF" font-size="11.5">or unverified browser extensions.</text>
+      <text x="20" y="168" fill="#D4A373" font-size="11" font-weight="600">✓ Blocks cross-product penalties</text>
+    </g>
+  </g>
+
+  <!-- Row 2 (Cards 4-6) -->
+  <g transform="translate(60, 376)">
+    <!-- Card 4 -->
+    <rect width="340" height="196" rx="12" fill="#161D17" stroke="#7B8E77" stroke-width="1.5"/>
+    <rect x="20" y="18" width="96" height="22" rx="11" fill="#7B8E77" fill-opacity="0.25"/>
+    <text x="68" y="33" fill="#A3C49D" font-size="10.5" font-weight="700" text-anchor="middle">LAYER 04</text>
+    <text x="20" y="66" fill="#F8F8F8" font-size="15" font-weight="700">2SV, Passkeys &amp; Recovery</text>
+    <text x="20" y="92" fill="#CFCFCF" font-size="11.5">Enable Authenticator/Passkey 2-Step</text>
+    <text x="20" y="110" fill="#CFCFCF" font-size="11.5">Verification, maintain active recovery</text>
+    <text x="20" y="128" fill="#CFCFCF" font-size="11.5">phone + email, and save backup codes.</text>
+    <text x="20" y="168" fill="#A3C49D" font-size="11" font-weight="600">✓ Prevents hijack &amp; spam takeover</text>
+
+    <!-- Card 5 -->
+    <g transform="translate(370, 0)">
+      <rect width="340" height="196" rx="12" fill="#161D17" stroke="#7B8E77" stroke-width="1.5"/>
+      <rect x="20" y="18" width="96" height="22" rx="11" fill="#7B8E77" fill-opacity="0.25"/>
+      <text x="68" y="33" fill="#A3C49D" font-size="10.5" font-weight="700" text-anchor="middle">LAYER 05</text>
+      <text x="20" y="66" fill="#F8F8F8" font-size="15" font-weight="700">Zero Spam or Bulk Bots</text>
+      <text x="20" y="92" fill="#CFCFCF" font-size="11.5">Avoid cold-email spam blasts from your</text>
+      <text x="20" y="110" fill="#CFCFCF" font-size="11.5">owner Gmail, shady GBP auto-posters,</text>
+      <text x="20" y="128" fill="#CFCFCF" font-size="11.5">or shared password logins across IPs.</text>
+      <text x="20" y="168" fill="#A3C49D" font-size="11" font-weight="600">✓ Keeps account trust score clean</text>
+    </g>
+
+    <!-- Card 6 -->
+    <g transform="translate(740, 0)">
+      <rect width="340" height="196" rx="12" fill="#161D17" stroke="#7B8E77" stroke-width="1.5"/>
+      <rect x="20" y="18" width="96" height="22" rx="11" fill="#7B8E77" fill-opacity="0.25"/>
+      <text x="68" y="33" fill="#A3C49D" font-size="10.5" font-weight="700" text-anchor="middle">LAYER 06</text>
+      <text x="20" y="66" fill="#F8F8F8" font-size="15" font-weight="700">90-Day Access Audits</text>
+      <text x="20" y="92" fill="#CFCFCF" font-size="11.5">Audit GBP People &amp; access, Search</text>
+      <text x="20" y="110" fill="#CFCFCF" font-size="11.5">Console, and Ads every quarter; revoke</text>
+      <text x="20" y="128" fill="#CFCFCF" font-size="11.5">departed staff &amp; ex-vendors promptly.</text>
+      <text x="20" y="168" fill="#A3C49D" font-size="11" font-weight="600">✓ Prevents orphaned cascade risk</text>
+    </g>
+  </g>
+
+  <!-- Footer -->
+  <text x="600" y="622" fill="#9CA3AF" font-size="11" text-anchor="middle">Spot My Business • Google Business Profile &amp; Digital Asset Governance (/services/google-business-profile-optimization)</text>
+</svg>
+`;
+
 async function generate() {
   const file1 = path.join(outputDir, 'gbp-website-alignment-kolkata.webp');
   const file2 = path.join(outputDir, 'google-maps-call-growth-kolkata.webp');
@@ -2466,6 +2660,8 @@ async function generate() {
   const file20 = path.join(outputDir, 'review-signals-maps-gemini-ai-2026.webp');
   const file21 = path.join(outputDir, 'gsc-page-indexing-diagnostic-matrix-2026.webp');
   const file22 = path.join(outputDir, 'gsc-high-impressions-low-ctr-funnel-2026.webp');
+  const file23 = path.join(outputDir, 'recover-suspended-google-account-gbp-2026.webp');
+  const file24 = path.join(outputDir, 'prevent-google-account-gbp-suspension-fortress.webp');
 
   console.log('Rendering gbp-website-alignment-kolkata.webp...');
   await sharp(Buffer.from(gbpSvg))
@@ -2598,6 +2794,18 @@ async function generate() {
     .webp({ quality: 52, effort: 6 })
     .toFile(file22);
   console.log('Saved:', file22);
+
+  console.log('Rendering recover-suspended-google-account-gbp-2026.webp...');
+  await sharp(Buffer.from(recoverGoogleAccountGbpSvg))
+    .webp({ quality: 52, effort: 6 })
+    .toFile(file23);
+  console.log('Saved:', file23);
+
+  console.log('Rendering prevent-google-account-gbp-suspension-fortress.webp...');
+  await sharp(Buffer.from(preventAccountGbpSuspensionSvg))
+    .webp({ quality: 52, effort: 6 })
+    .toFile(file24);
+  console.log('Saved:', file24);
 }
 
 generate().catch(err => {

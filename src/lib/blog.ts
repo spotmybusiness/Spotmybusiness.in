@@ -28,6 +28,51 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "recover-suspended-google-account-gbp-access",
+    title:
+      "How to Recover a Suspended Google Account & Protect Your Google Business Profile Ownership (2026 Guide)",
+    metaTitle: "Recover a Suspended Google Account & GBP Access [2026]",
+    metaDescription:
+      "Disabled Gmail or Google Account locking your Business Profile or Search Console? Follow official 2026 recovery steps, 3/7-day ownership rules & prevention.",
+    category: "Google Business Profile",
+    targetPillar: "Google Business Profile Optimization & Account Governance",
+    targetServiceUrl: "/services/google-business-profile-optimization",
+    publishDate: "2026-12-18",
+    modifiedDate: "2026-12-18",
+    readTime: "13 min read",
+    status: "published",
+    keywords: [
+      "recover suspended google account business profile",
+      "disabled gmail account appeal google support",
+      "google business profile cascade suspension restricted user",
+      "how to prevent google account suspension india",
+      "gbp request ownership 3 day 7 day rule",
+    ],
+    relatedSlugs: [
+      "fix-suspended-google-business-profile-india",
+      "google-review-management-response-workflow",
+      "google-search-console-audit-ctr-indexation",
+    ],
+    author: {
+      name: "Sagnik Bhaskar",
+      role: "Co-Founder & Web Engineering Lead",
+      qualification: "Kalyani Government Engineering College",
+      linkedin: "https://www.linkedin.com/in/sagnik-bhaskar-2b42b93a6",
+    },
+    excerpt:
+      "When a business owner's Gmail or Workspace account gets disabled or restricted, Google Business Profile, Search Console, and Maps access can lock up overnight. Follow all three official recovery tracks (max 2 consumer appeals, 7-day cascade detachment, and 3-day ownership claims) plus our 6-layer prevention shield.",
+    heroImage: "/images/blog/recover-suspended-google-account-gbp-2026.webp",
+    heroImageAlt:
+      "Three Official 2026 Recovery Tracks for a Suspended Google Account and Linked Google Business Profile",
+    secondaryImages: ["/images/blog/prevent-google-account-gbp-suspension-fortress.webp"],
+    featured: true,
+    keyHighlights: [
+      "Official disabled Gmail (max 2 appeals) vs. Workspace Admin Console recovery steps",
+      "Untangling cascade GBP suspensions via myaccount.google.com/restrictions & 7-day rule",
+      "6-layer prevention fortress: dual owners, role separation, 2SV & 90-day access audits",
+    ],
+  },
+  {
     slug: "google-search-console-audit-ctr-indexation",
     title:
       "Google Search Console Audit Guide: Fixing Indexing Gaps & Turning High Impressions Into Calls",

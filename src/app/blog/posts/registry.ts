@@ -1,5 +1,6 @@
 import type { ComponentType } from "react";
 import type { BlogPost } from "@/lib/blog";
+import RecoverSuspendedGoogleAccountGbpAccessPost from "@/app/blog/posts/RecoverSuspendedGoogleAccountGbpAccessPost";
 import GoogleSearchConsoleAuditCtrIndexationPost from "@/app/blog/posts/GoogleSearchConsoleAuditCtrIndexationPost";
 import GoogleReviewManagementResponseWorkflowPost from "@/app/blog/posts/GoogleReviewManagementResponseWorkflowPost";
 import CoreWebVitalsBusinessGuidePost from "@/app/blog/posts/CoreWebVitalsBusinessGuidePost";
@@ -13,6 +14,8 @@ import GbpOptimizationChecklistPost from "@/app/blog/posts/GbpOptimizationCheckl
 import KolkataGbpNoCallsPost from "@/app/blog/posts/KolkataGbpNoCallsPost";
 
 export const blogPostRegistry: Record<string, ComponentType<{ post: BlogPost }>> = {
+  "recover-suspended-google-account-gbp-access":
+    RecoverSuspendedGoogleAccountGbpAccessPost,
   "google-search-console-audit-ctr-indexation":
     GoogleSearchConsoleAuditCtrIndexationPost,
   "google-review-management-response-workflow":
