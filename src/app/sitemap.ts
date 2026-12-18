@@ -43,6 +43,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       `${baseUrl}/images/team/sagnik.webp`,
     ],
     "/case-studies": [
+      `${baseUrl}/images/portfolio/jadavpur-vidyapith-preview.webp`,
       `${baseUrl}/images/portfolio/smb-preview.webp`,
       `${baseUrl}/images/portfolio/bharat-relocators-preview.webp`,
       `${baseUrl}/images/portfolio/science-squad-preview.webp`,

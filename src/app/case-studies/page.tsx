@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Award, Globe, MapPin } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Client Portfolio & Case Studies | Spot My Business",
@@ -41,9 +41,32 @@ interface PortfolioItem {
   linkText?: string;
   linkAriaLabel?: string;
   previewImage?: string;
+  featured?: boolean;
+  badge?: string;
+  locationNote?: string;
 }
 
 const gbpClients: PortfolioItem[] = [
+  {
+    id: "gbp-jadavpur-vidyapith",
+    name: "Jadavpur Vidyapith",
+    initials: "JV",
+    logo: "/images/portfolio/logos/jadavpur-vidyapith-logo.webp",
+    sector: "Heritage Educational Institution • Estd. 1957",
+    featured: true,
+    badge: "Flagship Spotlight",
+    locationNote: "188, Raja Subodh Chandra Mallick Rd, Jadavpur, Kolkata 700032",
+    destination: "https://share.google/cAT8jgf3Sby0I7FGm",
+    linkText: "Google Profile",
+    linkAriaLabel: "View Jadavpur Vidyapith Google Business Profile",
+    desc: "Flagship Google Business Profile governance for one of Kolkata's most respected Govt.-sponsored co-ed higher secondary institutions (estd. 1957, NCE Bengal tradition)—keeping campus map coordinates, institutional identity, office hours, and parent-student discovery accurate across Google Search and Maps.",
+    highlights: [
+      "Verified Campus Pin & Jadavpur Location Accuracy",
+      "Institutional Category & WBBSE / WBCHSE Alignment",
+      "Unified Website-to-GBP Entity & Contact Symmetry",
+      "Clear Parent, Student & Alumni Discovery Pathways",
+    ],
+  },
   {
     id: "gbp-smb",
     name: "Spot My Business",
@@ -142,22 +165,6 @@ const gbpClients: PortfolioItem[] = [
     ],
   },
   {
-    id: "gbp-jadavpur-vidyapith",
-    name: "Jadavpur Vidyapith",
-    initials: "JV",
-    logo: "/images/portfolio/logos/jadavpur-vidyapith-logo.webp",
-    sector: "Educational Institution",
-    destination: "https://share.google/cAT8jgf3Sby0I7FGm",
-    linkText: "Google Profile",
-    linkAriaLabel: "View Jadavpur Vidyapith Google Business Profile",
-    desc: "Google Business Profile management for one of South Kolkata's historic higher secondary schools (est. 1957), keeping campus location pins, institutional details, and parent-student discovery accurate.",
-    highlights: [
-      "Campus Pin & Location Accuracy",
-      "Institutional Category Alignment",
-      "Verified Information & Discovery",
-    ],
-  },
-  {
     id: "gbp-haiwaan-music",
     name: "Haiwaan Music",
     initials: "HM",
@@ -176,6 +183,29 @@ const gbpClients: PortfolioItem[] = [
 ];
 
 const webDesignClients: PortfolioItem[] = [
+  {
+    id: "web-jadavpur-vidyapith",
+    name: "Jadavpur Vidyapith",
+    initials: "JV",
+    logo: "/images/portfolio/logos/jadavpur-vidyapith-logo.webp",
+    sector: "Heritage Institutional Platform & Official Portal",
+    featured: true,
+    badge: "Flagship Showcase • Estd. 1957",
+    locationNote: "Govt.-Sponsored Co-Ed H.S. School • Bengali & English Medium",
+    destination: "https://jadavpur-vidyapith-web-smb-1gie.vercel.app/",
+    previewImage: "/images/portfolio/jadavpur-vidyapith-preview.webp",
+    linkText: "Explore Live Website",
+    linkAriaLabel: "Visit Jadavpur Vidyapith live institutional website",
+    desc: "A flagship bilingual (English & বাংলা) digital campus and official institutional portal engineered for our alma mater—uniting 1957 heritage storytelling, live circulars and tenders, state merit rankers, Banglar Shiksha online classes, a 51-member faculty directory, and WCAG 2.1 AA accessibility controls in one cohesive web platform.",
+    highlights: [
+      "Bilingual EN / বাংলা Localization & WCAG 2.1 AA Accessibility Suite",
+      "Official Institutional Portal: Live Notices, Class Filters & Tenders",
+      "Interactive Campus Tour, 51-Member Faculty Directory & 59-Photo Archive",
+      "State Merit Rankers Showcase & Banglar Shiksha Online Classes Hub",
+      "WBBSE / WBCHSE Admissions Guide & Downloadable .ics Academic Calendar",
+      "Alumni Registration, Membership Records & Embedded Jadavpur Campus Map",
+    ],
+  },
   {
     id: "web-smb",
     name: "Spot My Business",
@@ -299,7 +329,254 @@ const gscClients: PortfolioItem[] = [
   },
 ];
 
+function FlagshipPortfolioCard({ item }: { item: PortfolioItem }) {
+  const hasPreview = Boolean(item.previewImage);
+  const destinationHost = item.destination
+    ? new URL(item.destination).hostname.replace(/^www\./, "")
+    : "";
+
+  return (
+    <article className="@container group relative md:col-span-2 lg:col-span-3 overflow-hidden rounded-3xl border border-bronze/60 bg-gradient-to-br from-secondary-bg via-secondary-bg/95 to-primary-bg p-6 md:p-8 lg:p-10 shadow-xl shadow-bronze/10 transition-all duration-300 has-[a.card-link:hover]:border-light-bronze has-[a.card-link:hover]:shadow-2xl has-[a.card-link:hover]:shadow-bronze/15 has-[a.card-link:focus-visible]:ring-2 has-[a.card-link:focus-visible]:ring-light-bronze">
+      {/* Subtle Top Luxury Accent Sheen & Ambient Glow */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-light-bronze to-transparent opacity-90"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-bronze/15 blur-3xl transition-opacity duration-500 group-hover:opacity-100"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -bottom-24 -left-24 h-64 w-64 rounded-full bg-light-bronze/10 blur-3xl"
+      />
+
+      {hasPreview ? (
+        /* Flagship Website Layout: 2-Column Editorial Spotlight */
+        <div className="grid grid-cols-1 gap-8 @4xl:grid-cols-12 @4xl:items-center">
+          {/* Left: Museum-Grade Browser Frame Preview */}
+          <div className="@4xl:col-span-7">
+            <div className="overflow-hidden rounded-2xl border border-bronze/40 bg-primary-bg shadow-2xl shadow-black/25 transition-all duration-300 group-hover:border-light-bronze/70">
+              {/* Browser Header Bar */}
+              <div className="flex items-center justify-between border-b border-border-color/70 bg-secondary-bg px-4 py-2.5">
+                <div className="flex items-center gap-1.5" aria-hidden="true">
+                  <span className="h-2.5 w-2.5 rounded-full bg-bronze/50" />
+                  <span className="h-2.5 w-2.5 rounded-full bg-light-bronze/50" />
+                  <span className="h-2.5 w-2.5 rounded-full bg-emerald-500/60" />
+                </div>
+                <div className="flex items-center gap-2 rounded-full border border-border-color/70 bg-primary-bg px-3 py-1 text-[11px] font-mono text-gray-text">
+                  <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true" />
+                  <span className="truncate max-w-[200px] sm:max-w-[300px]">
+                    {destinationHost}
+                  </span>
+                </div>
+                <Globe className="h-3.5 w-3.5 text-light-bronze/70" aria-hidden="true" />
+              </div>
+
+              {/* High-Priority Hero Viewport */}
+              <div className="relative aspect-[16/10] w-full overflow-hidden bg-primary-bg">
+                <Image
+                  src={item.previewImage!}
+                  alt={`${item.name} official institutional website preview`}
+                  width={1280}
+                  height={800}
+                  priority
+                  fetchPriority="high"
+                  sizes="(max-width: 1024px) 100vw, 720px"
+                  className="h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.03]"
+                />
+              </div>
+            </div>
+          </div>
+
+          {/* Right: Institutional Identity, Overview & 6 Deliverables */}
+          <div className="flex flex-col justify-between @4xl:col-span-5">
+            <div>
+              <div className="flex flex-wrap items-center gap-3">
+                <div className="flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-full border-2 border-light-bronze/60 bg-white p-0.5 shadow-md">
+                  <Image
+                    src={item.logo}
+                    alt={`${item.name} official emblem`}
+                    width={56}
+                    height={56}
+                    className="h-full w-full rounded-full object-contain"
+                  />
+                </div>
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="inline-flex items-center gap-1.5 rounded-full border border-light-bronze/50 bg-bronze/15 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.18em] text-light-bronze">
+                    <Award className="h-3.5 w-3.5" aria-hidden="true" />
+                    {item.badge || "Flagship Spotlight"}
+                  </span>
+                </div>
+              </div>
+
+              <div className="mt-5">
+                <span className="text-xs font-semibold uppercase tracking-[0.16em] text-light-bronze">
+                  {item.sector}
+                </span>
+                <h3 className="mt-1.5 font-heading text-2xl font-bold text-heading md:text-3xl">
+                  {item.destination ? (
+                    <a
+                      href={item.destination}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${item.linkAriaLabel || `Visit ${item.name}`} (opens in new tab)`}
+                      className="card-link after:absolute after:inset-0 focus-visible:outline-none"
+                    >
+                      {item.name}
+                    </a>
+                  ) : (
+                    item.name
+                  )}
+                </h3>
+                {item.locationNote && (
+                  <p className="mt-1.5 text-xs font-medium text-gray-text/90">
+                    {item.locationNote}
+                  </p>
+                )}
+              </div>
+
+              <p className="mt-4 text-sm leading-relaxed text-gray-text">
+                {item.desc}
+              </p>
+
+              <div className="mt-5 border-t border-border-color/70 pt-4">
+                <span className="block text-[10px] font-bold uppercase tracking-[0.2em] text-light-bronze">
+                  Key Focus &amp; Engineering Deliverables
+                </span>
+                <ul className="mt-3 space-y-2">
+                  {item.highlights.map((feature, idx) => (
+                    <li
+                      key={idx}
+                      className="flex items-start gap-2.5 text-xs leading-relaxed text-gray-text"
+                    >
+                      <span
+                        aria-hidden="true"
+                        className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-light-bronze"
+                      />
+                      <span>{feature}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+
+            {item.destination && (
+              <div className="mt-6 flex items-center justify-between gap-4 border-t border-border-color/60 pt-5">
+                <span className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-bronze to-light-bronze px-5 py-2.5 text-xs font-heading font-bold uppercase tracking-[0.16em] text-white shadow-md shadow-bronze/20 transition-all duration-300 group-hover:shadow-lg group-hover:shadow-bronze/30">
+                  <span>{item.linkText || "Explore Live Website"}</span>
+                  <ArrowUpRight
+                    size={14}
+                    className="transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                    aria-hidden="true"
+                  />
+                </span>
+                <span className="hidden sm:inline-block font-mono text-[11px] text-gray-text/80">
+                  {destinationHost}
+                </span>
+              </div>
+            )}
+          </div>
+        </div>
+      ) : (
+        /* Flagship GBP Layout: Full-Width Prestige Banner */
+        <div className="grid grid-cols-1 gap-8 @4xl:grid-cols-12 @4xl:items-center">
+          <div className="@4xl:col-span-7 space-y-4">
+            <div className="flex flex-wrap items-center gap-4">
+              <div className="flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-full border-2 border-light-bronze/70 bg-white p-0.5 shadow-md transition-transform duration-300 group-hover:scale-105">
+                <Image
+                  src={item.logo}
+                  alt={`${item.name} official emblem`}
+                  width={64}
+                  height={64}
+                  className="h-full w-full rounded-full object-contain"
+                />
+              </div>
+              <div className="space-y-1">
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-light-bronze/50 bg-bronze/15 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.18em] text-light-bronze">
+                  <Award className="h-3.5 w-3.5" aria-hidden="true" />
+                  {item.badge || "Flagship Spotlight"}
+                </span>
+                <p className="text-xs font-semibold uppercase tracking-[0.15em] text-light-bronze">
+                  {item.sector}
+                </p>
+              </div>
+            </div>
+
+            <div>
+              <h3 className="font-heading text-2xl font-bold text-heading md:text-3xl">
+                {item.destination ? (
+                  <a
+                    href={item.destination}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${item.linkAriaLabel || `Visit ${item.name}`} (opens in new tab)`}
+                    className="card-link after:absolute after:inset-0 focus-visible:outline-none"
+                  >
+                    {item.name}
+                  </a>
+                ) : (
+                  item.name
+                )}
+              </h3>
+              {item.locationNote && (
+                <p className="mt-1.5 inline-flex items-center gap-1.5 text-xs text-gray-text/90">
+                  <MapPin className="h-3.5 w-3.5 shrink-0 text-light-bronze" aria-hidden="true" />
+                  <span>{item.locationNote}</span>
+                </p>
+              )}
+            </div>
+
+            <p className="text-sm leading-relaxed text-gray-text md:text-base">
+              {item.desc}
+            </p>
+          </div>
+
+          <div className="flex flex-col justify-between gap-5 rounded-2xl border border-border-color/80 bg-primary-bg/75 p-5 md:p-6 @4xl:col-span-5">
+            <div>
+              <span className="block text-[10px] font-bold uppercase tracking-[0.2em] text-light-bronze">
+                Key Focus &amp; Deliverables
+              </span>
+              <ul className="mt-3 space-y-2.5">
+                {item.highlights.map((feature, idx) => (
+                  <li
+                    key={idx}
+                    className="flex items-start gap-2.5 text-xs md:text-sm text-gray-text"
+                  >
+                    <span
+                      aria-hidden="true"
+                      className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-light-bronze"
+                    />
+                    <span>{feature}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            {item.destination && (
+              <div className="border-t border-border-color/60 pt-4">
+                <span className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-bronze to-light-bronze px-5 py-2.5 text-xs font-heading font-bold uppercase tracking-[0.16em] text-white shadow-md shadow-bronze/20 transition-all duration-300 group-hover:shadow-lg group-hover:shadow-bronze/30">
+                  <span>{item.linkText || "Google Profile"}</span>
+                  <ArrowUpRight
+                    size={14}
+                    className="transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                    aria-hidden="true"
+                  />
+                </span>
+              </div>
+            )}
+          </div>
+        </div>
+      )}
+    </article>
+  );
+}
+
 function PortfolioCard({ item }: { item: PortfolioItem }) {
+  if (item.featured) {
+    return <FlagshipPortfolioCard item={item} />;
+  }
+
   const content = (
     <div className="relative z-10 flex h-full flex-col justify-between">
       <div>
@@ -364,6 +641,7 @@ function PortfolioCard({ item }: { item: PortfolioItem }) {
                 alt={`${item.name} website front page preview`}
                 width={640}
                 height={400}
+                loading="lazy"
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
               />
