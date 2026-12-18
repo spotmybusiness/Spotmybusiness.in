@@ -36,13 +36,13 @@ export const foundersData: Founder[] = [
   },
   {
     name: "Srijan Seal",
-    role: "Co-Founder",
+    role: "Founder & CEO",
     phone: "+91-9007960333",
     email: "srijanseal.in@gmail.com",
     linkedin: "https://www.linkedin.com/in/srijan-seal-2055b43a5",
     qualification: "JADAVPUR UNIVERSITY",
     initials: "SS",
-    image: "/images/team/srijan.webp",
+    image: "/images/srijan-seal-ceo-spot-my-business-jadavpur-university.webp",
     bio: "Focuses on search architecture, technical performance, and digital foundation systems.",
   },  
   {
@@ -93,15 +93,21 @@ function FounderCard({ founder, index }: { founder: Founder; index: number }) {
       {/* =======================================================
           PORTRAIT FRAME (Top Area with Smooth Feathered Blend)
           ======================================================= */}
-      <div className="relative w-full h-72 sm:h-80 overflow-hidden bg-[#0F0F0F]">
+      <figure className="relative w-full h-72 sm:h-80 overflow-hidden bg-[#0F0F0F]">
         
         {founder.image && !bgError ? (
           <Image
             src={founder.image}
-            alt={`${founder.name} — ${founder.role}`}
-            fill
+            alt={
+              founder.name === "Srijan Seal"
+                ? "Srijan Seal, Jadavpur University student and CEO of Spot My Business"
+                : `${founder.name} — ${founder.role} at Spot My Business, Kolkata`
+            }
+            width={600}
+            height={600}
+            priority={founder.name === "Srijan Seal"}
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 400px"
-            className="object-cover object-top filter brightness-[0.88] contrast-[1.05] saturate-[0.9] group-hover:scale-105 group-hover:brightness-100 group-hover:saturate-100 transition-all duration-700 ease-out"
+            className="h-full w-full object-cover object-top filter brightness-[0.88] contrast-[1.05] saturate-[0.9] group-hover:scale-105 group-hover:brightness-100 group-hover:saturate-100 transition-all duration-700 ease-out"
             onError={() => setBgError(true)}
           />
         ) : (
@@ -112,6 +118,12 @@ function FounderCard({ founder, index }: { founder: Founder; index: number }) {
             </div>
           </div>
         )}
+
+        <figcaption className="sr-only">
+          {founder.name === "Srijan Seal"
+            ? "Srijan Seal — CEO, Spot My Business | Jadavpur University"
+            : `${founder.name} — ${founder.role}, Spot My Business | ${founder.qualification}`}
+        </figcaption>
 
         {/* Multi-layered Feather Gradient: Smoothly transitions photo into card background */}
         <div className="absolute inset-0 bg-gradient-to-t from-secondary-bg via-secondary-bg/50 via-30% to-transparent pointer-events-none" />
@@ -129,7 +141,7 @@ function FounderCard({ founder, index }: { founder: Founder; index: number }) {
             0{index + 1}
           </span>
         </div>
-      </div>
+      </figure>
 
       {/* =======================================================
           CARD BODY CONTENT
@@ -316,7 +328,7 @@ export default function TeamShowcase() {
           </div>
 
           {/* Cinematic Gallery Frame with Connected Caption */}
-          <div className="group relative rounded-2xl md:rounded-3xl overflow-hidden border border-border-color bg-secondary-bg shadow-2xl transition-all duration-500 hover:border-bronze/40">
+          <figure className="group relative rounded-2xl md:rounded-3xl overflow-hidden border border-border-color bg-secondary-bg shadow-2xl transition-all duration-500 hover:border-bronze/40">
             
             {/* Top Accent Line on Hover */}
             <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-light-bronze/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-20" />
@@ -357,7 +369,7 @@ export default function TeamShowcase() {
             </div>
 
             {/* Clean Connected Caption Bar (Never Overlaps Faces) */}
-            <div className="p-6 sm:p-7 md:p-8 bg-secondary-bg border-t border-border-color/60 flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <figcaption className="p-6 sm:p-7 md:p-8 bg-secondary-bg border-t border-border-color/60 flex flex-col md:flex-row md:items-center justify-between gap-4">
               <div className="space-y-1">
                 <span className="text-[10px] sm:text-[11px] tracking-[0.25em] uppercase text-light-bronze font-bold block">
                   Founding Partners
@@ -374,9 +386,9 @@ export default function TeamShowcase() {
                 <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
                 <span>Kolkata, India • Remote Delivery</span>
               </div>
-            </div>
+            </figcaption>
 
-          </div>
+          </figure>
         </div>
 
         {/* =======================================================

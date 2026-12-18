@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useMemo } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowUpRight,
@@ -164,10 +165,14 @@ export default function BlogDirectoryClient({
                 aria-label={featuredPost.title}
                 className="relative block aspect-video w-full overflow-hidden bg-primary-bg lg:col-span-6 lg:aspect-auto"
               >
-                <div
-                  aria-hidden="true"
-                  style={{ backgroundImage: `url(${featuredPost.heroImage})` }}
-                  className="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
+                <Image
+                  src={featuredPost.heroImage}
+                  alt={featuredPost.heroImageAlt}
+                  width={1200}
+                  height={675}
+                  priority
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  className="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
                 />
                 <div className="absolute top-4 left-4 flex flex-wrap items-center gap-2">
                   <span className="rounded-full bg-primary-bg/90 backdrop-blur-md px-3.5 py-1 border border-border-color/80 text-[11px] font-semibold uppercase tracking-wider text-light-bronze">
@@ -267,10 +272,13 @@ export default function BlogDirectoryClient({
                     aria-label={post.title}
                     className="relative block aspect-video w-full overflow-hidden bg-primary-bg"
                   >
-                    <div
-                      aria-hidden="true"
-                      style={{ backgroundImage: `url(${post.heroImage})` }}
-                      className="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
+                    <Image
+                      src={post.heroImage}
+                      alt={post.heroImageAlt}
+                      width={1200}
+                      height={675}
+                      sizes="(max-width: 768px) 100vw, 50vw"
+                      className="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
                     />
                     <div className="absolute top-3 left-3">
                       <span className="rounded-full bg-primary-bg/90 backdrop-blur-md px-3 py-1 border border-border-color/80 text-[10px] font-semibold uppercase tracking-wider text-light-bronze">

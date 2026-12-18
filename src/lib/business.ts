@@ -45,11 +45,11 @@ export const foundersData: FounderEntity[] = [
   },
   {
     name: "Srijan Seal",
-    jobTitle: "Co-Founder",
+    jobTitle: "Founder & CEO",
     alumniOf: "Jadavpur University",
     email: "srijanseal.in@gmail.com",
     telephone: "+91-9007960333",
-    image: "https://www.spotmybusiness.in/images/team/srijan.webp",
+    image: "https://www.spotmybusiness.in/images/srijan-seal-ceo-spot-my-business-jadavpur-university.webp",
     sameAs: "https://www.linkedin.com/in/srijan-seal-2055b43a5",
   },
   {
@@ -108,29 +108,29 @@ export const businessInfo = {
 };
 
 function getFounderSchemas(includeImages = false) {
-  return foundersData.map((f) => ({
-    "@type": "Person",
-    name: f.name,
-    jobTitle: f.jobTitle,
-    ...(includeImages
-      ? {
-          image: {
-            "@type": "ImageObject",
-            url: f.image,
-            caption: `${f.name} — ${f.jobTitle} at Spot My Business`,
-          },
-        }
-      : {}),
-    url: `${businessInfo.url}/about#team`,
-    alumniOf: {
-      "@type": "CollegeOrUniversity",
-      name: f.alumniOf,
-    },
-    worksFor: {
-      "@id": `${businessInfo.url}/#organization`,
-    },
-    sameAs: [f.sameAs],
-  }));
+  return foundersData.map((f) => {
+    const isCeo = f.name === "Srijan Seal";
+    return {
+      "@type": "Person",
+      name: f.name,
+      jobTitle: f.jobTitle,
+      ...(includeImages || isCeo ? { image: f.image } : {}),
+      url: isCeo ? `${businessInfo.url}/about` : `${businessInfo.url}/about#team`,
+      alumniOf: {
+        "@type": "CollegeOrUniversity",
+        name: f.alumniOf,
+      },
+      worksFor: {
+        "@type": "Organization",
+        "@id": `${businessInfo.url}/#organization`,
+        name: businessInfo.name,
+        url: `${businessInfo.url}/`,
+      },
+      sameAs: isCeo
+        ? [f.sameAs, ...businessInfo.sameAs]
+        : [f.sameAs],
+    };
+  });
 }
 
 export function getFounderSchemasWithImages() {
@@ -154,7 +154,13 @@ export function getLocalBusinessSchema() {
     description: businessInfo.description,
     url: `${businessInfo.url}/`,
     logo: businessInfo.logo,
-    image: businessInfo.image,
+    image: [
+      "https://www.spotmybusiness.in/images/srijan-seal-ceo-spot-my-business-jadavpur-university.webp",
+      businessInfo.logo,
+      businessInfo.image,
+      "https://www.spotmybusiness.in/images/team/smb-founders.webp",
+      "https://www.spotmybusiness.in/images/portfolio/smb-preview.webp",
+    ],
     hasMap: businessInfo.hasMap,
     telephone: businessInfo.telephones,
     email: businessInfo.email,

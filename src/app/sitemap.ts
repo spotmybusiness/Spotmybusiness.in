@@ -35,11 +35,29 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "": [
       `${baseUrl}/images/og-default.webp`,
       `${baseUrl}/assets/logo.png`,
+      `${baseUrl}/images/srijan-seal-ceo-spot-my-business-jadavpur-university.webp`,
+    ],
+    "/services/ai-search-optimization": [
+      `${baseUrl}/images/blog/geo-vs-aeo-vs-seo-architecture-2026.webp`,
+    ],
+    "/services/google-business-profile-optimization": [
+      `${baseUrl}/images/blog/gbp-optimization-9-step-checklist.webp`,
+      `${baseUrl}/images/blog/science-squad-gbp-comparison.webp`,
+    ],
+    "/services/google-maps-seo": [
+      `${baseUrl}/images/blog/google-maps-seo-storefront-vs-sab.webp`,
+    ],
+    "/services/local-seo": [
+      `${baseUrl}/images/blog/local-seo-5-step-strategy-india.webp`,
+    ],
+    "/services/website-development": [
+      `${baseUrl}/images/portfolio/bharat-relocators-preview.webp`,
+      `${baseUrl}/images/portfolio/science-squad-preview.webp`,
     ],
     "/about": [
+      `${baseUrl}/images/srijan-seal-ceo-spot-my-business-jadavpur-university.webp`,
       `${baseUrl}/images/team/smb-founders.webp`,
       `${baseUrl}/images/team/swapnonil.webp`,
-      `${baseUrl}/images/team/srijan.webp`,
       `${baseUrl}/images/team/sagnik.webp`,
     ],
     "/case-studies": [
