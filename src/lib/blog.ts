@@ -28,6 +28,51 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "recover-removed-lost-permanently-closed-gbp",
+    title:
+      "Why Was My Google Business Profile Removed, Lost, or Marked 'Permanently Closed'? (2026 Fix Guide)",
+    metaTitle: "GBP Removed, Lost, or 'Permanently Closed'? 2026 Fix Guide",
+    metaDescription:
+      "Google Business Profile removed, lost from your dashboard, or wrongly marked 'Permanently Closed'? Follow 2026 triage, Profile ID recovery & reopen fixes.",
+    category: "Google Business Profile",
+    targetPillar: "Google Business Profile Recovery & Edit Defence",
+    targetServiceUrl: "/services/google-business-profile-optimization",
+    publishDate: "2026-12-22",
+    modifiedDate: "2026-12-22",
+    readTime: "12 min read",
+    status: "published",
+    keywords: [
+      "why was my google business profile removed",
+      "why did google permanently close my business",
+      "how to recover a lost google business profile",
+      "reopen permanently closed google business profile reverts",
+      "find vanished google business profile id from email",
+    ],
+    relatedSlugs: [
+      "recover-suspended-google-account-gbp-access",
+      "fix-suspended-google-business-profile-india",
+      "google-business-profile-optimization-checklist",
+    ],
+    author: {
+      name: "Swapnonil Nath",
+      role: "Co-Founder & Local Growth Lead",
+      qualification: "Indian Institute of Technology Kharagpur",
+      linkedin: "https://www.linkedin.com/in/swapnonil-nath-gmb-expert/",
+    },
+    excerpt:
+      "Did your Google Business Profile vanish from your dashboard, disappear off Maps, or suddenly show 'Permanently Closed' while you are open? Run our 30-second 2×2 diagnostic check, extract a hidden Business Profile ID from past Google emails, stop automated closed reverts, and reclaim ownership without creating a risky duplicate listing.",
+    heroImage: "/images/blog/gbp-removed-lost-permanently-closed-triage-2026.webp",
+    heroImageAlt:
+      "2x2 Diagnostic Quadrant Matrix Separating Removed, Lost, Suspended, and Wrongly Permanently Closed Google Business Profiles in 2026",
+    secondaryImages: ["/images/blog/gbp-reopen-closed-profile-and-id-recovery-2026.webp"],
+    featured: true,
+    keyHighlights: [
+      "2×2 Dashboard vs. Incognito Maps check to diagnose Q1–Q4 disappearances before editing",
+      "4-step anti-revert reopen workflow for wrongly 'Permanently Closed' Indian listings + relocation rule",
+      "Forensic Gmail trick to pull your vanished Business Profile ID + 5-minute weekly edit-defence checklist",
+    ],
+  },
+  {
     slug: "recover-suspended-google-account-gbp-access",
     title:
       "How to Recover a Suspended Google Account & Protect Your Google Business Profile Ownership (2026 Guide)",

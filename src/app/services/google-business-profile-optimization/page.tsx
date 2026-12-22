@@ -378,8 +378,14 @@ export default function GoogleBusinessProfileOptimizationPage() {
             </p>
             <div className="mt-4 flex flex-wrap gap-3">
               <Link
-                href="/blog/recover-suspended-google-account-gbp-access"
+                href="/blog/recover-removed-lost-permanently-closed-gbp"
                 className="rounded-full border border-bronze/50 bg-primary-bg px-5 py-2 text-xs md:text-sm font-semibold text-light-bronze hover:border-bronze"
+              >
+                GBP Removed, Lost, or Marked &ldquo;Permanently Closed&rdquo; Fix Guide →
+              </Link>
+              <Link
+                href="/blog/recover-suspended-google-account-gbp-access"
+                className="rounded-full border border-border-color bg-primary-bg px-5 py-2 text-xs md:text-sm text-gray-text hover:text-light-bronze"
               >
                 Recover a Suspended Google Account &amp; GBP Ownership [2026] →
               </Link>
