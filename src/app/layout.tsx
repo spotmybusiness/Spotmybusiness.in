@@ -116,6 +116,9 @@ export default function RootLayout({
         {/* Pinterest Domain Verification */}
         <meta name="p:domain_verify" content="a4bf8e9b760e77d6bc604e2f55814e80" />
 
+        {/* Business Profile Verification */}
+        <meta name="business-profile-verification" content="1UV0OrzwFcM-X7sBK4HAXurvXqrcwsF5l8eqntEy96I" />
+
         {/* Local Business Structured Data */}
         <script
           type="application/ld+json"
