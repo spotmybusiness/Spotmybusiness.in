@@ -775,7 +775,7 @@ export default function CaseStudiesPage() {
         </section>
 
         {/* Section One: Google Business Profile */}
-        <section className="border-t border-border-color py-14 md:py-18">
+        <section id="gbp-portfolio" className="border-t border-border-color py-14 md:py-18 scroll-mt-24">
           <div className="mb-8 flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
             <div className="max-w-2xl">
               <span className="text-xs font-semibold uppercase tracking-[0.25em] text-light-bronze">
@@ -808,7 +808,7 @@ export default function CaseStudiesPage() {
         </section>
 
         {/* Section Two: Website Design */}
-        <section className="border-t border-border-color py-14 md:py-18">
+        <section id="web-design-portfolio" className="border-t border-border-color py-14 md:py-18 scroll-mt-24">
           <div className="mb-8 flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
             <div className="max-w-2xl">
               <span className="text-xs font-semibold uppercase tracking-[0.25em] text-light-bronze">
@@ -841,7 +841,7 @@ export default function CaseStudiesPage() {
         </section>
 
         {/* Section Three: Google Search Console */}
-        <section className="border-t border-border-color py-14 md:py-18">
+        <section id="gsc-portfolio" className="border-t border-border-color py-14 md:py-18 scroll-mt-24">
           <div className="mb-8 flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
             <div className="max-w-2xl">
               <span className="text-xs font-semibold uppercase tracking-[0.25em] text-light-bronze">

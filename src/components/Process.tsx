@@ -61,7 +61,7 @@ const steps: Step[] = [
 
 export default function Process() {
   return (
-    <section className="py-24 md:py-32 relative bg-primary-bg overflow-hidden">
+    <section id="process" className="py-24 md:py-32 relative bg-primary-bg overflow-hidden scroll-mt-24">
       {/* Decorative blurred glow background */}
       <div className="absolute left-0 bottom-1/4 w-[500px] h-[500px] rounded-full bg-bronze/5 blur-[120px] pointer-events-none" />
 

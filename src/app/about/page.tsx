@@ -167,7 +167,7 @@ export default function AboutPage() {
       </div>
 
       {/* Verified Google Business Profile Widget */}
-      <section className="max-w-7xl mx-auto px-6 md:px-12 py-16 md:py-24">
+      <section id="google-business-profile" className="max-w-7xl mx-auto px-6 md:px-12 py-16 md:py-24 scroll-mt-24">
         <div className="max-w-3xl mb-12">
           <span className="text-xs uppercase tracking-[0.3em] text-light-bronze font-semibold">
             Verified Presence
@@ -315,7 +315,7 @@ export default function AboutPage() {
       </div>
 
       {/* How We Approach Digital Presence */}
-      <section className="max-w-7xl mx-auto px-6 md:px-12 py-16 md:py-24">
+      <section id="approach" className="max-w-7xl mx-auto px-6 md:px-12 py-16 md:py-24 scroll-mt-24">
         <div className="max-w-3xl mb-12">
           <span className="text-xs uppercase tracking-[0.3em] text-light-bronze font-semibold">
             Our Approach
@@ -401,7 +401,7 @@ export default function AboutPage() {
       </div>
 
       {/* CTA */}
-      <section className="max-w-7xl mx-auto px-6 md:px-12 py-16 md:py-24">
+      <section id="get-started" className="max-w-7xl mx-auto px-6 md:px-12 py-16 md:py-24 scroll-mt-24">
         <div className="glass-panel border border-border-color rounded-2xl p-10 md:p-14 text-center relative overflow-hidden">
           {/* Decorative glow */}
           <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] rounded-full bg-bronze/5 blur-[120px] pointer-events-none" />

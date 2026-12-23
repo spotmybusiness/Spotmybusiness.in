@@ -220,7 +220,7 @@ export default function IndustriesPage() {
         </section>
 
         {/* Industry Examples Section */}
-        <section className="border-t border-border-color py-12">
+        <section id="industries-overview" className="border-t border-border-color py-12 scroll-mt-24">
           <h2 className="text-3xl font-heading font-bold">
             Supported industry examples
           </h2>
@@ -294,7 +294,7 @@ export default function IndustriesPage() {
         </section>
 
         {/* Related Services Links */}
-        <section className="border-t border-border-color py-12">
+        <section id="related-services" className="border-t border-border-color py-12 scroll-mt-24">
           <h2 className="text-3xl font-heading font-bold">Related services</h2>
           <p className="mt-4 max-w-3xl text-gray-text leading-relaxed">
             Explore our dedicated service offerings to see the specific technical

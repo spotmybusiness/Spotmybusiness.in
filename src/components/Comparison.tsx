@@ -49,7 +49,7 @@ const comparisonData: ComparisonRow[] = [
 
 export default function Comparison() {
   return (
-    <section className="py-24 md:py-32 relative bg-primary-bg overflow-hidden border-b border-border-color/30">
+    <section id="difference" className="py-24 md:py-32 relative bg-primary-bg overflow-hidden border-b border-border-color/30 scroll-mt-24">
       <div className="absolute left-0 top-1/2 w-72 h-72 rounded-full bg-bronze/5 blur-[90px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-6 md:px-12">

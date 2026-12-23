@@ -116,7 +116,7 @@ export default function ContactPage() {
       </div>
 
       {/* Contact Details */}
-      <section className="max-w-7xl mx-auto px-6 md:px-12 py-14 md:py-20">
+      <section id="contact-details" className="max-w-7xl mx-auto px-6 md:px-12 py-14 md:py-20 scroll-mt-24">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 
           {/* Phone */}
@@ -192,7 +192,7 @@ export default function ContactPage() {
           </div>
 
           {/* Business Hours */}
-          <div className="glass-card border border-border-color rounded-2xl p-8 space-y-3 hover:border-bronze/40 transition-colors duration-300">
+          <div id="business-hours" className="glass-card border border-border-color rounded-2xl p-8 space-y-3 hover:border-bronze/40 transition-colors duration-300 scroll-mt-28">
             <span className="text-[10px] uppercase tracking-[0.25em] text-gray-text/50 font-bold">
               Business Hours
             </span>
@@ -213,7 +213,7 @@ export default function ContactPage() {
           </div>
 
           {/* Social */}
-          <div className="glass-card border border-border-color rounded-2xl p-8 space-y-3 hover:border-bronze/40 transition-colors duration-300">
+          <div id="social" className="glass-card border border-border-color rounded-2xl p-8 space-y-3 hover:border-bronze/40 transition-colors duration-300 scroll-mt-28">
             <span className="text-[10px] uppercase tracking-[0.25em] text-gray-text/50 font-bold">
               Follow Us
             </span>

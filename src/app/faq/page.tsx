@@ -148,7 +148,8 @@ export default function FAQPage() {
               {category.items.map((item) => (
                 <details
                   key={item.id}
-                  className="group rounded-2xl border border-border-color bg-secondary-bg p-6 transition-colors duration-200 open:border-bronze/40"
+                  id={item.id}
+                  className="group rounded-2xl border border-border-color bg-secondary-bg p-6 transition-colors duration-200 open:border-bronze/40 scroll-mt-28"
                 >
                   <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-heading text-lg font-bold text-heading">
                     <span>{item.question}</span>

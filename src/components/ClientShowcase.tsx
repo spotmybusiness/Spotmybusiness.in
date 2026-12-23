@@ -168,7 +168,7 @@ export default function ClientShowcase() {
   const items = [...staticClients, ...staticClients];
 
   return (
-    <section className="py-24 md:py-32 relative bg-primary-bg overflow-hidden">
+    <section id="clients" className="py-24 md:py-32 relative bg-primary-bg overflow-hidden scroll-mt-24">
       {/* Background glow */}
       <div className="absolute left-0 top-1/3 w-96 h-96 rounded-full bg-bronze/5 blur-[100px] pointer-events-none" />
 

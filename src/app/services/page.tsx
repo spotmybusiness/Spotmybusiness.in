@@ -269,7 +269,7 @@ export default function ServicesPage() {
       </div>
 
       {/* How services connect */}
-      <section className="max-w-7xl mx-auto px-6 md:px-12 py-16 md:py-20 border-t border-border-color/60">
+      <section id="how-it-works" className="max-w-7xl mx-auto px-6 md:px-12 py-16 md:py-20 border-t border-border-color/60 scroll-mt-24">
         <div className="max-w-3xl">
           <span className="text-xs uppercase tracking-[0.3em] text-light-bronze font-semibold">
             How It Works Together
