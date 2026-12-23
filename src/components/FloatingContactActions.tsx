@@ -1,12 +1,78 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import { Phone, Sparkles, X } from "lucide-react";
 import ChatbotWidget from "@/components/ChatbotWidget";
 
 export default function FloatingContactActions() {
   const [isChatOpen, setIsChatOpen] = useState(false);
+  const [isMobileHidden, setIsMobileHidden] = useState(false);
+  const isHiddenRef = useRef(false);
+  const lastScrollYRef = useRef(0);
+  const restoreTimerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    lastScrollYRef.current = window.scrollY;
+
+    const clearRestoreTimer = () => {
+      if (restoreTimerRef.current !== null) {
+        window.clearTimeout(restoreTimerRef.current);
+        restoreTimerRef.current = null;
+      }
+    };
+
+    const handleScroll = () => {
+      // Only auto-hide on phone/small viewports (< 768px)
+      if (window.innerWidth >= 768 || isChatOpen) {
+        clearRestoreTimer();
+        if (isHiddenRef.current) {
+          isHiddenRef.current = false;
+          setIsMobileHidden(false);
+        }
+        lastScrollYRef.current = window.scrollY;
+        return;
+      }
+
+      const currentY = window.scrollY;
+      const delta = Math.abs(currentY - lastScrollYRef.current);
+      lastScrollYRef.current = currentY;
+
+      // Ignore tiny sub-pixel / iOS bounce jitter
+      if (delta < 3) return;
+
+      if (!isHiddenRef.current) {
+        isHiddenRef.current = true;
+        setIsMobileHidden(true);
+      }
+
+      clearRestoreTimer();
+      restoreTimerRef.current = window.setTimeout(() => {
+        isHiddenRef.current = false;
+        setIsMobileHidden(false);
+        restoreTimerRef.current = null;
+      }, 450);
+    };
+
+    const handleResize = () => {
+      if (window.innerWidth >= 768 && isHiddenRef.current) {
+        clearRestoreTimer();
+        isHiddenRef.current = false;
+        setIsMobileHidden(false);
+      }
+    };
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    window.addEventListener("resize", handleResize, { passive: true });
+
+    return () => {
+      clearRestoreTimer();
+      window.removeEventListener("scroll", handleScroll);
+      window.removeEventListener("resize", handleResize);
+    };
+  }, [isChatOpen]);
+
+  const shouldHideOnMobile = isMobileHidden && !isChatOpen;
 
   return (
     <>
@@ -17,7 +83,11 @@ export default function FloatingContactActions() {
 
       <aside
         aria-label="Quick contact actions"
-        className="fixed right-4 md:right-6 lg:right-8 bottom-6 md:bottom-8 z-30 flex flex-col items-center pointer-events-auto select-none print:hidden"
+        className={`fixed right-4 md:right-6 lg:right-8 bottom-6 md:bottom-8 z-30 flex flex-col items-center select-none print:hidden will-change-transform transition-[transform,opacity] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none md:translate-x-0 md:opacity-100 md:pointer-events-auto focus-within:translate-x-0 focus-within:opacity-100 focus-within:pointer-events-auto ${
+          shouldHideOnMobile
+            ? "translate-x-[calc(100%+1.5rem)] opacity-0 pointer-events-none"
+            : "translate-x-0 opacity-100 pointer-events-auto"
+        }`}
       >
         <div className="p-1.5 md:p-2 rounded-full bg-primary-bg/85 backdrop-blur-xl border border-bronze/40 shadow-[0_0_22px_rgba(205,127,50,0.22),0_10px_30px_rgba(0,0,0,0.5)] flex flex-col gap-2.5 md:gap-3 transition-all duration-300 hover:border-bronze/60 hover:shadow-[0_0_30px_rgba(205,127,50,0.35),0_12px_36px_rgba(0,0,0,0.6)]">
           {/* AI Assistant Toggle with SMB Logo */}
