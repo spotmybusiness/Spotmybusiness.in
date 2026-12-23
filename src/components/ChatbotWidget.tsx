@@ -289,9 +289,6 @@ export default function ChatbotWidget({
               </p>
               <Sparkles className="w-3 h-3 text-light-bronze shrink-0" aria-hidden="true" />
             </div>
-            <p className="text-[10px] text-gray-text/75 truncate">
-              Website-grounded answers • Spot My Business
-            </p>
           </div>
         </div>
 
@@ -388,6 +385,7 @@ export default function ChatbotWidget({
       {/* Input Bar */}
       <form
         onSubmit={handleSubmit}
+        autoComplete="off"
         className="p-3 border-t border-border-color bg-secondary-bg/70 flex items-center gap-2"
       >
         <label htmlFor="smb-chat-input" className="sr-only">
@@ -396,12 +394,18 @@ export default function ChatbotWidget({
         <input
           ref={inputRef}
           id="smb-chat-input"
+          name="smb-chat-query"
           type="text"
           value={inputValue}
           onChange={(e) => setInputValue(e.target.value)}
           placeholder="Ask about services, hours, FAQs..."
           maxLength={600}
           disabled={isLoading}
+          autoComplete="off"
+          autoCorrect="on"
+          autoCapitalize="sentences"
+          spellCheck={true}
+          aria-autocomplete="none"
           className="flex-1 min-w-0 rounded-xl border border-border-color bg-primary-bg px-3.5 py-2.5 text-xs text-heading placeholder:text-gray-text/50 focus:outline-none focus:border-light-bronze disabled:opacity-60"
         />
         <button
