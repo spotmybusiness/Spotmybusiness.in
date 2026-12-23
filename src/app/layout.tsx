@@ -8,6 +8,7 @@ import Navbar from "@/components/Navbar";
 import FloatingContactActions from "@/components/FloatingContactActions";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import WinterAtmosphere from "@/components/WinterAtmosphere";
+import { Analytics } from "@vercel/analytics/next";
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
@@ -140,6 +141,7 @@ export default function RootLayout({
           <FloatingContactActions />
           <Footer />
         </ThemeProvider>
+        <Analytics />
       </body>
     </html>
   );
