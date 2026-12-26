@@ -338,8 +338,14 @@ export default function WebsiteSeoPage() {
             </p>
             <div className="mt-4 flex flex-wrap gap-3">
               <Link
-                href="/blog/ai-search-optimization-geo-vs-aeo-vs-seo"
+                href="/blog/on-page-website-seo-semantic-html-schema"
                 className="rounded-full border border-bronze/50 bg-primary-bg px-5 py-2 text-xs md:text-sm font-semibold text-light-bronze hover:border-bronze"
+              >
+                On-Page &amp; Technical Website SEO: Semantic HTML &amp; Schema [2026] →
+              </Link>
+              <Link
+                href="/blog/ai-search-optimization-geo-vs-aeo-vs-seo"
+                className="rounded-full border border-border-color bg-primary-bg px-5 py-2 text-xs md:text-sm text-gray-text hover:text-light-bronze"
               >
                 GEO vs. AEO vs. SEO Architecture Guide →
               </Link>

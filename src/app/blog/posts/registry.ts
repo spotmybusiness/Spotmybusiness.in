@@ -1,5 +1,6 @@
 import type { ComponentType } from "react";
 import type { BlogPost } from "@/lib/blog";
+import OnPageWebsiteSeoSemanticHtmlSchemaPost from "@/app/blog/posts/OnPageWebsiteSeoSemanticHtmlSchemaPost";
 import RecoverRemovedLostClosedGbpPost from "@/app/blog/posts/RecoverRemovedLostClosedGbpPost";
 import RecoverSuspendedGoogleAccountGbpAccessPost from "@/app/blog/posts/RecoverSuspendedGoogleAccountGbpAccessPost";
 import GoogleSearchConsoleAuditCtrIndexationPost from "@/app/blog/posts/GoogleSearchConsoleAuditCtrIndexationPost";
@@ -15,6 +16,7 @@ import GbpOptimizationChecklistPost from "@/app/blog/posts/GbpOptimizationCheckl
 import KolkataGbpNoCallsPost from "@/app/blog/posts/KolkataGbpNoCallsPost";
 
 export const blogPostRegistry: Record<string, ComponentType<{ post: BlogPost }>> = {
+  "on-page-website-seo-semantic-html-schema": OnPageWebsiteSeoSemanticHtmlSchemaPost,
   "recover-removed-lost-permanently-closed-gbp": RecoverRemovedLostClosedGbpPost,
   "recover-suspended-google-account-gbp-access":
     RecoverSuspendedGoogleAccountGbpAccessPost,

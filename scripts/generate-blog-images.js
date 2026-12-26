@@ -7,13 +7,14 @@ const posts0to3 = require('./diagrams/posts-0-to-3');
 const posts4to7 = require('./diagrams/posts-4-to-7');
 const posts8to11 = require('./diagrams/posts-8-to-11');
 const post12 = require('./diagrams/post-12');
+const post13 = require('./diagrams/post-13');
 
 const outputDir = path.join(__dirname, '..', 'public', 'images', 'blog');
 if (!fs.existsSync(outputDir)) {
   fs.mkdirSync(outputDir, { recursive: true });
 }
 
-const allDiagrams = [...posts0to3, ...posts4to7, ...posts8to11, ...post12];
+const allDiagrams = [...posts0to3, ...posts4to7, ...posts8to11, ...post12, ...post13];
 
 async function generate() {
   console.log(`Rendering ${allDiagrams.length} HD 1600x900 blog diagrams...`);

@@ -28,6 +28,51 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "on-page-website-seo-semantic-html-schema",
+    title:
+      "On-Page & Technical Website SEO in 2026: Semantic HTML, Internal Linking & Unified Schema Architecture",
+    metaTitle: "On-Page Website SEO: Semantic HTML & Schema Guide [2026]",
+    metaDescription:
+      "Master 2026 on-page & technical Website SEO: semantic HTML5, SSR vs. CSR, hub-and-spoke internal links, canonicals & unified @graph JSON-LD schema.",
+    category: "Website Engineering & Pricing",
+    targetPillar: "Technical & On-Page Website SEO",
+    targetServiceUrl: "/services/website-seo",
+    publishDate: "2026-12-26",
+    modifiedDate: "2026-12-26",
+    readTime: "12 min read",
+    status: "published",
+    keywords: [
+      "on-page website seo guide 2026",
+      "semantic html5 seo ssr vs csr",
+      "unified @graph json-ld schema architecture",
+      "hub and spoke internal linking stop cannibalization",
+      "technical website seo checklist india",
+    ],
+    relatedSlugs: [
+      "google-search-console-audit-ctr-indexation",
+      "core-web-vitals-lcp-inp-cls-business-guide",
+      "ai-search-optimization-geo-vs-aeo-vs-seo",
+    ],
+    author: {
+      name: "Sagnik Bhaskar",
+      role: "Co-Founder & Web Engineering Lead",
+      qualification: "Kalyani Government Engineering College",
+      linkedin: "https://www.linkedin.com/in/sagnik-bhaskar-2b42b93a6",
+    },
+    excerpt:
+      "Forget green SEO plugin dots and outdated meta keyword myths. Learn how server-rendered semantic HTML5, one-intent-per-URL canonical discipline, 3-click hub-and-spoke internal linking, and unified @graph JSON-LD schema get commercial pages indexed and understood cleanly in 2026.",
+    heroImage: "/images/blog/on-page-seo-semantic-html-schema-blueprint-2026.webp",
+    heroImageAlt:
+      "Architectural Blueprint Showing Server-Rendered Semantic HTML5 Landmarks Paired With a Unified @graph JSON-LD Schema Entity Graph in 2026",
+    secondaryImages: ["/images/blog/internal-linking-hub-spoke-vs-cannibalization-2026.webp"],
+    featured: true,
+    keyHighlights: [
+      "6-element semantic HTML5 & SSR reference table covering titles, canonicals, H1–H3 & crawlable anchors",
+      "Unified @graph JSON-LD entity pattern + honest 2026 guidance on Google's May 2026 FAQ rich result retirement",
+      "3-click hub-and-spoke internal linking model + 10-point pre-publish technical SEO launch checklist",
+    ],
+  },
+  {
     slug: "recover-removed-lost-permanently-closed-gbp",
     title:
       "Why Was My Google Business Profile Removed, Lost, or Marked 'Permanently Closed'? (2026 Fix Guide)",
