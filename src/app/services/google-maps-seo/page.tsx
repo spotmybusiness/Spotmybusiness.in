@@ -406,8 +406,14 @@ export default function GoogleMapsSeoPage() {
             </p>
             <div className="mt-4 flex flex-wrap gap-3">
               <Link
-                href="/blog/kolkata-local-seo-checklist-clinics-coaching-movers"
+                href="/blog/why-google-business-profile-not-publicly-visible"
                 className="rounded-full border border-bronze/50 bg-primary-bg px-5 py-2 text-xs md:text-sm font-semibold text-light-bronze hover:border-bronze"
+              >
+                Why Is My Business Not Publicly Visible on Google? [2026] →
+              </Link>
+              <Link
+                href="/blog/kolkata-local-seo-checklist-clinics-coaching-movers"
+                className="rounded-full border border-border-color bg-primary-bg px-5 py-2 text-xs md:text-sm text-gray-text hover:text-light-bronze"
               >
                 Kolkata Local SEO Checklist: Clinics, Coaching &amp; Movers →
               </Link>

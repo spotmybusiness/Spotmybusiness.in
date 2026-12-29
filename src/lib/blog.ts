@@ -28,6 +28,51 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "why-google-business-profile-not-publicly-visible",
+    title:
+      "Why Is My Google Business Profile Not Publicly Visible? 6 Causes & Exact Fixes (2026 Guide)",
+    metaTitle: "Why Is My Business Not Publicly Visible on Google? [2026]",
+    metaDescription:
+      "Seeing 'Your business is not visible to customers' or missing on Google Maps? Diagnose all 6 causes—from stuck 5-day verification to local plaza filters.",
+    category: "Google Maps & Local SEO",
+    targetPillar: "Google Maps Visibility & Verification Diagnostics",
+    targetServiceUrl: "/services/google-maps-seo",
+    publishDate: "2026-12-29",
+    modifiedDate: "2026-12-29",
+    readTime: "12 min read",
+    status: "published",
+    keywords: [
+      "why is my business not publicly visible on google",
+      "your business is not visible to customers google business profile",
+      "google business profile stuck processing verification 5 days",
+      "verified google business profile not showing up on google maps",
+      "google maps same building commercial plaza local filter india",
+    ],
+    relatedSlugs: [
+      "google-maps-seo-service-area-businesses",
+      "recover-removed-lost-permanently-closed-gbp",
+      "fix-suspended-google-business-profile-india",
+    ],
+    author: {
+      name: "Srijan Seal",
+      role: "Co-Founder & Search Architecture Lead",
+      qualification: "Jadavpur University",
+      linkedin: "https://www.linkedin.com/in/srijan-seal-2055b43a5",
+    },
+    excerpt:
+      "Seeing 'Your business is not visible to customers'—or verified on your dashboard yet invisible on Google Maps? Run our 60-second 3-test Incognito check to diagnose all 6 root causes, unstick verification processing past 5 business days, and break out of Indian commercial plaza Maps filters without triggering re-verification loops.",
+    heroImage: "/images/blog/gbp-not-publicly-visible-6-causes-radar-2026.webp",
+    heroImageAlt:
+      "6-Cause Google Business Profile Public Visibility Diagnostic Radar Separating Hidden Verification States From Live Maps Filters in 2026",
+    secondaryImages: ["/images/blog/gbp-visibility-recovery-pipeline-sync-filter-2026.webp"],
+    featured: true,
+    keyHighlights: [
+      "60-second 3-test Incognito diagnostic separating hidden profiles from live-but-filtered listings",
+      "Exact 4-step escalation playbook when video verification stalls past 5 business days",
+      "How Indian clinics, offices & storefronts beat same-building commercial plaza pin-folding",
+    ],
+  },
+  {
     slug: "on-page-website-seo-semantic-html-schema",
     title:
       "On-Page & Technical Website SEO in 2026: Semantic HTML, Internal Linking & Unified Schema Architecture",
